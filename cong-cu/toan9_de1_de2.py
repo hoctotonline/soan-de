@@ -98,7 +98,7 @@ q(D,3,"M9-SQRT","Tính căn bậc hai của một số",1,40,r"Các căn bậc h
   [r"Số dương 49 có hai căn bậc hai là hai số đối nhau.",r"$7^2 = 49$ và $(-7)^2 = 49$ nên các căn bậc hai của 49 là $7$ và $-7$."],c="set(solve(x**2-49,x))=={7,-7}")
 q(D,3,"M9-SQRT","Tìm x để căn thức có nghĩa",2,60,r"Điều kiện của $x$ để căn thức $\sqrt{10 - 2x}$ xác định là",r"$x \le 5$",[r"$x \ge 5$",r"$x < 5$",r"$x \ge -5$"],
   [r"Căn thức xác định khi biểu thức dưới dấu căn không âm: $10 - 2x \ge 0$.",r"$-2x \ge -10$, suy ra $x \le 5$."],c="all((10-2*t>=0)==(t<=5) for t in range(-9,20))")
-q(D,3,"M9-SQRT","So sánh hai số có căn",2,60,r"Khẳng định nào sau đây đúng?",r"$2\sqrt{7} > 3\sqrt{3}$",[r"$2\sqrt{7} < 5$",r"$\sqrt{17} < 4$",r"$3\sqrt{2} > 5$"],
+q(D,3,"M9-SQRT","So sánh hai số có căn",2,60,r"So sánh nào sau đây đúng?",r"$2\sqrt{7} > 3\sqrt{3}$",[r"$2\sqrt{7} < 5$",r"$\sqrt{17} < 4$",r"$3\sqrt{2} > 5$"],
   [r"Đưa thừa số vào trong dấu căn: $2\sqrt{7} = \sqrt{28}$, $3\sqrt{3} = \sqrt{27}$.",r"Vì $28 > 27$ nên $2\sqrt{7} > 3\sqrt{3}$.",r"Các khẳng định còn lại sai vì $28 > 25$; $17 > 16$; $18 < 25$."],
   c="28>27 and not 28<25 and not 17<16 and not 18>25")
 q(D,3,"M9-SQRT","Tìm x từ phương trình có một căn",3,75,r"Giá trị của $x$ thỏa mãn $\sqrt{2x + 1} = 5$ là",r"$x = 12$",[r"$x = 2$",r"$x = 13$",r"$x = 24$"],
