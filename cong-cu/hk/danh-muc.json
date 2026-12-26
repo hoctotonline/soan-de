@@ -1,0 +1,272 @@
+{
+ "M9-SQRT": {
+  "ten": "Căn bậc hai",
+  "tienDe": [],
+  "ho": [
+   "Tính căn bậc hai của một số",
+   "Tìm x để căn thức có nghĩa",
+   "So sánh hai số có căn",
+   "Tìm x từ phương trình có một căn"
+  ]
+ },
+ "M9-SQRT-SIMP": {
+  "ten": "Biến đổi và rút gọn căn thức",
+  "tienDe": [
+   "M9-SQRT"
+  ],
+  "ho": [
+   "Rút gọn tổng các căn đồng dạng",
+   "Căn của một bình phương",
+   "Trục căn thức ở mẫu",
+   "Rút gọn biểu thức chứa căn có biến"
+  ]
+ },
+ "M9-CBRT": {
+  "ten": "Căn bậc ba",
+  "tienDe": [
+   "M9-SQRT"
+  ],
+  "ho": [
+   "Tính căn bậc ba của một số",
+   "Tính biểu thức có căn bậc ba",
+   "Tìm cạnh hình lập phương khi biết thể tích"
+  ]
+ },
+ "M9-EQ-RED": {
+  "ten": "Phương trình tích và phương trình chứa ẩn ở mẫu",
+  "tienDe": [],
+  "ho": [
+   "Giải phương trình tích",
+   "Tìm điều kiện xác định của phương trình",
+   "Giải phương trình chứa ẩn ở mẫu"
+  ]
+ },
+ "M9-SYS": {
+  "ten": "Hệ hai phương trình bậc nhất",
+  "tienDe": [],
+  "ho": [
+   "Giải hệ hai phương trình bậc nhất",
+   "Kiểm tra một cặp số có là nghiệm",
+   "Tìm tham số để hệ có nghiệm cho trước"
+  ]
+ },
+ "M9-SYS-WORD": {
+  "ten": "Giải bài toán bằng cách lập hệ phương trình",
+  "tienDe": [
+   "M9-SYS"
+  ],
+  "ho": [
+   "Bài toán mua bán và số lượng",
+   "Bài toán tìm hai số",
+   "Bài toán chuyển động",
+   "Cân bằng phản ứng hoá học"
+  ]
+ },
+ "M9-INEQ": {
+  "ten": "Bất đẳng thức và bất phương trình bậc nhất",
+  "tienDe": [],
+  "ho": [
+   "Dùng tính chất của bất đẳng thức",
+   "Giải bất phương trình bậc nhất một ẩn",
+   "Bài toán ít nhất hoặc nhiều nhất"
+  ]
+ },
+ "M9-SLOPE": {
+  "ten": "Hàm số bậc nhất",
+  "tienDe": [],
+  "ho": [
+   "Tìm hệ số góc của đường thẳng",
+   "Tìm hệ số khi biết điểm đồ thị đi qua",
+   "Hai đường thẳng song song hoặc cắt nhau"
+  ]
+ },
+ "M9-PARAB": {
+  "ten": "Hàm số y = ax² và đồ thị",
+  "tienDe": [],
+  "ho": [
+   "Tính giá trị của hàm số y = ax²",
+   "Tìm a khi biết điểm thuộc đồ thị",
+   "Nhận ra hàm số từ đồ thị",
+   "Bài toán thực tế với y = ax²",
+   "Giao điểm của parabol và đường thẳng"
+  ]
+ },
+ "M9-QUAD": {
+  "ten": "Phương trình bậc hai",
+  "tienDe": [
+   "M9-SQRT"
+  ],
+  "ho": [
+   "Giải phương trình bậc hai đủ hệ số",
+   "Giải phương trình bậc hai khuyết",
+   "Tìm tham số theo số nghiệm"
+  ]
+ },
+ "M9-VIET": {
+  "ten": "Định lí Viète",
+  "tienDe": [
+   "M9-QUAD"
+  ],
+  "ho": [
+   "Tính tổng và tích hai nghiệm",
+   "Nhẩm nghiệm",
+   "Tìm hai số khi biết tổng và tích",
+   "Tính biểu thức của hai nghiệm"
+  ]
+ },
+ "M9-QUAD-WORD": {
+  "ten": "Giải bài toán bằng cách lập phương trình bậc hai",
+  "tienDe": [
+   "M9-QUAD"
+  ],
+  "ho": [
+   "Bài toán diện tích và kích thước",
+   "Bài toán tăng trưởng hai kì liên tiếp",
+   "Bài toán chuyển động dẫn tới phương trình bậc hai"
+  ]
+ },
+ "M9-TRIG": {
+  "ten": "Tỉ số lượng giác của góc nhọn",
+  "tienDe": [],
+  "ho": [
+   "Tính tỉ số lượng giác khi biết các cạnh",
+   "Giá trị lượng giác của góc đặc biệt",
+   "Tỉ số lượng giác của hai góc phụ nhau"
+  ]
+ },
+ "M9-RTRI": {
+  "ten": "Cạnh và góc trong tam giác vuông",
+  "tienDe": [
+   "M9-TRIG"
+  ],
+  "ho": [
+   "Tính cạnh khi biết một cạnh và một góc",
+   "Tính góc khi biết hai cạnh",
+   "Đo chiều cao và khoảng cách"
+  ]
+ },
+ "M9-CIRC": {
+  "ten": "Đường tròn, dây và vị trí tương đối",
+  "tienDe": [],
+  "ho": [
+   "Vị trí của đường thẳng và đường tròn",
+   "Vị trí của hai đường tròn",
+   "Tính độ dài dây hoặc khoảng cách từ tâm đến dây"
+  ]
+ },
+ "M9-TANG": {
+  "ten": "Tiếp tuyến của đường tròn",
+  "tienDe": [
+   "M9-CIRC"
+  ],
+  "ho": [
+   "Tính độ dài đoạn tiếp tuyến",
+   "Hai tiếp tuyến cắt nhau",
+   "Nhận biết tiếp tuyến"
+  ]
+ },
+ "M9-ANGLE": {
+  "ten": "Góc ở tâm và góc nội tiếp",
+  "tienDe": [
+   "M9-CIRC"
+  ],
+  "ho": [
+   "Góc nội tiếp và góc ở tâm cùng chắn một cung",
+   "Góc nội tiếp chắn nửa đường tròn",
+   "Tính số đo cung",
+   "Các góc nội tiếp cùng chắn một cung"
+  ]
+ },
+ "M9-ARC": {
+  "ten": "Độ dài cung, hình quạt và hình vành khuyên",
+  "tienDe": [
+   "M9-CIRC"
+  ],
+  "ho": [
+   "Tính độ dài cung tròn",
+   "Tính diện tích hình quạt tròn",
+   "Tính diện tích hình vành khuyên",
+   "Tính diện tích phần tô màu"
+  ]
+ },
+ "M9-CIRC-TRI": {
+  "ten": "Đường tròn ngoại tiếp và nội tiếp tam giác",
+  "tienDe": [
+   "M9-CIRC"
+  ],
+  "ho": [
+   "Đường tròn ngoại tiếp tam giác vuông",
+   "Đường tròn ngoại tiếp hoặc nội tiếp tam giác đều",
+   "Đường tròn nội tiếp tam giác vuông",
+   "Xác định tâm đường tròn"
+  ]
+ },
+ "M9-CYCLIC": {
+  "ten": "Tứ giác nội tiếp",
+  "tienDe": [
+   "M9-ANGLE"
+  ],
+  "ho": [
+   "Tính góc của tứ giác nội tiếp",
+   "Nhận biết tứ giác nội tiếp",
+   "Đường tròn ngoại tiếp hình chữ nhật, hình vuông"
+  ]
+ },
+ "M9-POLY": {
+  "ten": "Đa giác đều và phép quay",
+  "tienDe": [],
+  "ho": [
+   "Tính góc của đa giác đều",
+   "Phép quay giữ nguyên hình",
+   "Đa giác đều nội tiếp đường tròn"
+  ]
+ },
+ "M9-SOLID": {
+  "ten": "Hình trụ, hình nón, hình cầu",
+  "tienDe": [],
+  "ho": [
+   "Diện tích và thể tích hình trụ",
+   "Diện tích và thể tích hình nón",
+   "Diện tích mặt cầu và thể tích hình cầu",
+   "Bài toán vật thể ghép và mực nước"
+  ]
+ },
+ "M9-DATA": {
+  "ten": "Bảng và biểu đồ thống kê",
+  "tienDe": [],
+  "ho": [
+   "Đọc bảng hoặc biểu đồ",
+   "Chọn biểu đồ phù hợp",
+   "Phát hiện số liệu không hợp lí"
+  ]
+ },
+ "M9-FREQ": {
+  "ten": "Tần số và tần số tương đối",
+  "tienDe": [],
+  "ho": [
+   "Tìm tần số của một giá trị",
+   "Tính tần số tương đối",
+   "Đọc bảng hoặc biểu đồ tần số"
+  ]
+ },
+ "M9-GROUP": {
+  "ten": "Tần số ghép nhóm",
+  "tienDe": [
+   "M9-FREQ"
+  ],
+  "ho": [
+   "Đếm tần số của một nhóm",
+   "Tính tần số tương đối của một nhóm",
+   "Đọc biểu đồ ghép nhóm"
+  ]
+ },
+ "M9-PROB": {
+  "ten": "Xác suất của biến cố",
+  "tienDe": [],
+  "ho": [
+   "Đếm số phần tử của không gian mẫu",
+   "Xác suất khi gieo xúc xắc hoặc đồng xu",
+   "Xác suất khi rút thẻ hoặc lấy bóng"
+  ]
+ }
+}
