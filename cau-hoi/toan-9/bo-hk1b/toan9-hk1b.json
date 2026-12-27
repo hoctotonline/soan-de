@@ -563,7 +563,7 @@
   "Lỗi khi chọn B": "",
   "Lỗi khi chọn C": "Quên trừ 4 em thiếu",
   "Lỗi khi chọn D": "Cộng 4 em thay vì trừ",
-  "Đề bài": "Khi xếp hàng tập đồng diễn, nếu mỗi hàng $12$ học sinh thì thừa $8$ em, nếu mỗi hàng $14$ học sinh thì hàng cuối thiếu $4$ em. Số học sinh tham gia là",
+  "Đề bài": "Khi xếp hàng tập đồng diễn, nếu mỗi hàng $12$ học sinh thì thừa $8$ em; vẫn xếp số hàng như thế, nếu mỗi hàng $14$ học sinh thì thiếu $4$ em. Số học sinh tham gia là",
   "phuongAn": [
    "$72$",
    "$80$",

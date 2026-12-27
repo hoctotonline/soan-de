@@ -2,10 +2,14 @@
 
 Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư vì `tai-lieu/` có sách, giáo án và đề của người khác.
 
+**Cần nhập đề vào kho Gia sư tốt?** Làm theo [cau-hoi/toan-9/huong-dan-nhap-kho.md](cau-hoi/toan-9/huong-dan-nhap-kho.md), từng bước từ đầu đến khi kiểm đủ 500 câu.
+
 | Thư mục | Nội dung |
 | --- | --- |
 | `tai-lieu/toan-9-kntt/` | Tài liệu gốc Toán 9 Kết nối tri thức: sách bài tập, phụ lục, giáo án, đề theo công văn 7991 |
 | `cau-hoi/toan-9/bo-hk1/`, `bo-hk2/`, `bo-hk1b/`, `bo-hk2b/` | Bốn bộ 100 câu theo học kì, có hình: PDF đề, PDF lời giải, ba tệp nhập web, bảng thuộc tính |
+| `cau-hoi/toan-9/huong-dan-nhap-kho.md` | Hướng dẫn nhập từng bộ vào kho câu hỏi trên web |
+| `cau-hoi/toan-9/phan-loai-cau-co-hinh.md` | Kỹ năng, họ câu, độ khó của 172 câu có hình, để chọn khi phân loại trên web |
 | `cau-hoi/toan-9/dang-bai.md` | Danh sách dạng bài theo từng bài học: dạng nào đã có câu, dạng nào còn soạn thêm được |
 | `cau-hoi/toan-9/toan9-100-cau.*` | Bộ 100 câu đầu tiên, không có hình |
 | `cong-cu/hk/` | Câu hỏi và công cụ của bốn bộ học kì |
@@ -88,7 +92,7 @@ Tên cột là mã bộ đề. Bảng do `cong-cu/bang_bai.py` đếm từ tệp
 
 ## Bộ nào đã sẵn sàng nhập
 
-Ngày 27/12/2026: rà lại bộ 901 đến 912 (giải lại từng câu, đối chiếu đáp án, lời giải, hình, bài học) và soạn thêm bộ 913, 914. Đáp án của các câu tính được đã được chương trình tính lại; câu lí thuyết được đọc lại bằng mắt. Không có câu trùng giữa các bộ.
+Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp án, lời giải và 172 hình. Câu 15 bộ 913 được viết lại cho rõ, đáp án giữ nguyên. Không câu nào phải bỏ. Không có câu trùng giữa các bộ.
 
 | Bộ | Mã trên web | Số câu | Tệp nhập | Tình trạng |
 | --- | --- | --- | --- | --- |
@@ -107,7 +111,7 @@ Ngày 27/12/2026: rà lại bộ 901 đến 912 (giải lại từng câu, đố
 - Web nhận ra câu đã có theo nội dung đề bài. Sửa đề bài của câu đã nhập rồi nhập lại thì thành câu mới, phải ngừng dùng câu cũ.
 - Bài học của từng câu ghi trong `thuoc-tinh-*.xlsx`.
 - Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có. Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
-- Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py`. `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
+- Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py` và `cong-cu/bang_phan_loai.py` (khai bộ mới trong `BO`). `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
 
 ## Bốn bộ học kì
 
@@ -117,14 +121,6 @@ Ngày 27/12/2026: rà lại bộ 901 đến 912 (giải lại từng câu, đố
 | HK2 | 912 | Chương VI đến X | 59 | 38 / 33 / 29 |
 | HK1B | 913 | Chương I đến V | 29 | 25 / 43 / 32 |
 | HK2B | 914 | Chương VI đến X | 38 | 21 / 45 / 34 |
-
-### Nhập một bộ lên web, đúng thứ tự
-
-1. `nhap-1-cau-khong-hinh.xlsx`: Kho câu hỏi → Lớp 9 → Nhập tệp.
-2. `nhap-2-cau-co-hinh.docx`: Nhập đề, chọn đúng mã bộ và học kì. Web tự tách hình. Khi phân loại, chọn kỹ năng và họ câu theo `thuoc-tinh-*.xlsx`, vì bước 3 không sửa được họ câu.
-3. Sau khi duyệt các câu có hình, nhập `nhap-3-bo-sung-cho-cau-co-hinh.xlsx` ở Nhập tệp và chọn ghi đè. Tệp này bổ sung kỹ năng, độ khó, thời gian, lời giải từng bước, chương, học kì và mã bộ.
-
-Quy trình này mới được kiểm bằng mã nguồn của web, chưa chạy trên web thật.
 
 ### Thuộc tính của câu
 
@@ -162,4 +158,4 @@ python3 cong-cu/xuat.py
 
 Chương trình tính lại đáp số và dừng nếu đáp án sai, phương án trùng hoặc phương án nhiễu cũng đúng. Câu lí thuyết không tính được thì in ra để người đọc lại.
 
-Nhập web: Kho câu hỏi → Lớp 9 → Nhập tệp → Câu hỏi, chọn `toan9-100-cau.xlsx`, bấm Kiểm tệp rồi Nhập. Câu mới chờ duyệt trước khi tới học sinh.
+Cách nhập lên web: xem [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).

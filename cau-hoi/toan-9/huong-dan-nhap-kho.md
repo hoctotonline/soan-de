@@ -1,0 +1,184 @@
+# Hướng dẫn nhập đề Toán 9 vào kho Gia sư tốt
+
+Tệp này dành cho người nhận việc nhập đề, kể cả khi chưa biết gì về repo. Làm lần lượt từ trên xuống.
+
+**Việc cần làm:** đưa 500 câu trắc nghiệm Toán 9 trong thư mục này vào "Kho câu hỏi" của trang quản trị <https://admin.hoctot.online/staff>, đủ kỹ năng, họ câu, độ khó, lời giải, hình và mã bộ đề.
+
+**Tình trạng ngày 27/12/2026:** đã đọc và giải lại cả 500 câu. Một câu được viết lại cho rõ (câu 15 bộ 913), không câu nào phải bỏ. Chưa có câu nào được nhập lên web. Các bước dưới đây viết theo mã nguồn của web, chưa chạy thử trên web thật, vì vậy phải nhập thử một tệp trước (mục 3).
+
+## 1. Những điều không được làm
+
+- **Không tự duyệt câu.** Câu vừa nhập ở trạng thái "Chờ duyệt". Duyệt xong thì học sinh nhận câu ngay, nên bước duyệt do người dùng làm.
+- **Không nhập mật khẩu hay mã đăng nhập thay người dùng.** Người dùng tự đăng nhập. Không in, chép hay gửi mã ghép máy và tệp `~/.gst-nhap/khoa.json`.
+- **Không gỡ, không ghi đè câu cũ trong kho.** Có 604 câu cũ dự định ngừng dùng, nhưng đó là việc khác và chờ người dùng bảo. Mục "Câu hỏi đã nhập" cũng có sẵn 49 câu nháp của người dùng, để nguyên.
+- **Không sửa tay** tệp `.xlsx`, `.docx`, và không sửa chữ của đề trên web. Thấy câu sai thì để riêng câu đó và báo lại.
+
+## 2. Có những tệp nào
+
+Mã khối môn là `MATH-9`. Mọi câu có bốn phương án và đúng một đáp án đúng.
+
+| Bộ đề số | Học kì | Tệp Excel, câu không hình | Tệp Word, câu có hình | Tệp Excel bổ sung | Tổng |
+| --- | --- | --- | --- | --- | ---: |
+| 901, 902, 903, 904 | có sẵn trong tệp | `toan9-100-cau.xlsx`: 100 câu | không có | không có | 100 |
+| 911 | 1 | `bo-hk1/nhap-1-…xlsx`: 54 câu | `bo-hk1/nhap-2-…docx`: 46 câu | `bo-hk1/nhap-3-…xlsx`: 46 dòng | 100 |
+| 912 | 2 | `bo-hk2/nhap-1-…xlsx`: 41 câu | `bo-hk2/nhap-2-…docx`: 59 câu | `bo-hk2/nhap-3-…xlsx`: 59 dòng | 100 |
+| 913 | 1 | `bo-hk1b/nhap-1-…xlsx`: 71 câu | `bo-hk1b/nhap-2-…docx`: 29 câu | `bo-hk1b/nhap-3-…xlsx`: 29 dòng | 100 |
+| 914 | 2 | `bo-hk2b/nhap-1-…xlsx`: 62 câu | `bo-hk2b/nhap-2-…docx`: 38 câu | `bo-hk2b/nhap-3-…xlsx`: 38 dòng | 100 |
+
+Tên đầy đủ: `nhap-1-cau-khong-hinh.xlsx`, `nhap-2-cau-co-hinh.docx`, `nhap-3-bo-sung-cho-cau-co-hinh.xlsx`.
+
+Vì sao có ba tệp: tệp Excel không đưa được hình lên web, nên câu có hình phải đi bằng Word. Tệp Word lại không chở được độ khó, thời gian, chương, nên cần tệp Excel thứ ba để bổ sung.
+
+**Thứ tự chung.** Phải theo đúng thứ tự này, vì bước B dùng các họ câu do bước A tạo ra, còn bước D chỉ chạy được sau khi câu có hình đã được duyệt.
+
+| Bước | Việc | Ai làm |
+| --- | --- | --- |
+| A | Nhập năm tệp Excel câu không hình | Người nhập |
+| B | Tải bốn tệp Word, kiểm nội dung, phân loại | Người nhập |
+| C | Duyệt câu của bước A và B | Người dùng |
+| D | Nhập bốn tệp `nhap-3`, chọn ghi đè | Người nhập |
+| E | Duyệt lần nữa các câu vừa bổ sung | Người dùng |
+| F | Đếm lại theo bộ đề | Người nhập |
+
+Nếu có bản tệp tải về từ trước 27/12/2026 thì bỏ, lấy bản mới nhất trong repo.
+
+## 3. Bước A: nhập câu không hình
+
+Nên dùng lệnh. Trước đây Claude điều khiển Chrome không chọn được tệp Excel trên máy người dùng, còn cách dùng lệnh thì không cần chọn tệp trong trình duyệt.
+
+### Chuẩn bị, một lần
+
+1. Máy cần Node.js 20 trở lên (`node --version`).
+2. Người dùng đăng nhập trang quản trị, mở **Kho câu hỏi**, chọn **Khối lớp 9**, **Môn Toán**, mở thẻ **Nhập tệp**. Dưới cùng có mục **Nhập và duyệt bằng lệnh, không cần trình duyệt**.
+3. Tải `gst-nhap.mjs` ở mục đó, để vào thư mục `cau-hoi/toan-9/`.
+4. Người dùng đặt **Tên máy**, để trống ô **Cho phép duyệt câu**, bấm **Lấy mã ghép máy**. Mã dùng một lần, hết hạn sau 10 phút.
+5. Người dùng chạy `node gst-nhap.mjs ghep` rồi tự dán mã. Máy dùng được 30 ngày.
+6. Chạy `node gst-nhap.mjs mon` và xác nhận có `MATH-9`.
+
+### Nhập thử tệp đầu tiên
+
+```sh
+node gst-nhap.mjs xem  toan9-100-cau.xlsx --mon MATH-9
+```
+
+`xem` chỉ kiểm, không ghi gì. Kết quả đúng là 100 dòng, 0 lỗi, hầu hết là "mới". Đúng thì nhập:
+
+```sh
+node gst-nhap.mjs nhap toan9-100-cau.xlsx --mon MATH-9
+```
+
+Lệnh hỏi lại trước khi ghi. Nhập xong, mở **Kho câu hỏi → Bộ đề** và xem các bộ 901, 902, 903, 904, mỗi bộ có 25 câu. Mở vài câu xem công thức, đáp án và lời giải hiện đúng. **Nếu khác thì dừng lại và báo, chưa nhập tiếp.**
+
+### Nhập bốn tệp còn lại
+
+Với từng tệp, chạy `xem` trước, thấy đúng số dòng và 0 lỗi thì chạy `nhap`:
+
+```sh
+node gst-nhap.mjs xem  bo-hk1/nhap-1-cau-khong-hinh.xlsx  --mon MATH-9   # 54 dòng
+node gst-nhap.mjs nhap bo-hk1/nhap-1-cau-khong-hinh.xlsx  --mon MATH-9
+node gst-nhap.mjs xem  bo-hk1b/nhap-1-cau-khong-hinh.xlsx --mon MATH-9   # 71 dòng
+node gst-nhap.mjs nhap bo-hk1b/nhap-1-cau-khong-hinh.xlsx --mon MATH-9
+node gst-nhap.mjs xem  bo-hk2/nhap-1-cau-khong-hinh.xlsx  --mon MATH-9   # 41 dòng
+node gst-nhap.mjs nhap bo-hk2/nhap-1-cau-khong-hinh.xlsx  --mon MATH-9
+node gst-nhap.mjs xem  bo-hk2b/nhap-1-cau-khong-hinh.xlsx --mon MATH-9   # 62 dòng
+node gst-nhap.mjs nhap bo-hk2b/nhap-1-cau-khong-hinh.xlsx --mon MATH-9
+```
+
+Bộ đề số, học kì, chương, kỹ năng, họ câu đã có trong tệp, không cần thêm lựa chọn nào.
+
+### Gặp dòng "trùng"
+
+Mặc định lệnh bỏ qua dòng trùng. Tìm câu đó trong **Kho câu hỏi** và xem mã bộ đề:
+
+- Bộ đề từ 901 đến 914: câu đã nhập từ lần trước. Bỏ qua là đúng.
+- Không thuộc các bộ này: đó là một câu có sẵn trong kho. Đừng ghi đè. Thêm câu của ta thành câu mới bằng cách nhập tệp trên trình duyệt và chọn **Thêm thành câu mới** cho riêng dòng đó. Chỉ làm một lần.
+
+### Nếu không dùng được lệnh
+
+Vẫn ở thẻ **Nhập tệp**, chọn **Câu hỏi**, nhờ người dùng chọn tệp, để trống Bộ đề số, Chương, Học kì, bấm **Kiểm tệp**, xem các nhóm "Mới", "Trùng", "Có lỗi", rồi bấm **Nhập N câu hỏi**. Kết quả giống như dùng lệnh.
+
+## 4. Bước B: nhập câu có hình
+
+Lệnh `gst-nhap.mjs` không nhận tệp Word. Phần này làm trên trình duyệt. Nếu không tự chọn được tệp, nhờ người dùng kéo tệp vào ô.
+
+### Tải tệp
+
+Mở **Nhập đề** (`/staff/imports`). Học kì chọn chung cho cả lần gửi, nên gửi hai lần:
+
+| Lần gửi | Tệp | Mã chương trình | Học kì | Bộ đề số, đặt cho từng tệp |
+| --- | --- | --- | --- | --- |
+| 1 | `bo-hk1/nhap-2-…docx`, `bo-hk1b/nhap-2-…docx` | `MATH-9` | 1 | 911 và 913 |
+| 2 | `bo-hk2/nhap-2-…docx`, `bo-hk2b/nhap-2-…docx` | `MATH-9` | 2 | 912 và 914 |
+
+Các tệp Word trùng tên nhau, nên kéo từng tệp một và đặt số bộ ngay. Ô **Nguồn quyền sử dụng** ghi "đề tự soạn". Bấm **Tải lên**.
+
+Nên gửi thử riêng tệp nhỏ nhất, `bo-hk1b/nhap-2-cau-co-hinh.docx` (29 câu), làm hết bước B cho tệp đó, thấy ổn rồi mới gửi ba tệp kia.
+
+Chờ trạng thái **Chờ kiểm nội dung**. Số câu đọc được phải là 46, 29, 59, 38 cho 911, 913, 912, 914. Thiếu câu thì báo lại, đừng nhập câu đó bằng tay.
+
+### Kiểm nội dung
+
+Mở **Kiểm nội dung** (`/staff/check`). So từng câu với tệp gốc hoặc với `toan9-…-de.pdf` cùng thư mục: đủ hình, hình đúng câu, bốn phương án, đáp án đúng.
+
+- Câu đúng: bấm xác nhận. Câu không có cờ có thể xác nhận cả loạt sau khi đã xem. Xác nhận rồi thì không sửa ở đây được nữa.
+- **Không sửa chữ của đề hay phương án.** Tệp `nhap-3` nhận ra câu theo đúng nội dung đề, sửa một chữ là không khớp nữa.
+- Câu hiện sai: chưa xác nhận, ghi số câu và báo lại.
+
+### Phân loại
+
+Sau khi xác nhận, máy tự phân loại từng câu. Mở **Câu hỏi đã nhập** (`/staff/questions`) và lọc `MATH-9`.
+
+- Thẻ **Chưa phân loại**: câu nào máy giữ lại thì bấm **Phân loại**, chọn theo bảng [phan-loai-cau-co-hinh.md](phan-loai-cau-co-hinh.md) (kỹ năng chính, kỹ năng phụ, độ khó, thời gian, họ câu), rồi bấm **Lưu phân loại**.
+- Tìm họ câu bằng đúng tên trong bảng. Chỉ có hai họ phải chọn **Tạo họ mới**, đã đánh dấu trong bảng. Chép đúng từng chữ, vì tên họ tạo xong thì chưa sửa được.
+- Bỏ đánh dấu ô "Dùng họ này cho cả các câu cùng dạng", trừ khi mọi câu cùng dạng đều có họ đó trong bảng.
+- Thẻ **Đã phân loại**: so họ câu do máy chọn với bảng. **Họ câu không đổi được sau khi duyệt.** Câu nào sai họ thì ghi lại cho người dùng để chưa duyệt câu đó. Kỹ năng chính, độ khó và thời gian sai thì không sao, bước D sẽ sửa.
+
+## 5. Bước C: người dùng duyệt
+
+Báo cho người dùng biết đã nhập bao nhiêu câu, câu nào cần để lại, rồi chờ. Người dùng duyệt câu của bước A ở **Kho câu hỏi**, trạng thái **Chờ duyệt**, và câu có hình ở **Nhập đề → tên tệp → Câu nháp**. Nếu web báo "Bấm Tải hình trước" thì mở câu, tải hình cho hiện ra rồi duyệt lại.
+
+## 6. Bước D: bổ sung cho câu có hình
+
+Chỉ làm khi câu có hình của bộ đó đã được duyệt. Lần này các dòng phải hiện là **trùng**, vì câu đã có trong kho, và phải chọn ghi đè:
+
+```sh
+node gst-nhap.mjs xem  bo-hk1b/nhap-3-bo-sung-cho-cau-co-hinh.xlsx --mon MATH-9
+node gst-nhap.mjs nhap bo-hk1b/nhap-3-bo-sung-cho-cau-co-hinh.xlsx --mon MATH-9 --trung ghi-de
+```
+
+`xem` phải báo 29 dòng trùng (có thể có vài dòng "không đổi gì"), 0 dòng mới, 0 lỗi. Làm tương tự với `bo-hk1` (46), `bo-hk2` (59), `bo-hk2b` (38).
+
+- Dòng báo lỗi "Đề có dấu ⟦hình:…⟧ của một hình mà câu này không có": câu đó chưa được duyệt, hoặc chữ của đề đã bị sửa. Tìm câu đó và xử lý trước, rồi chạy lại `xem`.
+- Ghi đè giữ nguyên hình, họ câu và kỹ năng phụ. Tệp bổ sung kỹ năng chính, độ khó, thời gian, chương, học kì, bộ đề và lời giải.
+- `--trung ghi-de` chỉ dùng cho các tệp `nhap-3`. Không dùng cho tệp nào khác.
+
+**Bước E:** ghi đè tạo ra bản mới chờ duyệt. Học sinh vẫn thấy bản cũ cho đến khi người dùng duyệt lần nữa.
+
+## 7. Bước F: kiểm đã vào đủ
+
+Mở **Kho câu hỏi → Lớp 9, Toán → Bộ đề**:
+
+| Bộ đề | 901 | 902 | 903 | 904 | 911 | 912 | 913 | 914 | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Số câu phải có | 25 | 25 | 25 | 25 | 100 | 100 | 100 | 100 | 500 |
+
+- Chạy lại `xem` với từng tệp `nhap-1`, `nhap-3` và `toan9-100-cau.xlsx`: không còn dòng mới, không có lỗi.
+- Trong thẻ **Câu hỏi**, lọc **Chờ duyệt** và **Bị trả lại** để biết còn câu nào chưa xong.
+- Mở mỗi bộ ít nhất năm câu, trong đó có câu có hình: hình hiện rõ, công thức đúng, đáp án khớp bảng đáp án trong `toan9-…-loi-giai.pdf`.
+
+## 8. Khi gặp lỗi
+
+| Hiện tượng | Cách xử lý |
+| --- | --- |
+| Mất mạng giữa chừng khi `nhap` | Chạy lại đúng lệnh cũ. Dòng đã nhập không bị thêm lần nữa. |
+| Mã ghép hết hạn, khóa bị thu hồi hoặc quá 30 ngày | Nhờ người dùng lấy mã mới rồi `ghep` lại. |
+| Lệnh báo không nhận kỹ năng `M9-…` | Danh mục trên web khác với tệp. Dừng, chép nguyên văn lỗi và báo lại. Không tự đổi mã. |
+| Tệp Word đứng quá 30 phút ở **Đang đọc tệp** | Bấm **Đọc lại** một lần. Vẫn đứng thì báo lại. |
+| Tải nhầm tệp hoặc nhầm số bộ | Bộ đề số và học kì sửa được ở trang của lần nhập đó. **Xoá lần nhập** là xoá hẳn, nên hỏi người dùng trước. |
+| Thấy câu sai | Không duyệt câu đó. Ghi bộ, số câu, chỗ sai. Sửa ở `cong-cu/` theo README rồi xuất tệp mới. |
+
+Lệnh kết thúc với mã 0 khi mọi dòng xong, mã 1 khi còn dòng cần xem.
+
+## 9. Báo lại khi xong
+
+Ghi số câu đã nhập theo từng bộ, số câu đang chờ duyệt, các câu để lại kèm lý do, và chỗ nào trên web khác với hướng dẫn này. Sửa luôn tệp này nếu có bước không đúng thực tế.
