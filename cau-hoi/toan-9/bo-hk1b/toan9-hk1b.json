@@ -1072,7 +1072,9 @@
    "$a < 5$"
   ],
   "loiGiai": [
-   "Tính chất bắc cầu: $a > b$ và $b > 5$ suy ra $a > 5$."
+   "Hai bất đẳng thức $a > b$ và $b > 5$ cùng chiều và cùng có $b$.",
+   "Tính chất bắc cầu: nếu $x > y$ và $y > z$ thì $x > z$.",
+   "Áp dụng cho $a > b$ và $b > 5$, ta được $a > 5$."
   ]
  },
  {
@@ -1453,7 +1455,9 @@
    "$\\pm 0{,}9$"
   ],
   "loiGiai": [
-   "$0{,}9 > 0$ và $0{,}9^2 = 0{,}81$ nên $\\sqrt{0{,}81} = 0{,}9$."
+   "Căn bậc hai số học của $0{,}81$ là số không âm có bình phương bằng $0{,}81$.",
+   "Viết dưới dạng phân số: $0{,}81 = \\frac{81}{100}$, với $81 = 9^2$ và $100 = 10^2$.",
+   "Vậy $\\sqrt{0{,}81} = \\frac{9}{10} = 0{,}9$."
   ]
  },
  {
@@ -1718,7 +1722,9 @@
    "$36$"
   ],
   "loiGiai": [
-   "$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{12 \\cdot 3} = \\sqrt{36} = 6$."
+   "Nhân hai căn bậc hai thì nhân hai số trong dấu căn: $\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{12 \\cdot 3}$.",
+   "Tính trong dấu căn: $\\sqrt{12 \\cdot 3} = \\sqrt{36}$.",
+   "Vì $6 > 0$ và $6^2 = 36$ nên kết quả là $6$."
   ]
  },
  {
@@ -1755,7 +1761,9 @@
    "$7$"
   ],
   "loiGiai": [
-   "$\\sqrt{98} : \\sqrt{2} = \\sqrt{98 : 2} = \\sqrt{49} = 7$."
+   "Chia hai căn bậc hai thì chia hai số trong dấu căn: $\\sqrt{98} : \\sqrt{2} = \\sqrt{98 : 2}$.",
+   "Tính trong dấu căn: $\\sqrt{98 : 2} = \\sqrt{49}$.",
+   "Vì $7 > 0$ và $7^2 = 49$ nên kết quả là $7$."
   ]
  },
  {
@@ -1906,7 +1914,9 @@
    "$25\\sqrt{3}$"
   ],
   "loiGiai": [
-   "$\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}$."
+   "Tách $75$ thành tích có một thừa số là số chính phương: $75 = 25 \\cdot 3$.",
+   "Khai căn từng thừa số: $\\sqrt{75} = \\sqrt{25} \\cdot \\sqrt{3}$.",
+   "Vì $\\sqrt{25} = 5$ nên $\\sqrt{75} = 5\\sqrt{3}$."
   ]
  },
  {
@@ -1943,7 +1953,8 @@
    "$-\\sqrt{12}$"
   ],
   "loiGiai": [
-   "Dấu trừ giữ ở ngoài: $-3\\sqrt{2} = -\\sqrt{3^2 \\cdot 2} = -\\sqrt{18}$."
+   "Giữ dấu trừ ở ngoài, đưa $3$ vào trong dấu căn thành $3^2$: $-3\\sqrt{2} = -\\sqrt{3^2 \\cdot 2}$.",
+   "Tính trong dấu căn: $3^2 \\cdot 2 = 9 \\cdot 2 = 18$, vậy $-3\\sqrt{2} = -\\sqrt{18}$."
   ]
  },
  {
@@ -1980,7 +1991,9 @@
    "$\\frac{3\\sqrt{5}}{5}$"
   ],
   "loiGiai": [
-   "$\\sqrt{\\frac{3}{5}} = \\sqrt{\\frac{3 \\cdot 5}{5^2}} = \\frac{\\sqrt{15}}{5}$."
+   "Nhân cả tử và mẫu với $5$ để mẫu thành một bình phương: $\\frac{3}{5} = \\frac{3 \\cdot 5}{5^2}$.",
+   "Khai căn tử và mẫu: $\\sqrt{\\frac{3}{5}} = \\frac{\\sqrt{3 \\cdot 5}}{\\sqrt{5^2}}$.",
+   "Vì $\\sqrt{5^2} = 5$ nên $\\sqrt{\\frac{3}{5}} = \\frac{\\sqrt{15}}{5}$."
   ]
  },
  {
@@ -2171,7 +2184,9 @@
    "$0{,}3$"
   ],
   "loiGiai": [
-   "$0{,}3^3 = 0{,}027$ nên $\\sqrt[3]{0{,}027} = 0{,}3$."
+   "Căn bậc ba của $0{,}027$ là số có lập phương bằng $0{,}027$.",
+   "Viết dưới dạng phân số: $0{,}027 = \\frac{27}{1\\,000}$, với $27 = 3^3$ và $1\\,000 = 10^3$.",
+   "Vậy $\\sqrt[3]{0{,}027} = \\frac{3}{10} = 0{,}3$."
   ]
  },
  {
@@ -2284,7 +2299,9 @@
    "$\\tan 55^\\circ$"
   ],
   "loiGiai": [
-   "$35^\\circ + 55^\\circ = 90^\\circ$ nên $\\tan 35^\\circ = \\cot 55^\\circ$."
+   "Nếu hai góc phụ nhau thì tang của góc này bằng côtang của góc kia.",
+   "Góc phụ với góc $35^\\circ$ là $90^\\circ - 35^\\circ = 55^\\circ$.",
+   "Vậy $\\tan 35^\\circ = \\cot 55^\\circ$."
   ]
  },
  {
@@ -2779,7 +2796,9 @@
    "cách $O$ một khoảng bằng 4 cm"
   ],
   "loiGiai": [
-   "Đường tròn tâm $O$ bán kính $R$ gồm tất cả các điểm cách $O$ một khoảng bằng $R$."
+   "Kí hiệu $(O; 4$ cm$)$ cho biết đường tròn có tâm $O$ và bán kính $R = 4$ cm.",
+   "Điểm cách $O$ một khoảng nhỏ hơn $R$ nằm bên trong đường tròn, lớn hơn $R$ nằm bên ngoài.",
+   "Vậy đường tròn gồm tất cả các điểm cách $O$ một khoảng bằng $4$ cm."
   ]
  },
  {
@@ -3234,7 +3253,9 @@
    "$5\\pi$ cm²"
   ],
   "loiGiai": [
-   "$S = \\frac{l \\cdot R}{2} = \\frac{5\\pi \\cdot 6}{2} = 15\\pi$ (cm²)."
+   "Biết độ dài cung $l$ và bán kính $R$ thì diện tích hình quạt là $S = \\frac{l \\cdot R}{2}$.",
+   "Thay $l = 5\\pi$, $R = 6$: $S = \\frac{5\\pi \\cdot 6}{2}$.",
+   "Tính: $S = \\frac{30\\pi}{2} = 15\\pi$ (cm²)."
   ]
  },
  {
@@ -3309,7 +3330,9 @@
    "$251{,}3$ cm"
   ],
   "loiGiai": [
-   "$l = \\frac{36}{180} \\cdot \\pi \\cdot 40 = 8\\pi \\approx 25{,}1$ (cm)."
+   "Đầu con lắc đi trên một cung tròn có bán kính $40$ cm và số đo $36^\\circ$.",
+   "Thay vào công thức độ dài cung $l = \\frac{n}{180} \\pi R$: $l = \\frac{36}{180} \\cdot \\pi \\cdot 40$.",
+   "Tính: $l = 8\\pi \\approx 25{,}1$ (cm)."
   ]
  },
  {
@@ -3423,7 +3446,9 @@
    "Không giao nhau"
   ],
   "loiGiai": [
-   "$d = 7$ cm $> R = 5$ cm nên $a$ và $(O)$ không có điểm chung."
+   "So sánh khoảng cách $d$ từ $O$ đến $a$ với bán kính $R$: $d = 7$ cm, $R = 5$ cm.",
+   "Vì $7 > 5$ nên $d > R$.",
+   "Khi $d > R$, đường thẳng và đường tròn không có điểm chung, vậy $a$ và $(O)$ không giao nhau."
   ]
  },
  {
@@ -3460,7 +3485,9 @@
    "$a$ đi qua $A$ và cắt đường tròn tại một điểm khác"
   ],
   "loiGiai": [
-   "Đường thẳng đi qua một điểm của đường tròn và vuông góc với bán kính đi qua điểm đó là tiếp tuyến."
+   "Tiếp tuyến của $(O)$ tại $A$ có đúng một điểm chung với đường tròn là điểm $A$.",
+   "Khoảng cách từ $O$ đến tiếp tuyến bằng bán kính, tức là bằng $OA$.",
+   "$OA$ là khoảng cách từ $O$ đến $a$ khi $a$ đi qua $A$ và vuông góc với $OA$."
   ]
  },
  {
