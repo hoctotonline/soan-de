@@ -59,7 +59,7 @@ for i, k in enumerate(CAU, 1):
         if not eval(k["c"], dict(ENV)): loi.append(ma+" điều kiện kiểm không đúng")
     else: dem["doc"] += 1; print("Chỉ đọc lại bằng mắt:", ma)
     rnd.shuffle(ds)
-    hang.append(["", k["de_bai"], *ds, "", "", "ABCD"[ds.index(k["dung"])], k["ky_nang"], k["ho"], CHUONG[k["ky_nang"]], 1 if k["chuong"]<=5 else 2,
+    hang.append(["", k["de_bai"], *ds, "", "", "ABCD"[ds.index(k["dung"])], k["ky_nang"], k["ho"], "Đường tròn" if k["ho"] == "Tính số đo cung" else CHUONG[k["ky_nang"]], 1 if k["chuong"]<=5 else 2,
                  BO_DE[k["de"]], k["kho"], k["giay"], "\n\n".join(k["loi_giai"]), ""])
 print(len(CAU), "câu;", dem, "; mỗi đề:", [sum(k["de"]==d for k in CAU) for d in (1,2,3,4)], "; khóa:", {c:sum(h[8]==c for h in hang) for c in "ABCD"})
 if loi: print("LỖI", *loi, sep="\n"); sys.exit(1)

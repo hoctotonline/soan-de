@@ -10,11 +10,30 @@ Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư
 | `cong-cu/hk/` | Câu hỏi và công cụ của hai bộ học kì |
 | `cong-cu/*.py` | Câu hỏi và công cụ của bộ đầu tiên |
 
+## Bộ nào đã sẵn sàng nhập
+
+Rà lại ngày 27/12/2026: giải lại từng câu, đối chiếu đáp án, lời giải, hình và bài học; không còn câu trùng giữa các bộ.
+
+| Bộ | Mã trên web | Số câu | Tệp nhập | Tình trạng |
+| --- | --- | --- | --- | --- |
+| Bốn đề giữa kì, cuối kì | 901 đến 904 | 4 × 25 | `cau-hoi/toan-9/toan9-100-cau.xlsx` | Sẵn sàng, không có hình |
+| Học kì I | 911 | 100 | `cau-hoi/toan-9/bo-hk1/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 46 câu có hình |
+| Học kì II | 912 | 100 | `cau-hoi/toan-9/bo-hk2/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 59 câu có hình |
+
+"Sẵn sàng" nghĩa là tệp đã qua bộ đọc tệp trong mã nguồn của web. Chưa có bộ nào được nhập lên web thật.
+
+### Người làm tiếp cần biết
+
+- Mọi câu có bốn phương án và đúng một đáp án đúng. Câu nhập vào ở trạng thái chờ duyệt, người có quyền mới được duyệt.
+- Không sửa trực tiếp tệp `.xlsx`, `.docx`, `.pdf`. Sửa câu trong `cong-cu/`, chạy lại chương trình xuất rồi nhập tệp mới.
+- Web nhận ra câu đã có theo nội dung đề bài. Sửa đề bài của câu đã nhập rồi nhập lại thì thành câu mới, phải ngừng dùng câu cũ.
+- Hai bộ học kì phủ đủ 32 bài trong sách Kết nối tri thức. Bài học của từng câu ghi trong `thuoc-tinh-*.xlsx`.
+
 ## Hai bộ học kì
 
 | Bộ | Mã trên web | Phạm vi | Câu có hình | Biết / Hiểu / Vận dụng |
 | --- | --- | --- | --- | --- |
-| HK1 | 911 | Chương I đến V | 46 | 28 / 38 / 34 |
+| HK1 | 911 | Chương I đến V | 46 | 26 / 39 / 35 |
 | HK2 | 912 | Chương VI đến X | 59 | 38 / 33 / 29 |
 
 ### Nhập một bộ lên web, đúng thứ tự

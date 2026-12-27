@@ -7,7 +7,7 @@ from sympy.parsing.sympy_parser import parse_expr, standard_transformations, imp
 sys.path.insert(0, str(Path(__file__).parent))
 from khung import CAU
 import hk1, hk2
-from thuoc_tinh import HO, CHUONG, DM
+from thuoc_tinh import HO, CHUONG, DM, tt
 x, y, m = symbols("x y m")
 def rad(d): return d*pi/180
 ENV = {**{k: v for k, v in globals().items() if not k.startswith("_")}, "rad": rad}
@@ -33,7 +33,7 @@ def _xep(k, r):
         r.shuffle(ds); q = sorted(ds, key=lambda d: d[0].startswith(("Không", "Vô số"))); lan.append((dem["ABCD"[[d for d, _ in q].index(k["dung"])]], len(lan), q))
     return min(lan)[2]
 def nap():
-    loi, dem, thay, r = [], dict(tinh=0, dieu_kien=0, doc=0), set(), random.Random(911912); thu = [k for _, k in CHUONG]
+    loi, dem, thay, r = [], dict(tinh=0, dieu_kien=0, doc=0), set(), random.Random(911912); thu = [c for c, _ in CHUONG]
     ra = []
     for k in CAU:
         ma = f"{k['bo']} {k['ho']}: {k['de'][:55]}"; t = [k["dung"], *(d for d, _ in k["sai"])]
@@ -52,8 +52,8 @@ def nap():
             dem["dieu_kien"] += 1
             if not eval(k["c"], dict(ENV)): loi.append(ma+" | điều kiện kiểm không đúng")
         else: dem["doc"] += 1
-        ra.append(k)
-    ra.sort(key=lambda k: (k["bo"], next(i for i, ks in enumerate(thu) if k["ho"].rsplit(".", 1)[0] in ks.split()), HO[k["ho"]]["bai"], "BHV".index(k["muc"]), k["kho"]))
+        k["h"] = tt(k); ra.append(k)
+    ra.sort(key=lambda k: (k["bo"], thu.index(k["h"]["chuong"]), k["h"]["bai"], "BHV".index(k["muc"]), k["kho"]))
     n = {}
     for k in ra:
         n[k["bo"]] = n.get(k["bo"], 0)+1; k["so"] = n[k["bo"]]; k["ma"] = f"T9-{k['bo']}-{k['so']:03d}"; k["pa"] = _xep(k, r); k["chu"] = "ABCD"[[d for d, _ in k["pa"]].index(k["dung"])]; _DUNG.setdefault(k["bo"], dict.fromkeys("ABCD", 0))[k["chu"]] += 1

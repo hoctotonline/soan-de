@@ -27,7 +27,7 @@ def trang(k, KT, hinh):
     img = ""
     if k["hinh"]: w, h = k["co"]; z = min(1, 560/w, 260/h); img = f'<img src="{(hinh/(k["ma"]+".png")).as_uri()}" width="{w*z:.0f}">'
     de = f'<div class="c"><b>Câu {k["so"]}.</b> {f(k["de"])}{img}<div class="a" style="grid-template-columns:repeat({cot},1fr)">'+"".join(f'<div><b>{c}.</b> {f(d)}</div>' for c, (d, _) in zip("ABCD", k["pa"]))+"</div></div>"
-    giai = f'<div class="g"><b>Câu {k["so"]}. Chọn {k["chu"]}.</b> <span class="e">{MUC[k["muc"]]}, bài {HO[k["ho"]]["bai"]}</span>'+"".join(f"<div>{f(b)}</div>" for b in k["giai"])+"</div>"
+    giai = f'<div class="g"><b>Câu {k["so"]}. Chọn {k["chu"]}.</b> <span class="e">{MUC[k["muc"]]}, bài {k["h"]["bai"]}</span>'+"".join(f"<div>{f(b)}</div>" for b in k["giai"])+"</div>"
     return de, giai
 def pdf(ds):
     js = """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const [h,p] of JSON.parse(require('fs').readFileSync(0))){const g=await b.newPage();await g.goto('file://'+h,{waitUntil:'networkidle'});
@@ -54,7 +54,7 @@ def bang(ws, cot, hang, rong):
 COT = ["Mã câu","Đề bài",*["Đáp án "+c for c in "ABCDEF"],"Đáp án đúng","Kỹ năng","Họ câu","Chương","Học kì","Bộ đề","Độ khó","Thời gian (giây)","Lời giải","Mẹo tính"]
 RONG = [10,60,22,22,22,22,8,8,10,16,34,40,8,8,8,12,70,12]
 def dong_web(k, de=None, pa=None):
-    h = HO[k["ho"]]; return ["", de or k["de"].replace("<br>", "\n"), *(pa or [d for d, _ in k["pa"]]), "", "", k["chu"], h["kn"], h["ho"], h["chuong"], k["bo"][2], str(SO_DE[k["bo"]]), str(k["kho"]), str(k["giay"]), "\n\n".join(k["giai"]), ""]
+    h = k["h"]; return ["", de or k["de"].replace("<br>", "\n"), *(pa or [d for d, _ in k["pa"]]), "", "", k["chu"], h["kn"], h["ho"], h["chuong"], k["bo"][2], str(SO_DE[k["bo"]]), str(k["kho"]), str(k["giay"]), "\n\n".join(k["giai"]), ""]
 def web(tep, hang):
     wb = Workbook(); wb.active.title = "Câu hỏi"; bang(wb.active, COT, hang, RONG); wb.save(tep)
 def doc_lai(tep, repo):
@@ -79,7 +79,7 @@ def main(repo):
         for i in range(0, 100, 20): gi += "<tr>"+"".join(f"<td>{k['so']}<br><b>{k['chu']}</b></td>" for k in ks[i:i+20])+"</tr>"
         gi += "</table>"; ch = None
         for k in ks:
-            d, g = trang(k, KT, hinh); c = HO[k["ho"]]["chuong"]
+            d, g = trang(k, KT, hinh); c = k["h"]["chuong"]
             if c != ch: de += f"<h2>{c}</h2>"; gi += f"<h2>{c}</h2>"; ch = c
             de += d; gi += g
         for ten, noi in (("de", de), ("loi-giai", gi)): (tam/f"{b}-{ten}.html").write_text(dau+noi); viec.append([str(tam/f"{b}-{ten}.html"), str(thu/f"toan9-{b.lower()}-{ten}.pdf")])
@@ -93,11 +93,11 @@ def main(repo):
         k0 = ["Mã","Câu","Bộ đề","Học kì","Chương","Bài","Tên bài","Yêu cầu cần đạt","Mã kỹ năng chính","Kỹ năng chính","Kỹ năng phụ","Kỹ năng cần có trước","Họ câu","Mức độ","Độ khó (1-5)","Thời gian (giây)","Năng lực","Dạng câu gốc trong đề thật","Có hình","Mã hình","Đáp án đúng",*[f"Lỗi khi chọn {c}" for c in "ABCD"],"Đề bài"]
         hang = []
         for k in ks:
-            h = HO[k["ho"]]; k["tt"] = dict(zip(k0, [k["ma"], k["so"], SO_DE[b], int(b[2]), h["chuong"], h["bai"], h["ten_bai"], h["yccd"], h["kn"], h["ten_kn"], ", ".join(k["phu"]), ", ".join(h["tien_de"]), h["ho"], MUC[k["muc"]], k["kho"], k["giay"], NL[k["nl"]], DANG[k["dang"]], "Có" if k["hinh"] else "Không", k["dau"], k["chu"], *(e for _, e in k["pa"]), k["de"].replace("<br>", "\n")])); hang.append(list(k["tt"].values()))
+            h = k["h"]; k["tt"] = dict(zip(k0, [k["ma"], k["so"], SO_DE[b], int(b[2]), h["chuong"], h["bai"], h["ten_bai"], h["yccd"], h["kn"], h["ten_kn"], ", ".join(k["phu"]), ", ".join(h["tien_de"]), h["ho"], MUC[k["muc"]], k["kho"], k["giay"], NL[k["nl"]], DANG[k["dang"]], "Có" if k["hinh"] else "Không", k["dau"], k["chu"], *(e for _, e in k["pa"]), k["de"].replace("<br>", "\n")])); hang.append(list(k["tt"].values()))
         wb = Workbook(); wb.active.title = "Thuộc tính câu"; bang(wb.active, k0, hang, [13,6,7,7,30,6,34,44,15,26,14,16,34,11,8,9,20,16,8,15,8,30,30,30,30,60]); wb.active.auto_filter.ref = wb.active.dimensions
         mt = wb.create_sheet("Ma trận"); dong = []
         for c, _ in CHUONG:
-            m = [k for k in ks if HO[k["ho"]]["chuong"] == c]
+            m = [k for k in ks if k["h"]["chuong"] == c]
             if m: n = Counter(k["muc"] for k in m); g = Counter(k["dang"] for k in m); dong.append([c, *(n[x] for x in "BHV"), len(m), *(g[x] for x in DANG), sum(1 for k in m if k["hinh"])])
         dong.append(["Tổng", *(sum(d[i] for d in dong) for i in range(1, 10))]); bang(mt, ["Chương", *MUC.values(), "Số câu", *DANG.values(), "Câu có hình"], dong, [46]+[12]*9)
         wb.save(thu/f"thuoc-tinh-{b.lower()}.xlsx"); print(*dong, sep="\n")

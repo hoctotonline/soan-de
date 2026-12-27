@@ -3,8 +3,8 @@ from khung import q
 
 # ---------- ĐỀ 3 · GIỮA HỌC KÌ II ----------
 D = 3
-q(D,6,"M9-PARAB","Tính giá trị của hàm số y = ax²",1,45,r"Cho hàm số $y = -\frac{1}{2}x^2$. Giá trị của $y$ khi $x = -4$ là",r"$-8$",[r"$8$",r"$4$",r"$-4$"],
-  [r"Thay $x = -4$: $y = -\frac{1}{2} \cdot (-4)^2 = -\frac{1}{2} \cdot 16 = -8$."],v="-Rational(1,2)*(-4)**2")
+q(D,6,"M9-PARAB","Tính giá trị của hàm số y = ax²",1,45,r"Cho hàm số $y = \frac{2}{3}x^2$. Giá trị của $y$ khi $x = -3$ là",r"$6$",[r"$-6$",r"$4$",r"$-2$"],
+  [r"Thay $x = -3$: $y = \frac{2}{3} \cdot (-3)^2 = \frac{2}{3} \cdot 9 = 6$."],v="Rational(2,3)*(-3)**2")
 q(D,6,"M9-PARAB","Tìm a khi biết điểm thuộc đồ thị",2,60,r"Đồ thị hàm số $y = ax^2$ ($a \ne 0$) đi qua điểm $M(-3; 18)$. Giá trị của $a$ là",r"$2$",[r"$-2$",r"$-6$",r"$6$"],
   [r"Thay tọa độ điểm $M$ vào hàm số: $18 = a \cdot (-3)^2 = 9a$.",r"Suy ra $a = 2$."],v="Rational(18,9)")
 q(D,6,"M9-PARAB","Nhận ra hàm số từ đồ thị",2,60,r"Một parabol có đỉnh là gốc tọa độ $O$, nằm phía trên trục hoành và đi qua điểm $(2; 1)$. Đó là đồ thị của hàm số nào?",r"$y = \frac{1}{4}x^2$",[r"$y = -\frac{1}{4}x^2$",r"$y = 4x^2$",r"$y = \frac{1}{2}x^2$"],
@@ -37,22 +37,22 @@ q(D,6,"M9-QUAD-WORD","Bài toán chuyển động dẫn tới phương trình b�
   [r"Gọi tốc độ dự định là $x$ (km/h), $x > 0$. Ta có $\frac{60}{x} - \frac{60}{x + 3} = 1$.",r"Khử mẫu: $60(x + 3) - 60x = x(x + 3)$, hay $x^2 + 3x - 180 = 0$.",r"$\Delta = 9 + 720 = 729 = 27^2$; $x = \frac{-3 + 27}{2} = 12$ (nhận), nghiệm $-15$ loại."],v="[r for r in solve(60/x-60/(x+3)-1,x) if r>0][0]")
 q(D,9,"M9-ANGLE","Góc nội tiếp và góc ở tâm cùng chắn một cung",1,60,r"Trong đường tròn $(O)$, góc nội tiếp $ACB$ và góc ở tâm $AOB$ cùng chắn cung nhỏ $AB$. Biết $\widehat{AOB} = 96^\circ$. Số đo góc $ACB$ là",r"$48^\circ$",[r"$96^\circ$",r"$192^\circ$",r"$84^\circ$"],
   [r"Góc nội tiếp bằng nửa số đo góc ở tâm cùng chắn một cung.",r"$\widehat{ACB} = \frac{96^\circ}{2} = 48^\circ$."],v="Rational(96,2)")
-q(D,9,"M9-ANGLE","Góc nội tiếp chắn nửa đường tròn",2,60,r"Cho đường tròn đường kính $AB$ và điểm $C$ thuộc đường tròn ($C$ khác $A$ và $B$). Biết $\widehat{BAC} = 28^\circ$. Số đo góc $ABC$ là",r"$62^\circ$",[r"$28^\circ$",r"$56^\circ$",r"$90^\circ$"],
-  [r"Góc $ACB$ là góc nội tiếp chắn nửa đường tròn nên $\widehat{ACB} = 90^\circ$.",r"$\widehat{ABC} = 90^\circ - 28^\circ = 62^\circ$."],v="90-28")
+q(D,9,"M9-ANGLE","Góc nội tiếp chắn nửa đường tròn",2,60,r"Cho đường tròn đường kính $AB$ và điểm $C$ thuộc đường tròn ($C$ khác $A$ và $B$). Biết $\widehat{BAC} = 37^\circ$. Số đo góc $ABC$ là",r"$53^\circ$",[r"$37^\circ$",r"$74^\circ$",r"$90^\circ$"],
+  [r"Góc $ACB$ là góc nội tiếp chắn nửa đường tròn nên $\widehat{ACB} = 90^\circ$.",r"$\widehat{ABC} = 90^\circ - 37^\circ = 53^\circ$."],v="90-37")
 q(D,9,"M9-ANGLE","Các góc nội tiếp cùng chắn một cung",2,60,r"Bốn điểm $M$, $N$, $P$, $Q$ cùng thuộc một đường tròn, $P$ và $Q$ nằm cùng phía đối với $MN$. Biết $\widehat{MPN} = 37^\circ$. Số đo góc $MQN$ là",r"$37^\circ$",[r"$74^\circ$",r"$143^\circ$",r"$53^\circ$"],
   [r"Vì $P$, $Q$ cùng phía với $MN$ nên hai góc nội tiếp $MPN$, $MQN$ cùng chắn cung $MN$.",r"Suy ra $\widehat{MQN} = \widehat{MPN} = 37^\circ$."])
 q(D,9,"M9-CIRC-TRI","Đường tròn ngoại tiếp tam giác vuông",2,60,r"Tam giác $ABC$ vuông tại $A$ có $AB = 7$ cm, $AC = 24$ cm. Bán kính đường tròn ngoại tiếp tam giác là",r"$12{,}5$ cm",[r"$25$ cm",r"$12$ cm",r"$15{,}5$ cm"],
   [r"$BC = \sqrt{7^2 + 24^2} = 25$ (cm).",r"Đường tròn ngoại tiếp tam giác vuông có đường kính là cạnh huyền nên $R = 25 : 2 = 12{,}5$ (cm)."],v="sqrt(49+576)/2")
 q(D,9,"M9-CIRC-TRI","Đường tròn ngoại tiếp hoặc nội tiếp tam giác đều",3,90,r"Tam giác đều có cạnh 12 cm. Bán kính đường tròn nội tiếp tam giác là",r"$2\sqrt{3}$ cm",[r"$4\sqrt{3}$ cm",r"$6\sqrt{3}$ cm",r"$6$ cm"],
   [r"Tam giác đều cạnh $a$ có bán kính đường tròn nội tiếp $r = \frac{a\sqrt{3}}{6}$.",r"$r = \frac{12\sqrt{3}}{6} = 2\sqrt{3}$ (cm)."],v="12*sqrt(3)/6")
-q(D,9,"M9-CIRC-TRI","Xác định tâm đường tròn",1,40,r"Tâm đường tròn ngoại tiếp một tam giác là giao điểm của",r"ba đường trung trực",[r"ba đường phân giác",r"ba đường trung tuyến",r"ba đường cao"],
-  [r"Điểm cách đều ba đỉnh của tam giác là giao điểm của ba đường trung trực.",r"Điểm đó là tâm đường tròn ngoại tiếp tam giác."])
-q(D,9,"M9-CYCLIC","Tính góc của tứ giác nội tiếp",2,75,r"Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{A} = 3\widehat{C}$. Số đo góc $C$ là",r"$45^\circ$",[r"$60^\circ$",r"$135^\circ$",r"$90^\circ$"],
-  [r"Trong tứ giác nội tiếp, tổng hai góc đối bằng $180^\circ$: $\widehat{A} + \widehat{C} = 180^\circ$.",r"$4\widehat{C} = 180^\circ$, suy ra $\widehat{C} = 45^\circ$."],v="Rational(180,4)")
+q(D,9,"M9-CIRC-TRI","Xác định tâm đường tròn",1,40,r"Tâm đường tròn nội tiếp một tam giác là giao điểm của",r"ba đường phân giác",[r"ba đường trung trực",r"ba đường trung tuyến",r"ba đường cao"],
+  [r"Tâm đường tròn nội tiếp cách đều ba cạnh của tam giác.",r"Điểm cách đều ba cạnh là giao điểm của ba đường phân giác."])
+q(D,9,"M9-CYCLIC","Tính góc của tứ giác nội tiếp",2,75,r"Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{B} - \widehat{D} = 40^\circ$. Số đo góc $B$ là",r"$110^\circ$",[r"$70^\circ$",r"$140^\circ$",r"$200^\circ$"],
+  [r"Trong tứ giác nội tiếp, tổng hai góc đối bằng $180^\circ$: $\widehat{B} + \widehat{D} = 180^\circ$.",r"Cộng với $\widehat{B} - \widehat{D} = 40^\circ$: $2\widehat{B} = 220^\circ$, suy ra $\widehat{B} = 110^\circ$."],v="Rational(180+40,2)")
 q(D,9,"M9-CYCLIC","Đường tròn ngoại tiếp hình chữ nhật, hình vuông",2,75,r"Hình vuông nội tiếp đường tròn bán kính 5 cm có độ dài cạnh là",r"$5\sqrt{2}$ cm",[r"$10$ cm",r"$5$ cm",r"$10\sqrt{2}$ cm"],
   [r"Đường chéo hình vuông là đường kính: $10$ cm.",r"Cạnh hình vuông: $\frac{10}{\sqrt{2}} = 5\sqrt{2}$ (cm)."],v="10/sqrt(2)")
-q(D,9,"M9-POLY","Tính góc của đa giác đều",2,60,r"Mỗi góc của hình bát giác đều (8 cạnh) có số đo là",r"$135^\circ$",[r"$120^\circ$",r"$108^\circ$",r"$144^\circ$"],
-  [r"Tổng các góc của đa giác 8 cạnh: $(8 - 2) \cdot 180^\circ = 1\,080^\circ$.",r"Mỗi góc: $1\,080^\circ : 8 = 135^\circ$."],v="Rational(6*180,8)")
+q(D,9,"M9-POLY","Tính góc của đa giác đều",2,60,r"Mỗi góc của đa giác đều 12 cạnh có số đo là",r"$150^\circ$",[r"$30^\circ$",r"$144^\circ$",r"$165^\circ$"],
+  [r"Tổng các góc của đa giác 12 cạnh: $(12 - 2) \cdot 180^\circ = 1\,800^\circ$.",r"Mỗi góc: $1\,800^\circ : 12 = 150^\circ$."],v="Rational(10*180,12)")
 
 # ---------- ĐỀ 4 · CUỐI HỌC KÌ II ----------
 D = 4
@@ -74,8 +74,8 @@ q(D,7,"M9-GROUP","Đếm tần số của một nhóm",2,60,r"Thời gian (phút
   [r"Nhóm $[10; 15)$ gồm các giá trị từ 10 đến nhỏ hơn 15.",r"Các giá trị đó là 12; 10; 14; 11 nên tần số là 4 (không tính 15)."],v="len([t for t in [8,12,15,20,10,14,5,17,11,9] if 10<=t<15])")
 q(D,7,"M9-GROUP","Tính tần số tương đối của một nhóm",3,75,r"Chiều cao của 40 học sinh được chia thành bốn nhóm $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$ với tần số lần lượt là 6; 14; 12; 8. Tần số tương đối của nhóm $[160; 165)$ là",r"$30\%$",[r"$12\%$",r"$35\%$",r"$20\%$"],
   [r"Tần số của nhóm $[160; 165)$ là 12, tổng số học sinh là 40.",r"Tần số tương đối: $\frac{12}{40} \cdot 100\% = 30\%$."],v="Rational(12,6+14+12+8)")
-q(D,7,"M9-DATA","Chọn biểu đồ phù hợp",1,45,r"Muốn thể hiện tỉ lệ phần trăm số học sinh chọn mỗi câu lạc bộ so với cả lớp, loại biểu đồ nào phù hợp nhất?",r"Biểu đồ hình quạt tròn",[r"Biểu đồ đoạn thẳng",r"Biểu đồ cột kép",r"Biểu đồ tranh"],
-  [r"Biểu đồ hình quạt tròn cho thấy tỉ lệ của mỗi phần so với toàn thể.",r"Vì vậy nó phù hợp nhất để thể hiện tỉ lệ phần trăm."])
+q(D,7,"M9-DATA","Chọn biểu đồ phù hợp",1,45,r"Muốn thể hiện sự thay đổi nhiệt độ của một thành phố theo từng giờ trong ngày, loại biểu đồ nào phù hợp nhất?",r"Biểu đồ đoạn thẳng",[r"Biểu đồ hình quạt tròn",r"Biểu đồ tranh",r"Biểu đồ cột kép"],
+  [r"Biểu đồ đoạn thẳng cho thấy rõ sự tăng, giảm của một đại lượng theo thời gian."])
 q(D,7,"M9-DATA","Phát hiện số liệu không hợp lí",2,60,r"Một bảng tần số tương đối ghi bốn giá trị lần lượt là $25\%$; $40\%$; $20\%$; $25\%$. Nhận xét nào đúng?",r"Bảng sai vì tổng các tần số tương đối bằng $110\%$",[r"Bảng đúng vì mỗi giá trị đều nhỏ hơn $100\%$",r"Bảng sai vì có hai giá trị bằng nhau",r"Bảng đúng vì có đủ bốn giá trị"],
   [r"Tổng các tần số tương đối phải bằng $100\%$.",r"Ở đây $25\% + 40\% + 20\% + 25\% = 110\%$ nên bảng có số liệu không hợp lí."],c="25+40+20+25==110")
 q(D,8,"M9-PROB","Đếm số phần tử của không gian mẫu",2,60,r"Một hộp có 4 thẻ ghi các số 1; 2; 3; 4. Rút lần lượt hai thẻ, không trả lại thẻ đầu, và ghi lại hai số theo thứ tự rút. Không gian mẫu có bao nhiêu phần tử?",r"$12$",[r"$16$",r"$6$",r"$8$"],
@@ -94,8 +94,8 @@ q(D,9,"M9-CYCLIC","Nhận biết tứ giác nội tiếp",2,60,r"Hình nào sau 
   [r"Tứ giác nội tiếp có tổng hai góc đối bằng $180^\circ$.",r"Hình thang cân có hai góc kề một đáy bằng nhau, hai góc kề một cạnh bên bù nhau, nên hai góc đối bù nhau.",r"Hình bình hành, hình thoi, hình thang vuông nói chung không có tính chất này."])
 q(D,9,"M9-POLY","Phép quay giữ nguyên hình",3,75,r"Phép quay thuận chiều tâm $O$ nào sau đây biến ngũ giác đều tâm $O$ thành chính nó?",r"Phép quay $144^\circ$",[r"Phép quay $90^\circ$",r"Phép quay $108^\circ$",r"Phép quay $120^\circ$"],
   [r"Ngũ giác đều không đổi khi quay quanh tâm một góc là bội của $\frac{360^\circ}{5} = 72^\circ$.",r"Trong các góc đã cho chỉ có $144^\circ = 2 \cdot 72^\circ$ thỏa mãn."],c="[a%72==0 for a in (144,90,108,120)]==[True,False,False,False]")
-q(D,9,"M9-POLY","Đa giác đều nội tiếp đường tròn",2,75,r"Lục giác đều nội tiếp đường tròn bán kính 7 cm có chu vi là",r"$42$ cm",[r"$21$ cm",r"$14\pi$ cm",r"$42\sqrt{3}$ cm"],
-  [r"Lục giác đều nội tiếp đường tròn có cạnh bằng bán kính: 7 cm.",r"Chu vi: $6 \cdot 7 = 42$ (cm)."],v="6*7")
+q(D,9,"M9-POLY","Đa giác đều nội tiếp đường tròn",2,75,r"Tam giác đều $ABC$ nội tiếp đường tròn tâm $O$. Số đo góc $AOB$ là",r"$120^\circ$",[r"$60^\circ$",r"$90^\circ$",r"$150^\circ$"],
+  [r"Ba đỉnh chia đường tròn thành ba cung bằng nhau.",r"Mỗi cung có số đo $360^\circ : 3 = 120^\circ$ nên $\widehat{AOB} = 120^\circ$."],v="360/3")
 q(D,10,"M9-SOLID","Diện tích và thể tích hình trụ",2,75,r"Một hộp sữa hình trụ có bán kính đáy 4 cm và chiều cao 9 cm. Diện tích xung quanh của hộp là",r"$72\pi$ cm²",[r"$144\pi$ cm²",r"$36\pi$ cm²",r"$104\pi$ cm²"],
   [r"$S_{xq} = 2\pi rh = 2\pi \cdot 4 \cdot 9 = 72\pi$ (cm²)."],v="2*pi*4*9")
 q(D,10,"M9-SOLID","Diện tích và thể tích hình nón",3,90,r"Hình nón có bán kính đáy 6 cm và đường sinh 10 cm. Thể tích hình nón là",r"$96\pi$ cm³",[r"$120\pi$ cm³",r"$288\pi$ cm³",r"$60\pi$ cm³"],

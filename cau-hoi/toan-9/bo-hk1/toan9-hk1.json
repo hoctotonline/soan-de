@@ -1274,44 +1274,6 @@
   "Chương": "Căn bậc hai và căn bậc ba",
   "Bài": 7,
   "Tên bài": "Căn bậc hai và căn thức bậc hai",
-  "Yêu cầu cần đạt": "Nhận biết và tính được căn bậc hai của số thực không âm",
-  "Mã kỹ năng chính": "M9-SQRT",
-  "Kỹ năng chính": "Căn bậc hai",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "",
-  "Họ câu": "Tính căn bậc hai của một số",
-  "Mức độ": "Biết",
-  "Độ khó (1-5)": 1,
-  "Thời gian (giây)": 35,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
-  "Có hình": "Không",
-  "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Bỏ sót căn dương",
-  "Lỗi khi chọn B": "Nhầm căn bậc hai với căn bậc hai số học",
-  "Lỗi khi chọn C": "Bình phương thay cho lấy căn",
-  "Lỗi khi chọn D": "",
-  "Đề bài": "Các căn bậc hai của $49$ là",
-  "phuongAn": [
-   "$-7$",
-   "$7$",
-   "$2\\,401$ và $-2\\,401$",
-   "$7$ và $-7$"
-  ],
-  "loiGiai": [
-   "Số dương $a$ có hai căn bậc hai đối nhau.",
-   "$7^2 = (-7)^2 = 49$ nên các căn bậc hai của $49$ là $7$ và $-7$."
-  ]
- },
- {
-  "Mã": "T9-HK1-035",
-  "Câu": 35,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Căn bậc hai và căn bậc ba",
-  "Bài": 7,
-  "Tên bài": "Căn bậc hai và căn thức bậc hai",
   "Yêu cầu cần đạt": "Tìm được điều kiện xác định của căn thức bậc hai",
   "Mã kỹ năng chính": "M9-SQRT",
   "Kỹ năng chính": "Căn bậc hai",
@@ -1325,17 +1287,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Sai dấu khi chuyển vế",
-  "Lỗi khi chọn B": "Đổi chiều khi chia cho số dương",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Loại cả trường hợp biểu thức trong căn bằng 0",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Đổi chiều khi chia cho số dương",
+  "Lỗi khi chọn B": "Sai dấu khi chuyển vế",
+  "Lỗi khi chọn C": "Loại cả trường hợp biểu thức trong căn bằng 0",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Căn thức $\\sqrt{2x + 10}$ xác định khi",
   "phuongAn": [
-   "$x \\ge 5$",
    "$x \\le -5$",
-   "$x \\ge -5$",
-   "$x > -5$"
+   "$x \\ge 5$",
+   "$x > -5$",
+   "$x \\ge -5$"
   ],
   "loiGiai": [
    "Căn thức xác định khi $2x + 10 \\ge 0$.",
@@ -1343,8 +1305,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-036",
-  "Câu": 36,
+  "Mã": "T9-HK1-035",
+  "Câu": 35,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1363,17 +1325,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Sắp theo thứ tự giảm dần",
-  "Lỗi khi chọn C": "So sánh nhầm √10 với √9",
-  "Lỗi khi chọn D": "So sánh hệ số ngoài căn, bỏ qua số trong căn",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "So sánh hệ số ngoài căn, bỏ qua số trong căn",
+  "Lỗi khi chọn B": "So sánh nhầm √10 với √9",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Sắp theo thứ tự giảm dần",
   "Đề bài": "Sắp xếp $2\\sqrt{3}$; $\\sqrt{10}$; $3$ theo thứ tự tăng dần.",
   "phuongAn": [
-   "$3$; $\\sqrt{10}$; $2\\sqrt{3}$",
-   "$2\\sqrt{3}$; $\\sqrt{10}$; $3$",
+   "$2\\sqrt{3}$; $3$; $\\sqrt{10}$",
    "$\\sqrt{10}$; $3$; $2\\sqrt{3}$",
-   "$2\\sqrt{3}$; $3$; $\\sqrt{10}$"
+   "$3$; $\\sqrt{10}$; $2\\sqrt{3}$",
+   "$2\\sqrt{3}$; $\\sqrt{10}$; $3$"
   ],
   "loiGiai": [
    "Đưa vào trong căn: $3 = \\sqrt{9}$, $2\\sqrt{3} = \\sqrt{12}$.",
@@ -1381,8 +1343,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-037",
-  "Câu": 37,
+  "Mã": "T9-HK1-036",
+  "Câu": 36,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1401,17 +1363,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Quên bình phương vế phải",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Lấy 3x + 1 = 10",
-  "Lỗi khi chọn D": "Sai dấu khi chuyển 1 sang vế phải",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Lấy 3x + 1 = 10",
+  "Lỗi khi chọn C": "Sai dấu khi chuyển 1 sang vế phải",
+  "Lỗi khi chọn D": "Quên bình phương vế phải",
   "Đề bài": "Nghiệm của phương trình $\\sqrt{3x + 1} = 5$ là",
   "phuongAn": [
-   "$x = \\frac{4}{3}$",
    "$x = 8$",
    "$x = 3$",
-   "$x = \\frac{26}{3}$"
+   "$x = \\frac{26}{3}$",
+   "$x = \\frac{4}{3}$"
   ],
   "loiGiai": [
    "Hai vế không âm, bình phương: $3x + 1 = 25$.",
@@ -1419,8 +1381,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-038",
-  "Câu": 38,
+  "Mã": "T9-HK1-037",
+  "Câu": 37,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1439,17 +1401,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "7c471c7d1350",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Chỉ lấy căn của diện tích một phần",
-  "Lỗi khi chọn C": "Nhầm diện tích với chu vi",
-  "Lỗi khi chọn D": "Chia đôi diện tích thay cho lấy căn",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Chia đôi diện tích thay cho lấy căn",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Chỉ lấy căn của diện tích một phần",
+  "Lỗi khi chọn D": "Nhầm diện tích với chu vi",
   "Đề bài": "Hình vuông $ABCD$ được ghép từ ba phần đều là hình chữ nhật có diện tích $12$ cm² như hình vẽ. Độ dài cạnh hình vuông là",
   "phuongAn": [
+   "$18$ cm",
    "$6$ cm",
    "$2\\sqrt{3}$ cm",
-   "$9$ cm",
-   "$18$ cm"
+   "$9$ cm"
   ],
   "loiGiai": [
    "Diện tích hình vuông: $3 \\cdot 12 = 36$ (cm²).",
@@ -1457,8 +1419,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-039",
-  "Câu": 39,
+  "Mã": "T9-HK1-038",
+  "Câu": 38,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1477,17 +1439,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Bỏ căn mà không lấy giá trị tuyệt đối",
-  "Lỗi khi chọn B": "Sai dấu khi phá giá trị tuyệt đối",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Đổi dấu trừ thành cộng",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Đổi dấu trừ thành cộng",
+  "Lỗi khi chọn C": "Sai dấu khi phá giá trị tuyệt đối",
+  "Lỗi khi chọn D": "Bỏ căn mà không lấy giá trị tuyệt đối",
   "Đề bài": "Giá trị của $\\sqrt{(\\sqrt{5} - 3)^2} + \\sqrt{5}$ là",
   "phuongAn": [
-   "$2\\sqrt{5} - 3$",
-   "$-3$",
    "$3$",
-   "$2\\sqrt{5} + 3$"
+   "$2\\sqrt{5} + 3$",
+   "$-3$",
+   "$2\\sqrt{5} - 3$"
   ],
   "loiGiai": [
    "$\\sqrt{(\\sqrt{5} - 3)^2} = |\\sqrt{5} - 3| = 3 - \\sqrt{5}$ vì $\\sqrt{5} < 3$.",
@@ -1495,8 +1457,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-040",
-  "Câu": 40,
+  "Mã": "T9-HK1-039",
+  "Câu": 39,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1515,17 +1477,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Chia cho −2 mà không đổi chiều",
-  "Lỗi khi chọn B": "Chỉ xét mẫu khác 0, quên biểu thức trong căn",
-  "Lỗi khi chọn C": "Quên mẫu phải khác 0",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Quên mẫu phải khác 0",
+  "Lỗi khi chọn B": "Chia cho −2 mà không đổi chiều",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Chỉ xét mẫu khác 0, quên biểu thức trong căn",
   "Đề bài": "Điều kiện xác định của biểu thức $\\frac{3}{\\sqrt{6 - 2x}}$ là",
   "phuongAn": [
-   "$x > 3$",
-   "$x \\ne 3$",
    "$x \\le 3$",
-   "$x < 3$"
+   "$x > 3$",
+   "$x < 3$",
+   "$x \\ne 3$"
   ],
   "loiGiai": [
    "Biểu thức trong căn không âm và mẫu khác $0$ nên $6 - 2x > 0$.",
@@ -1533,8 +1495,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-041",
-  "Câu": 41,
+  "Mã": "T9-HK1-040",
+  "Câu": 40,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1553,17 +1515,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Cho rằng căn số học có hai giá trị",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Đổi dấu sai chỗ",
-  "Lỗi khi chọn D": "Bỏ căn mà không xét dấu",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Đổi dấu sai chỗ",
+  "Lỗi khi chọn B": "Cho rằng căn số học có hai giá trị",
+  "Lỗi khi chọn C": "Bỏ căn mà không xét dấu",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Bạn Bình rút gọn $\\sqrt{(x - 3)^2}$ với $x < 3$. Kết quả nào đúng?",
   "phuongAn": [
-   "$\\pm(x - 3)$",
-   "$3 - x$",
    "$x + 3$",
-   "$x - 3$"
+   "$\\pm(x - 3)$",
+   "$x - 3$",
+   "$3 - x$"
   ],
   "loiGiai": [
    "$\\sqrt{(x - 3)^2} = |x - 3|$.",
@@ -1571,8 +1533,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-042",
-  "Câu": 42,
+  "Mã": "T9-HK1-041",
+  "Câu": 41,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1591,17 +1553,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Cho rằng thời gian cũng giảm còn một phần tư",
-  "Lỗi khi chọn C": "Bình phương thời gian",
-  "Lỗi khi chọn D": "Nhân thay vì chia",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Bình phương thời gian",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Nhân thay vì chia",
+  "Lỗi khi chọn D": "Cho rằng thời gian cũng giảm còn một phần tư",
   "Đề bài": "Thời gian $t$ (giây) một vật rơi tự do từ độ cao $h$ (mét) được tính bởi $t = \\sqrt{\\frac{h}{5}}$. Một vật rơi từ độ cao $h$ hết $4$ giây. Nếu độ cao giảm còn một phần tư thì thời gian rơi là",
   "phuongAn": [
-   "$2$ giây",
-   "$1$ giây",
    "$16$ giây",
-   "$8$ giây"
+   "$2$ giây",
+   "$8$ giây",
+   "$1$ giây"
   ],
   "loiGiai": [
    "Từ $4 = \\sqrt{\\frac{h}{5}}$ suy ra $h = 5 \\cdot 16 = 80$ (m).",
@@ -1610,8 +1572,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-043",
-  "Câu": 43,
+  "Mã": "T9-HK1-042",
+  "Câu": 42,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1630,17 +1592,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Sai dấu của hạng tử cuối",
-  "Lỗi khi chọn B": "Quên nhân hệ số 2 ở hạng tử cuối",
-  "Lỗi khi chọn C": "Cộng cả ba hạng tử, bỏ qua dấu trừ",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Cộng cả ba hạng tử, bỏ qua dấu trừ",
+  "Lỗi khi chọn C": "Sai dấu của hạng tử cuối",
+  "Lỗi khi chọn D": "Quên nhân hệ số 2 ở hạng tử cuối",
   "Đề bài": "Rút gọn $3\\sqrt{8} - \\sqrt{50} + 2\\sqrt{18}$ được kết quả",
   "phuongAn": [
-   "$-5\\sqrt{2}$",
-   "$4\\sqrt{2}$",
+   "$7\\sqrt{2}$",
    "$17\\sqrt{2}$",
-   "$7\\sqrt{2}$"
+   "$-5\\sqrt{2}$",
+   "$4\\sqrt{2}$"
   ],
   "loiGiai": [
    "$3\\sqrt{8} = 6\\sqrt{2}$; $\\sqrt{50} = 5\\sqrt{2}$; $2\\sqrt{18} = 6\\sqrt{2}$.",
@@ -1648,8 +1610,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-044",
-  "Câu": 44,
+  "Mã": "T9-HK1-043",
+  "Câu": 43,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1668,17 +1630,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "87f2f1bfd84c",
-  "Đáp án đúng": "C",
+  "Đáp án đúng": "D",
   "Lỗi khi chọn A": "Nhân hai cạnh",
   "Lỗi khi chọn B": "Cộng hai diện tích",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Cộng hai diện tích rồi lấy căn",
+  "Lỗi khi chọn C": "Cộng hai diện tích rồi lấy căn",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Hai mảnh đất hình vuông đặt cạnh nhau có diện tích $12$ m² và $27$ m² như hình vẽ. Độ dài $AB$ là",
   "phuongAn": [
    "$6\\sqrt{3}$ m",
    "$39$ m",
-   "$5\\sqrt{3}$ m",
-   "$\\sqrt{39}$ m"
+   "$\\sqrt{39}$ m",
+   "$5\\sqrt{3}$ m"
   ],
   "loiGiai": [
    "Cạnh hai hình vuông: $\\sqrt{12} = 2\\sqrt{3}$ (m) và $\\sqrt{27} = 3\\sqrt{3}$ (m).",
@@ -1686,8 +1648,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-045",
-  "Câu": 45,
+  "Mã": "T9-HK1-044",
+  "Câu": 44,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1706,17 +1668,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Đưa ra ngoài căn mà không lấy căn",
-  "Lỗi khi chọn B": "Bỏ quên hạng tử cuối",
-  "Lỗi khi chọn C": "Cộng trừ các số trong căn",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Bỏ quên hạng tử cuối",
+  "Lỗi khi chọn B": "Đưa ra ngoài căn mà không lấy căn",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Cộng trừ các số trong căn",
   "Đề bài": "Với $x \\ge 0$, biểu thức $\\sqrt{25x} - \\sqrt{4x} + \\sqrt{x}$ bằng",
   "phuongAn": [
-   "$22\\sqrt{x}$",
    "$3\\sqrt{x}$",
-   "$\\sqrt{22x}$",
-   "$4\\sqrt{x}$"
+   "$22\\sqrt{x}$",
+   "$4\\sqrt{x}$",
+   "$\\sqrt{22x}$"
   ],
   "loiGiai": [
    "$\\sqrt{25x} = 5\\sqrt{x}$, $\\sqrt{4x} = 2\\sqrt{x}$.",
@@ -1724,8 +1686,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-046",
-  "Câu": 46,
+  "Mã": "T9-HK1-045",
+  "Câu": 45,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1744,17 +1706,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "C",
+  "Đáp án đúng": "D",
   "Lỗi khi chọn A": "Quên chia cho 7 − 3",
-  "Lỗi khi chọn B": "Nhân với chính mẫu thay vì biểu thức liên hợp",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Tính mẫu thành 7 + 3",
+  "Lỗi khi chọn B": "Tính mẫu thành 7 + 3",
+  "Lỗi khi chọn C": "Nhân với chính mẫu thay vì biểu thức liên hợp",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Trục căn thức ở mẫu của $\\frac{4}{\\sqrt{7} - \\sqrt{3}}$ được kết quả",
   "phuongAn": [
    "$4(\\sqrt{7} + \\sqrt{3})$",
+   "$\\frac{2(\\sqrt{7} + \\sqrt{3})}{5}$",
    "$\\sqrt{7} - \\sqrt{3}$",
-   "$\\sqrt{7} + \\sqrt{3}$",
-   "$\\frac{2(\\sqrt{7} + \\sqrt{3})}{5}$"
+   "$\\sqrt{7} + \\sqrt{3}$"
   ],
   "loiGiai": [
    "Nhân tử và mẫu với $\\sqrt{7} + \\sqrt{3}$: mẫu thành $7 - 3 = 4$.",
@@ -1762,8 +1724,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-047",
-  "Câu": 47,
+  "Mã": "T9-HK1-046",
+  "Câu": 46,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1782,16 +1744,16 @@
   "Dạng câu gốc trong đề thật": "Tự luận",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Lấy nghịch đảo kết quả",
-  "Lỗi khi chọn C": "Rút gọn nhầm nhân tử của mẫu",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Lấy nghịch đảo kết quả",
+  "Lỗi khi chọn B": "Rút gọn nhầm nhân tử của mẫu",
+  "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Quên chia cho x + 4",
   "Đề bài": "Cho $A = \\left(\\frac{\\sqrt{x}}{\\sqrt{x} - 2} - \\frac{2}{\\sqrt{x} + 2}\\right) : \\frac{x + 4}{\\sqrt{x} + 2}$ với $x \\ge 0$, $x \\ne 4$. Rút gọn $A$ được",
   "phuongAn": [
-   "$\\frac{1}{\\sqrt{x} - 2}$",
    "$\\sqrt{x} - 2$",
    "$\\frac{1}{\\sqrt{x} + 2}$",
+   "$\\frac{1}{\\sqrt{x} - 2}$",
    "$\\frac{x + 4}{\\sqrt{x} - 2}$"
   ],
   "loiGiai": [
@@ -1800,8 +1762,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-048",
-  "Câu": 48,
+  "Mã": "T9-HK1-047",
+  "Câu": 47,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1839,8 +1801,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-049",
-  "Câu": 49,
+  "Mã": "T9-HK1-048",
+  "Câu": 48,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1859,16 +1821,16 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Bỏ mất dấu âm",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Nhầm với căn bậc hai có hai giá trị",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Nhầm với căn bậc hai có hai giá trị",
+  "Lỗi khi chọn C": "Bỏ mất dấu âm",
   "Lỗi khi chọn D": "Áp dụng điều kiện của căn bậc hai cho căn bậc ba",
   "Đề bài": "Căn bậc ba của $-125$ là",
   "phuongAn": [
-   "$5$",
    "$-5$",
    "$\\pm 5$",
+   "$5$",
    "Không tồn tại"
   ],
   "loiGiai": [
@@ -1877,8 +1839,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-050",
-  "Câu": 50,
+  "Mã": "T9-HK1-049",
+  "Câu": 49,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1897,17 +1859,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Tính căn bậc ba của (−1)³ bằng 1",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Quên nhân hệ số 2 và sai dấu",
   "Lỗi khi chọn B": "Sai dấu của −2·(−3)",
-  "Lỗi khi chọn C": "Quên nhân hệ số 2 và sai dấu",
-  "Lỗi khi chọn D": "",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Tính căn bậc ba của (−1)³ bằng 1",
   "Đề bài": "Giá trị của $\\sqrt[3]{64} - 2\\sqrt[3]{-27} + \\sqrt[3]{(-1)^3}$ là",
   "phuongAn": [
-   "$11$",
-   "$-3$",
    "$1$",
-   "$9$"
+   "$-3$",
+   "$9$",
+   "$11$"
   ],
   "loiGiai": [
    "$\\sqrt[3]{64} = 4$; $\\sqrt[3]{-27} = -3$; $\\sqrt[3]{(-1)^3} = -1$.",
@@ -1915,8 +1877,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-051",
-  "Câu": 51,
+  "Mã": "T9-HK1-050",
+  "Câu": 50,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1935,17 +1897,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "5d243352972f",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Chia cho 6 mặt",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Lấy căn bậc hai",
   "Lỗi khi chọn B": "Chia cho 3 thay vì lấy căn bậc ba",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Lấy căn bậc hai",
+  "Lỗi khi chọn C": "Chia cho 6 mặt",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Một bể nước hình lập phương chứa đầy được $1\\,728$ lít nước (1 lít = 1 dm³). Độ dài cạnh trong của bể là",
   "phuongAn": [
-   "$288$ dm",
+   "$41{,}6$ dm",
    "$576$ dm",
-   "$12$ dm",
-   "$41{,}6$ dm"
+   "$288$ dm",
+   "$12$ dm"
   ],
   "loiGiai": [
    "Gọi cạnh là $a$ (dm): $a^3 = 1\\,728$.",
@@ -1953,8 +1915,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-052",
-  "Câu": 52,
+  "Mã": "T9-HK1-051",
+  "Câu": 51,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Căn bậc hai và căn bậc ba",
@@ -1973,17 +1935,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Cộng các bình phương rồi lấy căn bậc hai",
-  "Lỗi khi chọn C": "Lấy trung bình cộng ba cạnh",
-  "Lỗi khi chọn D": "Cộng độ dài ba cạnh",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Lấy trung bình cộng ba cạnh",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Cộng độ dài ba cạnh",
+  "Lỗi khi chọn D": "Cộng các bình phương rồi lấy căn bậc hai",
   "Đề bài": "Người ta nấu chảy hai khối sắt hình lập phương cạnh $3$ cm và $4$ cm cùng một khối sắt hình lập phương cạnh $5$ cm, rồi đúc thành một khối lập phương mới (không hao hụt). Cạnh khối mới là",
   "phuongAn": [
-   "$6$ cm",
-   "$7{,}1$ cm",
    "$4$ cm",
-   "$12$ cm"
+   "$6$ cm",
+   "$12$ cm",
+   "$7{,}1$ cm"
   ],
   "loiGiai": [
    "Tổng thể tích: $3^3 + 4^3 + 5^3 = 27 + 64 + 125 = 216$ (cm³).",
@@ -1991,8 +1953,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-053",
-  "Câu": 53,
+  "Mã": "T9-HK1-052",
+  "Câu": 52,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2011,17 +1973,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "4b1dbd9cfd30",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Lẫn sin với côsin",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
   "Lỗi khi chọn B": "Lẫn côtang với sin",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Lấy ngược tỉ số tang",
+  "Lỗi khi chọn C": "Lấy ngược tỉ số tang",
+  "Lỗi khi chọn D": "Lẫn sin với côsin",
   "Đề bài": "Cho tam giác $ABC$ vuông tại $A$ như hình vẽ. Khẳng định nào đúng?",
   "phuongAn": [
-   "$\\sin B = \\frac{AB}{BC}$",
-   "$\\cot B = \\frac{AC}{BC}$",
    "$\\cos B = \\frac{AB}{BC}$",
-   "$\\tan B = \\frac{AB}{AC}$"
+   "$\\cot B = \\frac{AC}{BC}$",
+   "$\\tan B = \\frac{AB}{AC}$",
+   "$\\sin B = \\frac{AB}{BC}$"
   ],
   "loiGiai": [
    "Với góc $B$: cạnh kề là $AB$, cạnh đối là $AC$, cạnh huyền là $BC$.",
@@ -2029,8 +1991,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-054",
-  "Câu": 54,
+  "Mã": "T9-HK1-053",
+  "Câu": 53,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2049,17 +2011,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
+  "Đáp án đúng": "C",
   "Lỗi khi chọn A": "Lấy sin 60° và cos 30° đều bằng 1/2",
   "Lỗi khi chọn B": "Cộng thay cho nhân",
-  "Lỗi khi chọn C": "Lấy sai giá trị của một trong hai tỉ số",
-  "Lỗi khi chọn D": "",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Lấy sai giá trị của một trong hai tỉ số",
   "Đề bài": "Giá trị của $\\sin 60^\\circ \\cdot \\cos 30^\\circ$ là",
   "phuongAn": [
    "$\\frac{1}{4}$",
    "$\\sqrt{3}$",
-   "$\\frac{\\sqrt{3}}{4}$",
-   "$\\frac{3}{4}$"
+   "$\\frac{3}{4}$",
+   "$\\frac{\\sqrt{3}}{4}$"
   ],
   "loiGiai": [
    "$\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ và $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$.",
@@ -2067,46 +2029,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-055",
-  "Câu": 55,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Hệ thức lượng trong tam giác vuông",
-  "Bài": 11,
-  "Tên bài": "Tỉ số lượng giác của góc nhọn",
-  "Yêu cầu cần đạt": "Dùng được quan hệ tỉ số lượng giác của hai góc phụ nhau",
-  "Mã kỹ năng chính": "M9-TRIG",
-  "Kỹ năng chính": "Tỉ số lượng giác của góc nhọn",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "",
-  "Họ câu": "Tỉ số lượng giác của hai góc phụ nhau",
-  "Mức độ": "Biết",
-  "Độ khó (1-5)": 1,
-  "Thời gian (giây)": 40,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
-  "Có hình": "Không",
-  "Mã hình": "",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Đổi góc mà không đổi tên tỉ số",
-  "Lỗi khi chọn C": "Không đổi sang góc phụ",
-  "Lỗi khi chọn D": "Cho rằng sin và côsin của cùng góc bằng nhau",
-  "Đề bài": "Khẳng định nào sau đây đúng?",
-  "phuongAn": [
-   "$\\sin 27^\\circ = \\cos 63^\\circ$",
-   "$\\cos 35^\\circ = \\cos 55^\\circ$",
-   "$\\tan 40^\\circ = \\cot 40^\\circ$",
-   "$\\sin 27^\\circ = \\cos 27^\\circ$"
-  ],
-  "loiGiai": [
-   "Hai góc phụ nhau: sin góc này bằng côsin góc kia.",
-   "$27^\\circ + 63^\\circ = 90^\\circ$ nên $\\sin 27^\\circ = \\cos 63^\\circ$."
-  ]
- },
- {
-  "Mã": "T9-HK1-056",
-  "Câu": 56,
+  "Mã": "T9-HK1-054",
+  "Câu": 54,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2125,17 +2049,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "be091c85c260",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Tính tang thay cho sin",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Lấy cạnh kề thay cho cạnh đối",
-  "Lỗi khi chọn D": "Lấy ngược tỉ số",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Lấy cạnh kề thay cho cạnh đối",
+  "Lỗi khi chọn B": "Lấy ngược tỉ số",
+  "Lỗi khi chọn C": "Tính tang thay cho sin",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Tam giác $MNP$ vuông tại $M$ có độ dài các cạnh như hình vẽ. Giá trị của $\\sin P$ là",
   "phuongAn": [
-   "$\\frac{5}{12}$",
-   "$\\frac{5}{13}$",
    "$\\frac{12}{13}$",
-   "$\\frac{13}{5}$"
+   "$\\frac{13}{5}$",
+   "$\\frac{5}{12}$",
+   "$\\frac{5}{13}$"
   ],
   "loiGiai": [
    "Cạnh đối của góc $P$ là $MN = 5$, cạnh huyền $NP = 13$.",
@@ -2143,8 +2067,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-057",
-  "Câu": 57,
+  "Mã": "T9-HK1-055",
+  "Câu": 55,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2163,17 +2087,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Tính tan 60°·cot 60° bằng 3",
-  "Lỗi khi chọn B": "Bỏ quên một hạng tử",
-  "Lỗi khi chọn C": "Quên nhân cot 60°",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Quên nhân cot 60°",
+  "Lỗi khi chọn C": "Tính tan 60°·cot 60° bằng 3",
+  "Lỗi khi chọn D": "Bỏ quên một hạng tử",
   "Đề bài": "Giá trị của biểu thức $2\\cos 45^\\circ \\cdot \\sin 45^\\circ + \\tan 60^\\circ \\cdot \\cot 60^\\circ$ là",
   "phuongAn": [
-   "$4$",
-   "$1$",
+   "$2$",
    "$1 + \\sqrt{3}$",
-   "$2$"
+   "$4$",
+   "$1$"
   ],
   "loiGiai": [
    "$2 \\cdot \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{2}}{2} = 1$.",
@@ -2182,8 +2106,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-058",
-  "Câu": 58,
+  "Mã": "T9-HK1-056",
+  "Câu": 56,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2202,17 +2126,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "032727d01202",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Tính sin thay cho tang",
-  "Lỗi khi chọn C": "Tính côsin thay cho tang",
-  "Lỗi khi chọn D": "Lấy cạnh kề chia cạnh đối",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Tính sin thay cho tang",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Lấy cạnh kề chia cạnh đối",
+  "Lỗi khi chọn D": "Tính côsin thay cho tang",
   "Đề bài": "Trên lưới ô vuông cạnh $1$ đơn vị, góc $\\alpha$ được vẽ như hình. Giá trị của $\\tan \\alpha$ là",
   "phuongAn": [
-   "$\\frac{3}{4}$",
    "$\\frac{3}{5}$",
-   "$\\frac{4}{5}$",
-   "$\\frac{4}{3}$"
+   "$\\frac{3}{4}$",
+   "$\\frac{4}{3}$",
+   "$\\frac{4}{5}$"
   ],
   "loiGiai": [
    "Đếm ô: cạnh đối của góc $\\alpha$ dài $3$ đơn vị, cạnh kề dài $4$ đơn vị.",
@@ -2220,8 +2144,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-059",
-  "Câu": 59,
+  "Mã": "T9-HK1-057",
+  "Câu": 57,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2240,17 +2164,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "C",
+  "Đáp án đúng": "D",
   "Lỗi khi chọn A": "Quên trừ 10°",
-  "Lỗi khi chọn B": "Cộng 10° thay vì trừ",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Cho hai góc bằng nhau",
+  "Lỗi khi chọn B": "Cho hai góc bằng nhau",
+  "Lỗi khi chọn C": "Cộng 10° thay vì trừ",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Cho góc nhọn $x$ thoả mãn $\\sin (x + 10^\\circ) = \\cos 48^\\circ$. Số đo góc $x$ là",
   "phuongAn": [
    "$42^\\circ$",
+   "$38^\\circ$",
    "$52^\\circ$",
-   "$32^\\circ$",
-   "$38^\\circ$"
+   "$32^\\circ$"
   ],
   "loiGiai": [
    "$\\cos 48^\\circ = \\sin 42^\\circ$.",
@@ -2258,8 +2182,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-060",
-  "Câu": 60,
+  "Mã": "T9-HK1-058",
+  "Câu": 58,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2278,15 +2202,15 @@
   "Dạng câu gốc trong đề thật": "Tự luận",
   "Có hình": "Có",
   "Mã hình": "180bc5a39493",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Tính tang của góc C",
-  "Lỗi khi chọn B": "",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Tính tang của góc C",
   "Lỗi khi chọn C": "Tính tang của góc B",
   "Lỗi khi chọn D": "Tính côsin của góc B",
   "Đề bài": "Tam giác $ABC$ vuông tại $A$, đường cao $AH$. Biết $BH = 9$ cm, $AH = 12$ cm (hình vẽ). Giá trị của $\\cos C$ là",
   "phuongAn": [
-   "$\\frac{3}{4}$",
    "$\\frac{4}{5}$",
+   "$\\frac{3}{4}$",
    "$\\frac{4}{3}$",
    "$\\frac{3}{5}$"
   ],
@@ -2297,8 +2221,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-061",
-  "Câu": 61,
+  "Mã": "T9-HK1-059",
+  "Câu": 59,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2337,8 +2261,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-062",
-  "Câu": 62,
+  "Mã": "T9-HK1-060",
+  "Câu": 60,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2375,8 +2299,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-063",
-  "Câu": 63,
+  "Mã": "T9-HK1-061",
+  "Câu": 61,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2395,17 +2319,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "e401e0c9d29a",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Lấy tỉ số 5/10 làm số đo góc",
-  "Lỗi khi chọn C": "Đoán theo hình",
-  "Lỗi khi chọn D": "Tìm góc B thay cho góc C",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Lấy tỉ số 5/10 làm số đo góc",
+  "Lỗi khi chọn B": "Tìm góc B thay cho góc C",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Đoán theo hình",
   "Đề bài": "Tam giác $ABC$ vuông tại $A$ có $AB = 5$ cm, $BC = 10$ cm (hình vẽ). Số đo góc $C$ là",
   "phuongAn": [
-   "$30^\\circ$",
    "$50^\\circ$",
-   "$45^\\circ$",
-   "$60^\\circ$"
+   "$60^\\circ$",
+   "$30^\\circ$",
+   "$45^\\circ$"
   ],
   "loiGiai": [
    "$\\sin C = \\frac{AB}{BC} = \\frac{5}{10} = \\frac{1}{2}$.",
@@ -2413,8 +2337,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-064",
-  "Câu": 64,
+  "Mã": "T9-HK1-062",
+  "Câu": 62,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2433,17 +2357,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "90e86353c886",
-  "Đáp án đúng": "D",
+  "Đáp án đúng": "B",
   "Lỗi khi chọn A": "Chia cho √3 thay vì nhân",
-  "Lỗi khi chọn B": "Dùng côsin thay cho sin",
+  "Lỗi khi chọn B": "",
   "Lỗi khi chọn C": "Dùng tang với cạnh huyền",
-  "Lỗi khi chọn D": "",
+  "Lỗi khi chọn D": "Dùng côsin thay cho sin",
   "Đề bài": "Tam giác $ABC$ vuông tại $A$ có $\\widehat{B} = 60^\\circ$, $BC = 14$ cm (hình vẽ). Độ dài $AC$ là",
   "phuongAn": [
    "$\\frac{14\\sqrt{3}}{3}$ cm",
-   "$7$ cm",
+   "$7\\sqrt{3}$ cm",
    "$14\\sqrt{3}$ cm",
-   "$7\\sqrt{3}$ cm"
+   "$7$ cm"
   ],
   "loiGiai": [
    "$AC$ là cạnh đối của góc $B$ nên $AC = BC \\sin B$.",
@@ -2451,8 +2375,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-065",
-  "Câu": 65,
+  "Mã": "T9-HK1-063",
+  "Câu": 63,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2473,15 +2397,15 @@
   "Mã hình": "9839ee64a667",
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Nhân với sin 30° thay vì chia",
+  "Lỗi khi chọn B": "Dùng côsin thay cho sin",
   "Lỗi khi chọn C": "Tính cạnh DF",
-  "Lỗi khi chọn D": "Dùng côsin thay cho sin",
+  "Lỗi khi chọn D": "Nhân với sin 30° thay vì chia",
   "Đề bài": "Tam giác $DEF$ vuông tại $D$ có $DE = 6$ cm, $\\widehat{F} = 30^\\circ$ (hình vẽ). Độ dài $EF$ là",
   "phuongAn": [
    "$12$ cm",
-   "$3$ cm",
+   "$4\\sqrt{3}$ cm",
    "$6\\sqrt{3}$ cm",
-   "$4\\sqrt{3}$ cm"
+   "$3$ cm"
   ],
   "loiGiai": [
    "$DE$ đối diện góc $F$: $\\sin F = \\frac{DE}{EF}$.",
@@ -2489,8 +2413,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-066",
-  "Câu": 66,
+  "Mã": "T9-HK1-064",
+  "Câu": 64,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2527,8 +2451,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-067",
-  "Câu": 67,
+  "Mã": "T9-HK1-065",
+  "Câu": 65,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2547,17 +2471,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "69e3ac8dc18b",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Dùng sin bằng 7/9",
-  "Lỗi khi chọn B": "Dùng côsin bằng 7/9",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Tính góc C",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Tính góc C",
+  "Lỗi khi chọn C": "Dùng sin bằng 7/9",
+  "Lỗi khi chọn D": "Dùng côsin bằng 7/9",
   "Đề bài": "Tam giác $ABC$ vuông tại $A$ có $AB = 7$ cm, $AC = 9$ cm. Số đo góc $B$, làm tròn đến độ, là",
   "phuongAn": [
-   "$51^\\circ$",
-   "$39^\\circ$",
    "$52^\\circ$",
-   "$38^\\circ$"
+   "$38^\\circ$",
+   "$51^\\circ$",
+   "$39^\\circ$"
   ],
   "loiGiai": [
    "$\\tan B = \\frac{AC}{AB} = \\frac{9}{7}$.",
@@ -2565,8 +2489,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-068",
-  "Câu": 68,
+  "Mã": "T9-HK1-066",
+  "Câu": 66,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2585,17 +2509,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "62ece463d5ff",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Lấy tỉ số phần trăm làm số đo góc",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Lấy góc phụ với góc cần tìm",
-  "Lỗi khi chọn D": "Tính ngược tỉ số 50/4",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Tính ngược tỉ số 50/4",
+  "Lỗi khi chọn B": "Lấy góc phụ với góc cần tìm",
+  "Lỗi khi chọn C": "Lấy tỉ số phần trăm làm số đo góc",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Một con dốc dài $50$ m, đỉnh dốc cao hơn chân dốc $4$ m (hình vẽ minh hoạ). Góc tạo bởi mặt dốc và phương nằm ngang, làm tròn đến độ, là",
   "phuongAn": [
-   "$8^\\circ$",
-   "$5^\\circ$",
+   "$12^\\circ$",
    "$85^\\circ$",
-   "$12^\\circ$"
+   "$8^\\circ$",
+   "$5^\\circ$"
   ],
   "loiGiai": [
    "Độ dài dốc là cạnh huyền, độ cao là cạnh đối: $\\sin \\alpha = \\frac{4}{50} = 0{,}08$.",
@@ -2603,8 +2527,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-069",
-  "Câu": 69,
+  "Mã": "T9-HK1-067",
+  "Câu": 67,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2624,16 +2548,16 @@
   "Có hình": "Có",
   "Mã hình": "d4fa5a82b6e1",
   "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Quên cộng độ cao của mắt",
+  "Lỗi khi chọn A": "Dùng sin thay cho tang",
   "Lỗi khi chọn B": "Dùng côtang thay cho tang",
   "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Dùng sin thay cho tang",
+  "Lỗi khi chọn D": "Quên cộng độ cao của mắt",
   "Đề bài": "Bạn Nam đứng cách gốc cây $20$ m, mắt cách mặt đất $1{,}6$ m, nhìn thấy ngọn cây dưới góc $35^\\circ$ so với phương ngang (hình vẽ). Chiều cao của cây, làm tròn đến hàng phần mười, là",
   "phuongAn": [
-   "$14{,}0$ m",
+   "$13{,}1$ m",
    "$30{,}2$ m",
    "$15{,}6$ m",
-   "$13{,}1$ m"
+   "$14{,}0$ m"
   ],
   "loiGiai": [
    "Phần cây cao hơn mắt: $20 \\tan 35^\\circ \\approx 14{,}0$ (m).",
@@ -2641,8 +2565,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-070",
-  "Câu": 70,
+  "Mã": "T9-HK1-068",
+  "Câu": 68,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2661,17 +2585,17 @@
   "Dạng câu gốc trong đề thật": "Tự luận",
   "Có hình": "Có",
   "Mã hình": "f8231e6fbb3e",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Cộng hai khoảng cách thay vì trừ",
-  "Lỗi khi chọn C": "Dùng tang thay cho côtang",
-  "Lỗi khi chọn D": "Chỉ tính khoảng cách từ chân hải đăng đến B",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Chỉ tính khoảng cách từ chân hải đăng đến B",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Cộng hai khoảng cách thay vì trừ",
+  "Lỗi khi chọn D": "Dùng tang thay cho côtang",
   "Đề bài": "Từ đỉnh $A$ của ngọn hải đăng cao $60$ m so với mặt biển, người ta nhìn thấy hai chiếc thuyền $B$ và $C$ cùng phía, thẳng hàng với chân hải đăng, dưới các góc hạ $50^\\circ$ và $30^\\circ$ (hình vẽ). Khoảng cách $BC$, làm tròn đến mét, là",
   "phuongAn": [
+   "$50$ m",
    "$54$ m",
    "$154$ m",
-   "$37$ m",
-   "$50$ m"
+   "$37$ m"
   ],
   "loiGiai": [
    "Góc hạ bằng góc nhìn từ thuyền lên đỉnh. Khoảng cách từ chân hải đăng: $60 \\cot 50^\\circ \\approx 50{,}3$ (m) và $60 \\cot 30^\\circ \\approx 103{,}9$ (m).",
@@ -2679,8 +2603,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-071",
-  "Câu": 71,
+  "Mã": "T9-HK1-069",
+  "Câu": 69,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2699,17 +2623,17 @@
   "Dạng câu gốc trong đề thật": "Tự luận",
   "Có hình": "Có",
   "Mã hình": "8033ffe586c9",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Cộng hai cạnh bên AB và AC",
-  "Lỗi khi chọn B": "Cho rằng HB bằng HC",
-  "Lỗi khi chọn C": "Tính HC bằng AH·tan 30°",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Tính HC bằng AH·tan 30°",
+  "Lỗi khi chọn B": "Cộng hai cạnh bên AB và AC",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Cho rằng HB bằng HC",
   "Đề bài": "Tam giác $ABC$ có $\\widehat{B} = 45^\\circ$, $\\widehat{C} = 30^\\circ$, đường cao $AH = 6$ cm (hình vẽ). Độ dài $BC$ là",
   "phuongAn": [
-   "$6\\sqrt{2} + 12$ cm",
-   "$12\\sqrt{3}$ cm",
    "$6 + 2\\sqrt{3}$ cm",
-   "$6 + 6\\sqrt{3}$ cm"
+   "$6\\sqrt{2} + 12$ cm",
+   "$6 + 6\\sqrt{3}$ cm",
+   "$12\\sqrt{3}$ cm"
   ],
   "loiGiai": [
    "Tam giác $AHB$ vuông cân: $HB = AH = 6$ (cm).",
@@ -2718,8 +2642,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-072",
-  "Câu": 72,
+  "Mã": "T9-HK1-070",
+  "Câu": 70,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Hệ thức lượng trong tam giác vuông",
@@ -2738,17 +2662,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "b156d2bc61e4",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Trả lời góc ABC",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Dùng tang bằng 5/9",
-  "Lỗi khi chọn D": "Dùng tang bằng 5/4",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Dùng tang bằng 5/4",
+  "Lỗi khi chọn C": "Trả lời góc ABC",
+  "Lỗi khi chọn D": "Dùng tang bằng 5/9",
   "Đề bài": "Hình thang vuông $ABCD$ có $\\widehat{A} = \\widehat{D} = 90^\\circ$, $AB = 4$ cm, $CD = 9$ cm, $AD = 5$ cm (hình vẽ). Số đo góc $C$ là",
   "phuongAn": [
-   "$135^\\circ$",
    "$45^\\circ$",
-   "$29^\\circ$",
-   "$51^\\circ$"
+   "$51^\\circ$",
+   "$135^\\circ$",
+   "$29^\\circ$"
   ],
   "loiGiai": [
    "Kẻ $BH \\perp CD$ tại $H$: $BH = AD = 5$ cm, $HC = 9 - 4 = 5$ (cm).",
@@ -2756,8 +2680,163 @@
   ]
  },
  {
+  "Mã": "T9-HK1-071",
+  "Câu": 71,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 13,
+  "Tên bài": "Mở đầu về đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết điểm thuộc đường tròn, tâm đối xứng và trục đối xứng của đường tròn",
+  "Mã kỹ năng chính": "M9-CIRC",
+  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "",
+  "Họ câu": "Vị trí của đường thẳng và đường tròn",
+  "Mức độ": "Biết",
+  "Độ khó (1-5)": 1,
+  "Thời gian (giây)": 60,
+  "Năng lực": "Tư duy và lập luận",
+  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
+  "Có hình": "Có",
+  "Mã hình": "8ec7ae4a671d",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Nhầm điểm nằm trên đường tròn với điểm nằm trong",
+  "Lỗi khi chọn B": "Tính sai khoảng cách từ P đến O",
+  "Lỗi khi chọn C": "Không thấy OM bằng bán kính",
+  "Lỗi khi chọn D": "",
+  "Đề bài": "Trong mặt phẳng toạ độ $Oxy$ (đơn vị cm), cho đường tròn $(O; 5$ cm$)$ và các điểm $M(-3; 4)$, $N(4; 2)$, $P(-2; -5)$, $Q(0; -5)$ như hình vẽ. Điểm nào nằm bên trong đường tròn?",
+  "phuongAn": [
+   "$Q$",
+   "$P$",
+   "$M$",
+   "$N$"
+  ],
+  "loiGiai": [
+   "Điểm nằm trong đường tròn khi khoảng cách đến tâm nhỏ hơn bán kính.",
+   "$ON = \\sqrt{4^2 + 2^2} = \\sqrt{20} < 5$ nên $N$ nằm trong.",
+   "$OM = OQ = 5$ (nằm trên đường tròn), $OP = \\sqrt{29} > 5$ (nằm ngoài)."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-072",
+  "Câu": 72,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 13,
+  "Tên bài": "Mở đầu về đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết điểm thuộc đường tròn, tâm đối xứng và trục đối xứng của đường tròn",
+  "Mã kỹ năng chính": "M9-CIRC",
+  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "",
+  "Họ câu": "Vị trí của đường thẳng và đường tròn",
+  "Mức độ": "Hiểu",
+  "Độ khó (1-5)": 2,
+  "Thời gian (giây)": 70,
+  "Năng lực": "Tư duy và lập luận",
+  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
+  "Có hình": "Không",
+  "Mã hình": "",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Nhầm đối xứng tâm với đối xứng qua trục Oy",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Nhầm đối xứng tâm với đối xứng qua trục Ox",
+  "Lỗi khi chọn D": "Không dùng tính đối xứng tâm của đường tròn",
+  "Đề bài": "Trong mặt phẳng toạ độ, điểm $A(2; 5)$ thuộc đường tròn tâm $O(0; 0)$. Gọi $B$ là điểm đối xứng với $A$ qua tâm $O$. Toạ độ của $B$ và vị trí của $B$ là",
+  "phuongAn": [
+   "$B(-2; 5)$, thuộc đường tròn",
+   "$B(-2; -5)$, thuộc đường tròn",
+   "$B(2; -5)$, thuộc đường tròn",
+   "$B(-2; -5)$, nằm ngoài đường tròn"
+  ],
+  "loiGiai": [
+   "Đối xứng qua gốc toạ độ thì cả hai toạ độ đổi dấu: $B(-2; -5)$.",
+   "$O$ là tâm đối xứng của đường tròn nên $OB = OA$, $B$ thuộc đường tròn."
+  ]
+ },
+ {
   "Mã": "T9-HK1-073",
   "Câu": 73,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 13,
+  "Tên bài": "Mở đầu về đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết điểm thuộc đường tròn, tâm đối xứng và trục đối xứng của đường tròn",
+  "Mã kỹ năng chính": "M9-CIRC",
+  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "",
+  "Họ câu": "Vị trí của đường thẳng và đường tròn",
+  "Mức độ": "Vận dụng",
+  "Độ khó (1-5)": 3,
+  "Thời gian (giây)": 120,
+  "Năng lực": "Tư duy và lập luận",
+  "Dạng câu gốc trong đề thật": "Đúng, sai",
+  "Có hình": "Không",
+  "Mã hình": "",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Chỉ nhớ tâm đối xứng",
+  "Lỗi khi chọn B": "Bỏ sót khẳng định (4)",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Không thấy (2) và (3) mâu thuẫn nhau",
+  "Đề bài": "Có bao nhiêu khẳng định đúng về đường tròn $(O; R)$?\n(1) Tâm $O$ là tâm đối xứng của đường tròn.\n(2) Mọi đường thẳng đi qua $O$ đều là trục đối xứng.\n(3) Đường tròn chỉ có đúng hai trục đối xứng.\n(4) Đường kính đi qua trung điểm một dây (không qua tâm) thì vuông góc với dây ấy.",
+  "phuongAn": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "loiGiai": [
+   "(1), (2) đúng. Vì có vô số đường thẳng qua $O$ nên (3) sai.",
+   "(4) đúng: tam giác tạo bởi $O$ và dây là tam giác cân, đường trung tuyến ứng với đáy cũng là đường cao.",
+   "Có $3$ khẳng định đúng."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-074",
+  "Câu": 74,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 13,
+  "Tên bài": "Mở đầu về đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết điểm thuộc đường tròn, tâm đối xứng và trục đối xứng của đường tròn",
+  "Mã kỹ năng chính": "M9-CIRC",
+  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "",
+  "Họ câu": "Vị trí của đường thẳng và đường tròn",
+  "Mức độ": "Vận dụng",
+  "Độ khó (1-5)": 3,
+  "Thời gian (giây)": 80,
+  "Năng lực": "Mô hình hoá",
+  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
+  "Có hình": "Không",
+  "Mã hình": "",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Cho rằng một trục đối xứng đủ xác định tâm",
+  "Lỗi khi chọn C": "Nhầm với số đường cần để tìm tâm đường tròn ngoại tiếp",
+  "Lỗi khi chọn D": "Cho rằng phải chia hình tròn thành tám phần",
+  "Đề bài": "Một miếng bìa hình tròn không đánh dấu tâm. Muốn tìm tâm chỉ bằng cách gấp đôi miếng bìa cho hai nửa trùng khít rồi mở ra, cần gấp ít nhất bao nhiêu lần (theo các nếp gấp khác nhau)?",
+  "phuongAn": [
+   "$2$ lần",
+   "$1$ lần",
+   "$3$ lần",
+   "$4$ lần"
+  ],
+  "loiGiai": [
+   "Mỗi nếp gấp là một trục đối xứng của hình tròn nên đi qua tâm.",
+   "Một nếp gấp chưa chỉ ra tâm nằm ở đâu trên đó. Hai nếp gấp khác nhau cắt nhau đúng tại tâm.",
+   "Vậy cần gấp ít nhất $2$ lần."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-075",
+  "Câu": 75,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2776,17 +2855,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "5b84c1c65d17",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Đoán theo vị trí trên hình",
-  "Lỗi khi chọn C": "Không nhớ đường kính là dây lớn nhất",
-  "Lỗi khi chọn D": "Lẫn bán kính với dây",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Không nhớ đường kính là dây lớn nhất",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Lẫn bán kính với dây",
+  "Lỗi khi chọn D": "Đoán theo vị trí trên hình",
   "Đề bài": "Trong đường tròn tâm $O$ ở hình vẽ, dây nào dài nhất?",
   "phuongAn": [
-   "$AB$",
-   "$CD$",
    "$EF$",
-   "$OA$"
+   "$AB$",
+   "$OA$",
+   "$CD$"
   ],
   "loiGiai": [
    "Trong một đường tròn, đường kính là dây lớn nhất.",
@@ -2794,8 +2873,46 @@
   ]
  },
  {
-  "Mã": "T9-HK1-074",
-  "Câu": 74,
+  "Mã": "T9-HK1-076",
+  "Câu": 76,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 14,
+  "Tên bài": "Cung và dây của một đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
+  "Mã kỹ năng chính": "M9-ANGLE",
+  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "M9-CIRC",
+  "Họ câu": "Tính số đo cung",
+  "Mức độ": "Biết",
+  "Độ khó (1-5)": 1,
+  "Thời gian (giây)": 45,
+  "Năng lực": "Tư duy và lập luận",
+  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
+  "Có hình": "Có",
+  "Mã hình": "4779fb2d328a",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Lấy 180° trừ góc ở tâm",
+  "Lỗi khi chọn B": "Lấy một nửa góc ở tâm",
+  "Lỗi khi chọn C": "Trả lời số đo cung nhỏ",
+  "Lỗi khi chọn D": "",
+  "Đề bài": "Trên đường tròn $(O)$ lấy hai điểm $A$, $B$ sao cho $\\widehat{AOB} = 100^\\circ$ (hình vẽ). Số đo cung lớn $AB$ là",
+  "phuongAn": [
+   "$80^\\circ$",
+   "$50^\\circ$",
+   "$100^\\circ$",
+   "$260^\\circ$"
+  ],
+  "loiGiai": [
+   "Cung nhỏ $AB$ có số đo bằng góc ở tâm: $100^\\circ$.",
+   "Cung lớn: $360^\\circ - 100^\\circ = 260^\\circ$."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-077",
+  "Câu": 77,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2815,16 +2932,16 @@
   "Có hình": "Có",
   "Mã hình": "5533f488aab5",
   "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Cộng bình phương thay vì trừ",
+  "Lỗi khi chọn A": "Lấy nửa dây làm khoảng cách",
   "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Lấy bán kính trừ nửa dây",
-  "Lỗi khi chọn D": "Lấy nửa dây làm khoảng cách",
+  "Lỗi khi chọn C": "Cộng bình phương thay vì trừ",
+  "Lỗi khi chọn D": "Lấy bán kính trừ nửa dây",
   "Đề bài": "Đường tròn $(O; 10$ cm$)$ có dây $AB = 16$ cm (hình vẽ). Khoảng cách từ $O$ đến $AB$ là",
   "phuongAn": [
-   "$2\\sqrt{89}$ cm",
+   "$8$ cm",
    "$6$ cm",
-   "$2$ cm",
-   "$8$ cm"
+   "$2\\sqrt{89}$ cm",
+   "$2$ cm"
   ],
   "loiGiai": [
    "Kẻ $OH \\perp AB$ thì $H$ là trung điểm của $AB$, $HA = 8$ cm.",
@@ -2832,8 +2949,84 @@
   ]
  },
  {
-  "Mã": "T9-HK1-075",
-  "Câu": 75,
+  "Mã": "T9-HK1-078",
+  "Câu": 78,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 14,
+  "Tên bài": "Cung và dây của một đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
+  "Mã kỹ năng chính": "M9-ANGLE",
+  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "M9-CIRC",
+  "Họ câu": "Tính số đo cung",
+  "Mức độ": "Hiểu",
+  "Độ khó (1-5)": 2,
+  "Thời gian (giây)": 75,
+  "Năng lực": "Mô hình hoá",
+  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
+  "Có hình": "Có",
+  "Mã hình": "fa19f1d8011a",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Đếm nhầm thành ba khoảng",
+  "Lỗi khi chọn B": "Trả lời cung lớn",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Coi mỗi giờ ứng với 10°",
+  "Đề bài": "Lúc $4$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành một góc ở tâm. Số đo cung nhỏ bị chắn bởi góc đó là",
+  "phuongAn": [
+   "$90^\\circ$",
+   "$240^\\circ$",
+   "$120^\\circ$",
+   "$40^\\circ$"
+  ],
+  "loiGiai": [
+   "Mặt đồng hồ chia $360^\\circ$ thành $12$ phần, mỗi phần $30^\\circ$.",
+   "Lúc $4$ giờ, hai kim cách nhau $4$ phần: $4 \\cdot 30^\\circ = 120^\\circ$."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-079",
+  "Câu": 79,
+  "Bộ đề": 911,
+  "Học kì": 1,
+  "Chương": "Đường tròn",
+  "Bài": 14,
+  "Tên bài": "Cung và dây của một đường tròn",
+  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
+  "Mã kỹ năng chính": "M9-ANGLE",
+  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
+  "Kỹ năng phụ": "",
+  "Kỹ năng cần có trước": "M9-CIRC",
+  "Họ câu": "Tính số đo cung",
+  "Mức độ": "Vận dụng",
+  "Độ khó (1-5)": 3,
+  "Thời gian (giây)": 110,
+  "Năng lực": "Tư duy và lập luận",
+  "Dạng câu gốc trong đề thật": "Trả lời ngắn",
+  "Có hình": "Có",
+  "Mã hình": "c547ac071a1d",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Cho rằng góc AOB bằng 90°",
+  "Lỗi khi chọn C": "Trả lời cung nhỏ",
+  "Lỗi khi chọn D": "Lấy góc nội tiếp 30° thay cho góc ở tâm",
+  "Đề bài": "Dây $AB$ của đường tròn $(O; R)$ có độ dài bằng $R$ (hình vẽ). Số đo cung lớn $AB$ là",
+  "phuongAn": [
+   "$300^\\circ$",
+   "$270^\\circ$",
+   "$60^\\circ$",
+   "$330^\\circ$"
+  ],
+  "loiGiai": [
+   "$OA = OB = AB = R$ nên tam giác $OAB$ đều, $\\widehat{AOB} = 60^\\circ$.",
+   "Cung nhỏ $AB$ là $60^\\circ$, cung lớn là $360^\\circ - 60^\\circ = 300^\\circ$."
+  ]
+ },
+ {
+  "Mã": "T9-HK1-080",
+  "Câu": 80,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2853,15 +3046,15 @@
   "Có hình": "Có",
   "Mã hình": "5e9dff484605",
   "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Cộng nửa nhịp cầu với chiều cao vòm",
-  "Lỗi khi chọn B": "Tính độ dài CA",
-  "Lỗi khi chọn C": "Lấy nửa nhịp cầu làm bán kính",
+  "Lỗi khi chọn A": "Tính độ dài CA",
+  "Lỗi khi chọn B": "Lấy nửa nhịp cầu làm bán kính",
+  "Lỗi khi chọn C": "Cộng nửa nhịp cầu với chiều cao vòm",
   "Lỗi khi chọn D": "",
   "Đề bài": "Một chiếc cầu vòm có dạng một cung tròn. Nhịp cầu $AB = 24$ m, điểm cao nhất $C$ của vòm cách $AB$ một khoảng $CH = 8$ m, với $H$ là trung điểm $AB$ (hình vẽ). Bán kính của đường tròn chứa cung $AB$ là",
   "phuongAn": [
-   "$20$ m",
    "$4\\sqrt{13}$ m",
    "$12$ m",
+   "$20$ m",
    "$13$ m"
   ],
   "loiGiai": [
@@ -2871,8 +3064,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-076",
-  "Câu": 76,
+  "Mã": "T9-HK1-081",
+  "Câu": 81,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2891,17 +3084,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Không",
   "Mã hình": "",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Quên hệ số 2 trong chu vi",
-  "Lỗi khi chọn B": "Quên chia cho 360°",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Lẫn với diện tích hình quạt",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Quên chia cho 360°",
+  "Lỗi khi chọn B": "Quên hệ số 2 trong chu vi",
+  "Lỗi khi chọn C": "Lẫn với diện tích hình quạt",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Công thức tính độ dài $l$ của cung $n^\\circ$ trên đường tròn bán kính $R$ là",
   "phuongAn": [
-   "$l = \\frac{\\pi R n}{360}$",
    "$l = 2\\pi R n$",
-   "$l = \\frac{\\pi R n}{180}$",
-   "$l = \\frac{\\pi R^2 n}{360}$"
+   "$l = \\frac{\\pi R n}{360}$",
+   "$l = \\frac{\\pi R^2 n}{360}$",
+   "$l = \\frac{\\pi R n}{180}$"
   ],
   "loiGiai": [
    "Cả đường tròn $360^\\circ$ dài $2\\pi R$.",
@@ -2909,8 +3102,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-077",
-  "Câu": 77,
+  "Mã": "T9-HK1-082",
+  "Câu": 82,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2929,16 +3122,16 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "b501eed98452",
-  "Đáp án đúng": "C",
+  "Đáp án đúng": "B",
   "Lỗi khi chọn A": "Tính diện tích hình quạt",
-  "Lỗi khi chọn B": "Quên hệ số 2 trong chu vi",
-  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Quên hệ số 2 trong chu vi",
   "Lỗi khi chọn D": "Tính cả chu vi đường tròn",
   "Đề bài": "Độ dài cung $72^\\circ$ của đường tròn bán kính $10$ cm (cung tô đậm trong hình) là",
   "phuongAn": [
    "$20\\pi$ cm²",
-   "$2\\pi$ cm",
    "$4\\pi$ cm",
+   "$2\\pi$ cm",
    "$20\\pi$ cm"
   ],
   "loiGiai": [
@@ -2946,8 +3139,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-078",
-  "Câu": 78,
+  "Mã": "T9-HK1-083",
+  "Câu": 83,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -2966,25 +3159,25 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "239221d2160b",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Tính diện tích cả hình tròn",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Chia cho 180 thay vì 360",
-  "Lỗi khi chọn D": "Tính độ dài cung",
+  "Đáp án đúng": "C",
+  "Lỗi khi chọn A": "Chia cho 180 thay vì 360",
+  "Lỗi khi chọn B": "Tính độ dài cung",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Tính diện tích cả hình tròn",
   "Đề bài": "Diện tích hình quạt tròn bán kính $9$ cm ứng với cung $40^\\circ$ (hình vẽ) là",
   "phuongAn": [
-   "$81\\pi$ cm²",
-   "$9\\pi$ cm²",
    "$18\\pi$ cm²",
-   "$2\\pi$ cm²"
+   "$2\\pi$ cm²",
+   "$9\\pi$ cm²",
+   "$81\\pi$ cm²"
   ],
   "loiGiai": [
    "$S = \\frac{n}{360} \\pi R^2 = \\frac{40}{360} \\cdot \\pi \\cdot 81 = 9\\pi$ (cm²)."
   ]
  },
  {
-  "Mã": "T9-HK1-079",
-  "Câu": 79,
+  "Mã": "T9-HK1-084",
+  "Câu": 84,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3006,22 +3199,22 @@
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
   "Lỗi khi chọn B": "Bình phương hiệu hai bán kính",
-  "Lỗi khi chọn C": "Cộng hai diện tích",
-  "Lỗi khi chọn D": "Tính hiệu hai chu vi",
+  "Lỗi khi chọn C": "Tính hiệu hai chu vi",
+  "Lỗi khi chọn D": "Cộng hai diện tích",
   "Đề bài": "Hình vành khuyên trong hình được giới hạn bởi hai đường tròn cùng tâm có bán kính $7$ cm và $4$ cm. Diện tích hình vành khuyên là",
   "phuongAn": [
    "$33\\pi$ cm²",
    "$9\\pi$ cm²",
-   "$65\\pi$ cm²",
-   "$6\\pi$ cm²"
+   "$6\\pi$ cm²",
+   "$65\\pi$ cm²"
   ],
   "loiGiai": [
    "$S = \\pi(R^2 - r^2) = \\pi(49 - 16) = 33\\pi$ (cm²)."
   ]
  },
  {
-  "Mã": "T9-HK1-080",
-  "Câu": 80,
+  "Mã": "T9-HK1-085",
+  "Câu": 85,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3041,14 +3234,14 @@
   "Có hình": "Không",
   "Mã hình": "",
   "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Quên nhân số pi",
-  "Lỗi khi chọn B": "Quên nhân 2 khi dùng bán kính",
+  "Lỗi khi chọn A": "Quên nhân 2 khi dùng bán kính",
+  "Lỗi khi chọn B": "Quên nhân số pi",
   "Lỗi khi chọn C": "Dùng đường kính làm bán kính",
   "Lỗi khi chọn D": "",
   "Đề bài": "Bánh xe đạp có đường kính $65$ cm. Khi bánh xe quay được $20$ vòng (không trượt), xe đi được quãng đường khoảng bao nhiêu mét (làm tròn đến mét)?",
   "phuongAn": [
-   "$13$ m",
    "$20$ m",
+   "$13$ m",
    "$82$ m",
    "$41$ m"
   ],
@@ -3058,8 +3251,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-081",
-  "Câu": 81,
+  "Mã": "T9-HK1-086",
+  "Câu": 86,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3078,16 +3271,16 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "ee25d7240f6f",
-  "Đáp án đúng": "B",
+  "Đáp án đúng": "C",
   "Lỗi khi chọn A": "Tính cả hai mặt",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Bình phương hiệu hai bán kính",
+  "Lỗi khi chọn B": "Bình phương hiệu hai bán kính",
+  "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Quên trừ phần nan không dán giấy",
   "Đề bài": "Chiếc quạt giấy khi xoè ra có dạng hình quạt tròn bán kính $24$ cm, góc ở tâm $140^\\circ$; phần nan không dán giấy có bán kính $9$ cm (hình vẽ). Diện tích phần giấy ở một mặt quạt, làm tròn đến cm², là",
   "phuongAn": [
    "$1\\,210$ cm²",
-   "$605$ cm²",
    "$275$ cm²",
+   "$605$ cm²",
    "$704$ cm²"
   ],
   "loiGiai": [
@@ -3096,8 +3289,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-082",
-  "Câu": 82,
+  "Mã": "T9-HK1-087",
+  "Câu": 87,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3116,17 +3309,17 @@
   "Dạng câu gốc trong đề thật": "Tự luận",
   "Có hình": "Có",
   "Mã hình": "e8e0c2b3f873",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Trả lời diện tích được tưới",
-  "Lỗi khi chọn B": "Tính nửa hình tròn thay cho một phần tư",
-  "Lỗi khi chọn C": "Dùng độ dài cung thay cho diện tích",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "B",
+  "Lỗi khi chọn A": "Dùng độ dài cung thay cho diện tích",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Tính nửa hình tròn thay cho một phần tư",
+  "Lỗi khi chọn D": "Trả lời diện tích được tưới",
   "Đề bài": "Một vòi tưới tự động đặt ở góc $A$ của khu vườn hình chữ nhật, phun nước xa $6$ m và quay trong góc $90^\\circ$ (hình vẽ). Khu vườn rộng $8$ m, dài $12$ m. Phần vườn không được tưới có diện tích khoảng (làm tròn đến m²)",
   "phuongAn": [
-   "$28$ m²",
-   "$39$ m²",
    "$87$ m²",
-   "$68$ m²"
+   "$68$ m²",
+   "$39$ m²",
+   "$28$ m²"
   ],
   "loiGiai": [
    "Diện tích được tưới: $\\frac{90}{360} \\pi \\cdot 6^2 = 9\\pi \\approx 28{,}3$ (m²).",
@@ -3134,8 +3327,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-083",
-  "Câu": 83,
+  "Mã": "T9-HK1-088",
+  "Câu": 88,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3156,15 +3349,15 @@
   "Mã hình": "6f62db4879e8",
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Quên trừ nửa hình tròn",
-  "Lỗi khi chọn C": "Cộng thay vì trừ",
-  "Lỗi khi chọn D": "Tính nửa hình tròn với bán kính 8/2 rồi chia thêm 2",
+  "Lỗi khi chọn B": "Tính nửa hình tròn với bán kính 8/2 rồi chia thêm 2",
+  "Lỗi khi chọn C": "Quên trừ nửa hình tròn",
+  "Lỗi khi chọn D": "Cộng thay vì trừ",
   "Đề bài": "Trong hình vuông $ABCD$ cạnh $8$ cm, vẽ cung tròn tâm $A$ bán kính $8$ cm và nửa đường tròn đường kính $AB$ (hình vẽ). Diện tích phần tô màu nằm giữa cung tròn tâm $A$ và nửa đường tròn là",
   "phuongAn": [
    "$8\\pi$ cm²",
+   "$12\\pi$ cm²",
    "$16\\pi$ cm²",
-   "$24\\pi$ cm²",
-   "$12\\pi$ cm²"
+   "$24\\pi$ cm²"
   ],
   "loiGiai": [
    "Hình quạt tâm $A$ là một phần tư hình tròn bán kính $8$: $\\frac{1}{4}\\pi \\cdot 64 = 16\\pi$ (cm²).",
@@ -3173,8 +3366,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-084",
-  "Câu": 84,
+  "Mã": "T9-HK1-089",
+  "Câu": 89,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3193,16 +3386,16 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "cb4f7bd3652a",
-  "Đáp án đúng": "C",
+  "Đáp án đúng": "B",
   "Lỗi khi chọn A": "Lấy AB nhân pi",
-  "Lỗi khi chọn B": "Dùng AB thay cho nửa AB",
-  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn B": "",
+  "Lỗi khi chọn C": "Dùng AB thay cho nửa AB",
   "Lỗi khi chọn D": "Không nhận ra R² − r² bằng HA²",
   "Đề bài": "Hai đường tròn cùng tâm $O$. Dây $AB$ của đường tròn lớn tiếp xúc với đường tròn nhỏ tại $H$, $AB = 12$ cm (hình vẽ). Diện tích hình vành khuyên giới hạn bởi hai đường tròn là",
   "phuongAn": [
    "$12\\pi$ cm²",
-   "$144\\pi$ cm²",
    "$36\\pi$ cm²",
+   "$144\\pi$ cm²",
    "Không tính được vì thiếu bán kính"
   ],
   "loiGiai": [
@@ -3212,46 +3405,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-085",
-  "Câu": 85,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Đường tròn",
-  "Bài": 16,
-  "Tên bài": "Vị trí tương đối của đường thẳng và đường tròn",
-  "Yêu cầu cần đạt": "Xác định được vị trí tương đối của đường thẳng và đường tròn, tính đối xứng của đường tròn",
-  "Mã kỹ năng chính": "M9-CIRC",
-  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "",
-  "Họ câu": "Vị trí của đường thẳng và đường tròn",
-  "Mức độ": "Biết",
-  "Độ khó (1-5)": 1,
-  "Thời gian (giây)": 45,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
-  "Có hình": "Có",
-  "Mã hình": "2c0f7bf107eb",
-  "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "So sánh ngược khoảng cách với bán kính",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Nhầm với trường hợp tiếp xúc",
-  "Lỗi khi chọn D": "Không nắm vị trí tương đối",
-  "Đề bài": "Đường thẳng $a$ cách tâm $O$ của đường tròn $(O; 5$ cm$)$ một khoảng $7$ cm. Số điểm chung của $a$ và đường tròn là",
-  "phuongAn": [
-   "$2$",
-   "$0$",
-   "$1$",
-   "Vô số"
-  ],
-  "loiGiai": [
-   "Khoảng cách $d = 7$ cm lớn hơn bán kính $R = 5$ cm.",
-   "Đường thẳng và đường tròn không giao nhau, có $0$ điểm chung."
-  ]
- },
- {
-  "Mã": "T9-HK1-086",
-  "Câu": 86,
+  "Mã": "T9-HK1-090",
+  "Câu": 90,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3288,8 +3443,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-087",
-  "Câu": 87,
+  "Mã": "T9-HK1-091",
+  "Câu": 91,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3308,17 +3463,17 @@
   "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
   "Có hình": "Có",
   "Mã hình": "ba7086eb9024",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Quên tính chất tia phân giác",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Quên tiếp tuyến vuông góc với bán kính",
   "Lỗi khi chọn B": "Quên tính chất hai tiếp tuyến cắt nhau",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Quên tiếp tuyến vuông góc với bán kính",
+  "Lỗi khi chọn C": "Quên tính chất tia phân giác",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Hai tiếp tuyến tại $A$ và $B$ của đường tròn $(O)$ cắt nhau tại $M$ (hình vẽ). Khẳng định nào không đúng?",
   "phuongAn": [
-   "$MO$ là phân giác của góc $AMB$",
+   "$\\widehat{MAO} = 90^\\circ$",
    "$MA = MB$",
-   "$MA = MO$",
-   "$\\widehat{MAO} = 90^\\circ$"
+   "$MO$ là phân giác của góc $AMB$",
+   "$MA = MO$"
   ],
   "loiGiai": [
    "Hai tiếp tuyến cắt nhau: $MA = MB$, $MO$ là phân giác góc $AMB$, $MA \\perp OA$.",
@@ -3326,8 +3481,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-088",
-  "Câu": 88,
+  "Mã": "T9-HK1-092",
+  "Câu": 92,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3346,17 +3501,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "86e615b14333",
-  "Đáp án đúng": "D",
+  "Đáp án đúng": "C",
   "Lỗi khi chọn A": "Cộng OM với OA",
   "Lỗi khi chọn B": "Cộng bình phương thay vì trừ",
-  "Lỗi khi chọn C": "Lấy hiệu OM − OA",
-  "Lỗi khi chọn D": "",
+  "Lỗi khi chọn C": "",
+  "Lỗi khi chọn D": "Lấy hiệu OM − OA",
   "Đề bài": "Từ điểm $M$ nằm ngoài đường tròn $(O; 8$ cm$)$, kẻ tiếp tuyến $MA$ ($A$ là tiếp điểm). Biết $OM = 17$ cm (hình vẽ). Độ dài $MA$ là",
   "phuongAn": [
    "$25$ cm",
    "$\\sqrt{353}$ cm",
-   "$9$ cm",
-   "$15$ cm"
+   "$15$ cm",
+   "$9$ cm"
   ],
   "loiGiai": [
    "$MA \\perp OA$ nên tam giác $OAM$ vuông tại $A$.",
@@ -3364,8 +3519,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-089",
-  "Câu": 89,
+  "Mã": "T9-HK1-093",
+  "Câu": 93,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3386,15 +3541,15 @@
   "Mã hình": "",
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "So sánh ngược",
+  "Lỗi khi chọn B": "Nhầm với tiếp xúc",
   "Lỗi khi chọn C": "Tính cả trường hợp tiếp xúc và số âm",
-  "Lỗi khi chọn D": "Nhầm với tiếp xúc",
+  "Lỗi khi chọn D": "So sánh ngược",
   "Đề bài": "Cho đường tròn $(O; 6$ cm$)$ và đường thẳng $a$ cách $O$ một khoảng $d$ (cm). Tất cả giá trị của $d$ để $a$ cắt đường tròn tại hai điểm phân biệt là",
   "phuongAn": [
    "$0 \\le d < 6$",
-   "$d > 6$",
+   "$d = 6$",
    "$d \\le 6$",
-   "$d = 6$"
+   "$d > 6$"
   ],
   "loiGiai": [
    "Đường thẳng cắt đường tròn tại hai điểm khi $d < R$.",
@@ -3402,8 +3557,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-090",
-  "Câu": 90,
+  "Mã": "T9-HK1-094",
+  "Câu": 94,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3422,17 +3577,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "82fd6ca255c6",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Lấy 90° trừ 56°",
-  "Lỗi khi chọn B": "Tính góc AMO",
-  "Lỗi khi chọn C": "Tính góc AOB",
-  "Lỗi khi chọn D": "",
+  "Đáp án đúng": "A",
+  "Lỗi khi chọn A": "",
+  "Lỗi khi chọn B": "Tính góc AOB",
+  "Lỗi khi chọn C": "Tính góc AMO",
+  "Lỗi khi chọn D": "Lấy 90° trừ 56°",
   "Đề bài": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$, $\\widehat{AMB} = 56^\\circ$ (hình vẽ). Số đo góc $AOM$ là",
   "phuongAn": [
-   "$34^\\circ$",
-   "$28^\\circ$",
+   "$62^\\circ$",
    "$124^\\circ$",
-   "$62^\\circ$"
+   "$28^\\circ$",
+   "$34^\\circ$"
   ],
   "loiGiai": [
    "$MO$ là phân giác nên $\\widehat{AMO} = 28^\\circ$.",
@@ -3440,8 +3595,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-091",
-  "Câu": 91,
+  "Mã": "T9-HK1-095",
+  "Câu": 95,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3461,14 +3616,14 @@
   "Có hình": "Không",
   "Mã hình": "",
   "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Chọn đường thẳng đi qua tâm",
-  "Lỗi khi chọn B": "Chọn cạnh dài nhất",
+  "Lỗi khi chọn A": "Chọn cạnh dài nhất",
+  "Lỗi khi chọn B": "Chọn đường thẳng đi qua tâm",
   "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Không nhận ra tam giác vuông",
   "Đề bài": "Tam giác $ABC$ có $AB = 9$ cm, $AC = 12$ cm, $BC = 15$ cm. Đường thẳng nào là tiếp tuyến của đường tròn $(B; 9$ cm$)$?",
   "phuongAn": [
-   "$AB$",
    "$BC$",
+   "$AB$",
    "$AC$",
    "Không có đường thẳng nào"
   ],
@@ -3478,47 +3633,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-092",
-  "Câu": 92,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Đường tròn",
-  "Bài": 16,
-  "Tên bài": "Vị trí tương đối của đường thẳng và đường tròn",
-  "Yêu cầu cần đạt": "Xác định được vị trí tương đối của đường thẳng và đường tròn, tính đối xứng của đường tròn",
-  "Mã kỹ năng chính": "M9-CIRC",
-  "Kỹ năng chính": "Đường tròn, dây và vị trí tương đối",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "",
-  "Họ câu": "Vị trí của đường thẳng và đường tròn",
-  "Mức độ": "Vận dụng",
-  "Độ khó (1-5)": 3,
-  "Thời gian (giây)": 120,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Đúng, sai",
-  "Có hình": "Không",
-  "Mã hình": "",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Chỉ nhớ tâm đối xứng",
-  "Lỗi khi chọn B": "Bỏ sót khẳng định (4)",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Không thấy (2) và (3) mâu thuẫn nhau",
-  "Đề bài": "Có bao nhiêu khẳng định đúng về đường tròn $(O; R)$?\n(1) Tâm $O$ là tâm đối xứng của đường tròn.\n(2) Mọi đường thẳng đi qua $O$ đều là trục đối xứng.\n(3) Đường tròn chỉ có đúng hai trục đối xứng.\n(4) Đường kính đi qua trung điểm một dây (không qua tâm) thì vuông góc với dây ấy.",
-  "phuongAn": [
-   "$1$",
-   "$2$",
-   "$3$",
-   "$4$"
-  ],
-  "loiGiai": [
-   "(1), (2) đúng. Vì có vô số đường thẳng qua $O$ nên (3) sai.",
-   "(4) đúng: tam giác tạo bởi $O$ và dây là tam giác cân, đường trung tuyến ứng với đáy cũng là đường cao.",
-   "Có $3$ khẳng định đúng."
-  ]
- },
- {
-  "Mã": "T9-HK1-093",
-  "Câu": 93,
+  "Mã": "T9-HK1-096",
+  "Câu": 96,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3537,17 +3653,17 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "f02d18218ca4",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Cho rằng MA bằng độ cao vệ tinh",
+  "Đáp án đúng": "D",
+  "Lỗi khi chọn A": "Cho rằng MA bằng độ cao vệ tinh",
+  "Lỗi khi chọn B": "Lấy 630 làm một cạnh của tam giác vuông có cạnh huyền là bán kính",
   "Lỗi khi chọn C": "Cộng bình phương thay vì trừ",
-  "Lỗi khi chọn D": "Lấy 630 làm một cạnh của tam giác vuông có cạnh huyền là bán kính",
+  "Lỗi khi chọn D": "",
   "Đề bài": "Từ một vệ tinh ở điểm $M$ cách bề mặt Trái Đất $630$ km, người ta kẻ tiếp tuyến $MA$ tới Trái Đất (coi là hình tròn bán kính $6\\,370$ km, hình vẽ minh hoạ). Khoảng cách $MA$, làm tròn đến hàng chục, là",
   "phuongAn": [
-   "$2\\,900$ km",
    "$630$ km",
+   "$6\\,340$ km",
    "$9\\,460$ km",
-   "$6\\,340$ km"
+   "$2\\,900$ km"
   ],
   "loiGiai": [
    "$OM = 6\\,370 + 630 = 7\\,000$ (km).",
@@ -3555,8 +3671,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-094",
-  "Câu": 94,
+  "Mã": "T9-HK1-097",
+  "Câu": 97,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3577,14 +3693,14 @@
   "Mã hình": "11afa175a8d3",
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Tính độ dài CE",
-  "Lỗi khi chọn C": "Tính độ dài BD",
+  "Lỗi khi chọn B": "Tính độ dài BD",
+  "Lỗi khi chọn C": "Tính độ dài CE",
   "Lỗi khi chọn D": "Cho D là trung điểm của AB",
   "Đề bài": "Đường tròn tâm $I$ tiếp xúc với ba cạnh $AB$, $BC$, $CA$ của tam giác $ABC$ lần lượt tại $D$, $E$, $F$. Biết $AB = 7$ cm, $BC = 9$ cm, $CA = 8$ cm (hình vẽ). Độ dài $AD$ là",
   "phuongAn": [
    "$3$ cm",
-   "$5$ cm",
    "$4$ cm",
+   "$5$ cm",
    "$3{,}5$ cm"
   ],
   "loiGiai": [
@@ -3594,8 +3710,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-095",
-  "Câu": 95,
+  "Mã": "T9-HK1-098",
+  "Câu": 98,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3632,8 +3748,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-096",
-  "Câu": 96,
+  "Mã": "T9-HK1-099",
+  "Câu": 99,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3653,15 +3769,15 @@
   "Có hình": "Không",
   "Mã hình": "",
   "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Không so sánh OO′ với R + r",
-  "Lỗi khi chọn B": "So sánh OO′ với từng bán kính",
-  "Lỗi khi chọn C": "Nhầm điều kiện của hiệu hai bán kính",
+  "Lỗi khi chọn A": "So sánh OO′ với từng bán kính",
+  "Lỗi khi chọn B": "Nhầm điều kiện của hiệu hai bán kính",
+  "Lỗi khi chọn C": "Không so sánh OO′ với R + r",
   "Lỗi khi chọn D": "",
   "Đề bài": "Hai đường tròn $(O; 6$ cm$)$ và $(O'; 4$ cm$)$ có $OO' = 8$ cm. Vị trí tương đối của hai đường tròn là",
   "phuongAn": [
-   "Tiếp xúc ngoài",
    "Ở ngoài nhau",
    "Đựng nhau",
+   "Tiếp xúc ngoài",
    "Cắt nhau"
   ],
   "loiGiai": [
@@ -3670,8 +3786,8 @@
   ]
  },
  {
-  "Mã": "T9-HK1-097",
-  "Câu": 97,
+  "Mã": "T9-HK1-100",
+  "Câu": 100,
   "Bộ đề": 911,
   "Học kì": 1,
   "Chương": "Đường tròn",
@@ -3690,136 +3806,22 @@
   "Dạng câu gốc trong đề thật": "Trả lời ngắn",
   "Có hình": "Có",
   "Mã hình": "aec8462f0c90",
-  "Đáp án đúng": "B",
+  "Đáp án đúng": "C",
   "Lỗi khi chọn A": "Tính bán kính đường tròn tâm B",
-  "Lỗi khi chọn B": "",
-  "Lỗi khi chọn C": "Tính bán kính đường tròn tâm C",
+  "Lỗi khi chọn B": "Tính bán kính đường tròn tâm C",
+  "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Lấy một nửa AB",
   "Đề bài": "Ba đường tròn có tâm $A$, $B$, $C$ đôi một tiếp xúc ngoài với nhau (hình vẽ). Biết $AB = 9$ cm, $BC = 11$ cm, $CA = 10$ cm. Bán kính của đường tròn tâm $A$ là",
   "phuongAn": [
    "$5$ cm",
-   "$4$ cm",
    "$6$ cm",
+   "$4$ cm",
    "$4{,}5$ cm"
   ],
   "loiGiai": [
    "Gọi bán kính ba đường tròn là $a$, $b$, $c$: $a + b = 9$, $b + c = 11$, $c + a = 10$.",
    "Cộng lại: $a + b + c = 15$.",
    "$a = 15 - 11 = 4$ (cm)."
-  ]
- },
- {
-  "Mã": "T9-HK1-098",
-  "Câu": 98,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Góc nội tiếp, tứ giác nội tiếp và đa giác đều",
-  "Bài": 14,
-  "Tên bài": "Cung và dây của một đường tròn",
-  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
-  "Mã kỹ năng chính": "M9-ANGLE",
-  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "M9-CIRC",
-  "Họ câu": "Tính số đo cung",
-  "Mức độ": "Biết",
-  "Độ khó (1-5)": 1,
-  "Thời gian (giây)": 45,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
-  "Có hình": "Có",
-  "Mã hình": "4779fb2d328a",
-  "Đáp án đúng": "A",
-  "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Trả lời số đo cung nhỏ",
-  "Lỗi khi chọn C": "Lấy một nửa góc ở tâm",
-  "Lỗi khi chọn D": "Lấy 180° trừ góc ở tâm",
-  "Đề bài": "Trên đường tròn $(O)$ lấy hai điểm $A$, $B$ sao cho $\\widehat{AOB} = 100^\\circ$ (hình vẽ). Số đo cung lớn $AB$ là",
-  "phuongAn": [
-   "$260^\\circ$",
-   "$100^\\circ$",
-   "$50^\\circ$",
-   "$80^\\circ$"
-  ],
-  "loiGiai": [
-   "Cung nhỏ $AB$ có số đo bằng góc ở tâm: $100^\\circ$.",
-   "Cung lớn: $360^\\circ - 100^\\circ = 260^\\circ$."
-  ]
- },
- {
-  "Mã": "T9-HK1-099",
-  "Câu": 99,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Góc nội tiếp, tứ giác nội tiếp và đa giác đều",
-  "Bài": 14,
-  "Tên bài": "Cung và dây của một đường tròn",
-  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
-  "Mã kỹ năng chính": "M9-ANGLE",
-  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "M9-CIRC",
-  "Họ câu": "Tính số đo cung",
-  "Mức độ": "Hiểu",
-  "Độ khó (1-5)": 2,
-  "Thời gian (giây)": 75,
-  "Năng lực": "Mô hình hoá",
-  "Dạng câu gốc trong đề thật": "Nhiều lựa chọn",
-  "Có hình": "Có",
-  "Mã hình": "fa19f1d8011a",
-  "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Trả lời cung lớn",
-  "Lỗi khi chọn B": "Đếm nhầm thành ba khoảng",
-  "Lỗi khi chọn C": "Coi mỗi giờ ứng với 10°",
-  "Lỗi khi chọn D": "",
-  "Đề bài": "Lúc $4$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành một góc ở tâm. Số đo cung nhỏ bị chắn bởi góc đó là",
-  "phuongAn": [
-   "$240^\\circ$",
-   "$90^\\circ$",
-   "$40^\\circ$",
-   "$120^\\circ$"
-  ],
-  "loiGiai": [
-   "Mặt đồng hồ chia $360^\\circ$ thành $12$ phần, mỗi phần $30^\\circ$.",
-   "Lúc $4$ giờ, hai kim cách nhau $4$ phần: $4 \\cdot 30^\\circ = 120^\\circ$."
-  ]
- },
- {
-  "Mã": "T9-HK1-100",
-  "Câu": 100,
-  "Bộ đề": 911,
-  "Học kì": 1,
-  "Chương": "Góc nội tiếp, tứ giác nội tiếp và đa giác đều",
-  "Bài": 14,
-  "Tên bài": "Cung và dây của một đường tròn",
-  "Yêu cầu cần đạt": "Nhận biết góc ở tâm và tính được số đo cung",
-  "Mã kỹ năng chính": "M9-ANGLE",
-  "Kỹ năng chính": "Góc ở tâm và góc nội tiếp",
-  "Kỹ năng phụ": "",
-  "Kỹ năng cần có trước": "M9-CIRC",
-  "Họ câu": "Tính số đo cung",
-  "Mức độ": "Vận dụng",
-  "Độ khó (1-5)": 3,
-  "Thời gian (giây)": 110,
-  "Năng lực": "Tư duy và lập luận",
-  "Dạng câu gốc trong đề thật": "Trả lời ngắn",
-  "Có hình": "Có",
-  "Mã hình": "c547ac071a1d",
-  "Đáp án đúng": "C",
-  "Lỗi khi chọn A": "Trả lời cung nhỏ",
-  "Lỗi khi chọn B": "Lấy góc nội tiếp 30° thay cho góc ở tâm",
-  "Lỗi khi chọn C": "",
-  "Lỗi khi chọn D": "Cho rằng góc AOB bằng 90°",
-  "Đề bài": "Dây $AB$ của đường tròn $(O; R)$ có độ dài bằng $R$ (hình vẽ). Số đo cung lớn $AB$ là",
-  "phuongAn": [
-   "$60^\\circ$",
-   "$330^\\circ$",
-   "$300^\\circ$",
-   "$270^\\circ$"
-  ],
-  "loiGiai": [
-   "$OA = OB = AB = R$ nên tam giác $OAB$ đều, $\\widehat{AOB} = 60^\\circ$.",
-   "Cung nhỏ $AB$ là $60^\\circ$, cung lớn là $360^\\circ - 60^\\circ = 300^\\circ$."
   ]
  }
 ]

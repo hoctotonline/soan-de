@@ -22,9 +22,9 @@ q(D,1,"M9-SYS","Tìm tham số để hệ có nghiệm cho trước",3,75,r"Tìm
 q(D,1,"M9-SYS-WORD","Bài toán mua bán và số lượng",2,120,r"Mua 2 vé người lớn và 3 vé trẻ em vào khu vui chơi hết 360 nghìn đồng. Mua 1 vé người lớn và 2 vé trẻ em hết 210 nghìn đồng. Giá một vé người lớn là",r"$90$ nghìn đồng",[r"$60$ nghìn đồng",r"$80$ nghìn đồng",r"$120$ nghìn đồng"],
   [r"Gọi giá vé người lớn, trẻ em lần lượt là $x$, $y$ (nghìn đồng).",r"Ta có hệ $\begin{cases} 2x + 3y = 360 \\ x + 2y = 210 \end{cases}$.",r"Từ phương trình sau, $x = 210 - 2y$. Thay vào phương trình đầu: $420 - y = 360$, suy ra $y = 60$.",r"Vậy $x = 210 - 120 = 90$."],
   v="solve([2*x+3*y-360,x+2*y-210],[x,y])[x]")
-q(D,1,"M9-SYS-WORD","Bài toán tìm hai số",3,120,r"Một số có hai chữ số có tổng hai chữ số bằng 11. Nếu đổi chỗ hai chữ số thì được số mới lớn hơn số ban đầu 27 đơn vị. Số ban đầu là",r"$47$",[r"$74$",r"$38$",r"$56$"],
-  [r"Gọi chữ số hàng chục, hàng đơn vị lần lượt là $x$, $y$. Ta có $x + y = 11$.",r"Số mới lớn hơn số cũ 27: $(10y + x) - (10x + y) = 27$, hay $y - x = 3$.",r"Giải hệ được $y = 7$, $x = 4$. Số ban đầu là 47."],
-  c="[n for n in range(10,100) if n//10+n%10==11 and (n%10*10+n//10)-n==27]==[47]")
+q(D,1,"M9-SYS-WORD","Bài toán tìm hai số",3,120,r"Một số có hai chữ số có tổng hai chữ số bằng 12. Nếu đổi chỗ hai chữ số thì được số mới nhỏ hơn số ban đầu 36 đơn vị. Số ban đầu là",r"$84$",[r"$48$",r"$93$",r"$75$"],
+  [r"Gọi chữ số hàng chục, hàng đơn vị lần lượt là $x$, $y$. Ta có $x + y = 12$.",r"Số mới nhỏ hơn số cũ 36: $(10x + y) - (10y + x) = 36$, hay $x - y = 4$.",r"Giải hệ được $x = 8$, $y = 4$. Số ban đầu là 84."],
+  c="[n for n in range(10,100) if n//10+n%10==12 and n-(n%10*10+n//10)==36]==[84]")
 q(D,1,"M9-SYS-WORD","Bài toán chuyển động",3,120,r"Một ca nô chạy xuôi dòng 72 km hết 3 giờ và chạy ngược dòng 72 km đó hết 4 giờ. Biết tốc độ riêng của ca nô và tốc độ dòng nước không đổi. Tốc độ dòng nước là",r"$3$ km/h",[r"$6$ km/h",r"$21$ km/h",r"$2$ km/h"],
   [r"Tốc độ xuôi dòng: $72 : 3 = 24$ (km/h). Tốc độ ngược dòng: $72 : 4 = 18$ (km/h).",r"Gọi tốc độ riêng của ca nô là $x$, của dòng nước là $y$ (km/h): $\begin{cases} x + y = 24 \\ x - y = 18 \end{cases}$.",r"Trừ từng vế: $2y = 6$, suy ra $y = 3$."],
   v="solve([x+y-24,x-y-18],[x,y])[y]")
@@ -107,15 +107,15 @@ q(D,3,"M9-SQRT-SIMP","Rút gọn tổng các căn đồng dạng",2,75,r"Rút g�
   [r"$\sqrt{45} = 3\sqrt{5}$, $\sqrt{20} = 2\sqrt{5}$.",r"$3\sqrt{5} + 2\sqrt{5} - 2\sqrt{5} = 3\sqrt{5}$."],v="sqrt(45)+sqrt(20)-2*sqrt(5)")
 q(D,3,"M9-SQRT-SIMP","Căn của một bình phương",3,75,r"Giá trị của $\sqrt{(3 - \sqrt{11})^2}$ bằng",r"$\sqrt{11} - 3$",[r"$3 - \sqrt{11}$",r"$3 + \sqrt{11}$",r"$-2$"],
   [r"$\sqrt{A^2} = |A|$ nên biểu thức bằng $|3 - \sqrt{11}|$.",r"Vì $9 < 11$ nên $3 < \sqrt{11}$, suy ra $|3 - \sqrt{11}| = \sqrt{11} - 3$."],v="Abs(3-sqrt(11))")
-q(D,3,"M9-SQRT-SIMP","Trục căn thức ở mẫu",3,75,r"Trục căn thức ở mẫu của $\frac{4}{\sqrt{7} - \sqrt{3}}$ được kết quả",r"$\sqrt{7} + \sqrt{3}$",[r"$\sqrt{7} - \sqrt{3}$",r"$4\sqrt{7} + 4\sqrt{3}$",r"$2$"],
-  [r"Nhân tử và mẫu với $\sqrt{7} + \sqrt{3}$: $\frac{4(\sqrt{7} + \sqrt{3})}{7 - 3}$.",r"Rút gọn được $\sqrt{7} + \sqrt{3}$."],v="radsimp(4/(sqrt(7)-sqrt(3)))")
+q(D,3,"M9-SQRT-SIMP","Trục căn thức ở mẫu",3,75,r"Trục căn thức ở mẫu của $\frac{6}{\sqrt{5} + \sqrt{2}}$ được kết quả",r"$2(\sqrt{5} - \sqrt{2})$",[r"$2(\sqrt{5} + \sqrt{2})$",r"$6(\sqrt{5} - \sqrt{2})$",r"$\sqrt{5} - \sqrt{2}$"],
+  [r"Nhân tử và mẫu với $\sqrt{5} - \sqrt{2}$: $\frac{6(\sqrt{5} - \sqrt{2})}{5 - 2}$.",r"Rút gọn được $2(\sqrt{5} - \sqrt{2})$."],c="abs(N(6/(sqrt(5)+sqrt(2))-2*(sqrt(5)-sqrt(2))))<1e-9")
 q(D,3,"M9-SQRT-SIMP","Rút gọn biểu thức chứa căn có biến",4,120,r"Với $x \ge 0$ và $x \ne 9$, rút gọn biểu thức $\frac{\sqrt{x}}{\sqrt{x} - 3} - \frac{18}{x - 9} - \frac{3}{\sqrt{x} + 3}$ được",r"$1$",[r"$\frac{\sqrt{x} - 3}{\sqrt{x} + 3}$",r"$\frac{\sqrt{x} + 3}{\sqrt{x} - 3}$",r"$\frac{x - 27}{x - 9}$"],
   [r"Mẫu chung là $x - 9 = (\sqrt{x} - 3)(\sqrt{x} + 3)$.",r"Tử thức: $\sqrt{x}(\sqrt{x} + 3) - 18 - 3(\sqrt{x} - 3) = x + 3\sqrt{x} - 18 - 3\sqrt{x} + 9 = x - 9$.",r"Vậy biểu thức bằng $\frac{x - 9}{x - 9} = 1$."],
   c="all(abs(N(sqrt(t)/(sqrt(t)-3)-Rational(18)/(t-9)-3/(sqrt(t)+3)-1))<1e-9 for t in [1,4,7,16,30])")
 q(D,3,"M9-CBRT","Tính biểu thức có căn bậc ba",2,60,r"Giá trị của $\sqrt[3]{64} - \sqrt[3]{-27} + \sqrt[3]{1}$ bằng",r"$8$",[r"$2$",r"$0$",r"$6$"],
   [r"$\sqrt[3]{64} = 4$, $\sqrt[3]{-27} = -3$, $\sqrt[3]{1} = 1$.",r"$4 - (-3) + 1 = 8$."],v="4+3+1")
-q(D,3,"M9-CBRT","Tìm cạnh hình lập phương khi biết thể tích",2,60,r"Một bể nước hình lập phương chứa đầy được 1 728 lít nước. Độ dài cạnh bên trong của bể là",r"$12$ dm",[r"$16$ dm",r"$24$ dm",r"$144$ dm"],
-  [r"1 728 lít $= 1\,728$ dm³.",r"Gọi cạnh bể là $a$ (dm): $a^3 = 1\,728$, suy ra $a = \sqrt[3]{1\,728} = 12$ (dm)."],v="Integer(round(1728**(1/3)))")
+q(D,3,"M9-CBRT","Tìm cạnh hình lập phương khi biết thể tích",2,60,r"Một khối gỗ hình lập phương có thể tích 3 375 cm³. Độ dài cạnh của khối gỗ là",r"$15$ cm",[r"$25$ cm",r"$35$ cm",r"$225$ cm"],
+  [r"Gọi cạnh khối gỗ là $a$ (cm): $a^3 = 3\,375$.",r"Suy ra $a = \sqrt[3]{3\,375} = 15$ (cm)."],v="Integer(round(3375**(1/3)))")
 q(D,4,"M9-TRIG","Giá trị lượng giác của góc đặc biệt",1,45,r"Giá trị của $\sin 60^\circ$ bằng",r"$\frac{\sqrt{3}}{2}$",[r"$\frac{1}{2}$",r"$\frac{\sqrt{2}}{2}$",r"$\sqrt{3}$"],
   [r"Theo bảng giá trị lượng giác của góc đặc biệt, $\sin 60^\circ = \frac{\sqrt{3}}{2}$."],v="sin(pi/3)")
 q(D,4,"M9-RTRI","Đo chiều cao và khoảng cách",3,100,r"Từ đỉnh một ngọn hải đăng cao 40 m so với mặt biển, người gác đèn nhìn thấy một con thuyền dưới góc hạ $25^\circ$. Thuyền cách chân hải đăng khoảng bao nhiêu mét (làm tròn đến hàng đơn vị)?",r"$86$ m",[r"$19$ m",r"$95$ m",r"$44$ m"],
@@ -124,16 +124,16 @@ q(D,5,"M9-CIRC","Vị trí của đường thẳng và đường tròn",1,45,r"�
   [r"Khoảng cách từ tâm đến đường thẳng bằng bán kính ($6 = 6$).",r"Đường thẳng $a$ tiếp xúc với đường tròn, nên có đúng 1 điểm chung."])
 q(D,5,"M9-CIRC","Vị trí của hai đường tròn",2,60,r"Hai đường tròn $(O; 8\text{ cm})$ và $(I; 3\text{ cm})$ có $OI = 5$ cm. Vị trí tương đối của hai đường tròn là",r"Tiếp xúc trong",[r"Tiếp xúc ngoài",r"Cắt nhau",r"Đựng nhau"],
   [r"Hiệu hai bán kính: $8 - 3 = 5$ (cm), đúng bằng $OI$.",r"$OI = R - r$ nên hai đường tròn tiếp xúc trong."],c="8-3==5")
-q(D,5,"M9-CIRC","Tính độ dài dây hoặc khoảng cách từ tâm đến dây",3,90,r"Đường tròn $(O; 10\text{ cm})$ có dây $AB = 16$ cm. Khoảng cách từ $O$ đến dây $AB$ là",r"$6$ cm",[r"$8$ cm",r"$12$ cm",r"$2\sqrt{89}$ cm"],
-  [r"Kẻ $OH \perp AB$ tại $H$ thì $H$ là trung điểm của $AB$, $AH = 8$ cm.",r"Tam giác $OAH$ vuông tại $H$: $OH = \sqrt{10^2 - 8^2} = 6$ (cm)."],v="sqrt(100-64)")
+q(D,5,"M9-CIRC","Tính độ dài dây hoặc khoảng cách từ tâm đến dây",3,90,r"Đường tròn $(O; 13\text{ cm})$ có dây $CD$ cách tâm $O$ một khoảng 5 cm. Độ dài dây $CD$ là",r"$24$ cm",[r"$12$ cm",r"$2\sqrt{194}$ cm",r"$16$ cm"],
+  [r"Kẻ $OH \perp CD$ tại $H$ thì $OH = 5$ cm và $H$ là trung điểm của $CD$.",r"Tam giác $OHC$ vuông tại $H$: $HC = \sqrt{13^2 - 5^2} = 12$ (cm).",r"$CD = 2 \cdot 12 = 24$ (cm)."],v="2*sqrt(169-25)")
 q(D,5,"M9-ANGLE","Tính số đo cung",1,45,r"Trên đường tròn $(O)$ lấy hai điểm $A$, $B$ sao cho $\widehat{AOB} = 110^\circ$. Số đo cung lớn $AB$ là",r"$250^\circ$",[r"$110^\circ$",r"$70^\circ$",r"$55^\circ$"],
   [r"Cung nhỏ $AB$ có số đo bằng góc ở tâm: $110^\circ$.",r"Cung lớn $AB$ có số đo $360^\circ - 110^\circ = 250^\circ$."],v="360-110")
 q(D,5,"M9-ARC","Tính độ dài cung tròn",2,75,r"Độ dài cung $80^\circ$ của đường tròn bán kính 9 cm là",r"$4\pi$ cm",[r"$18\pi$ cm",r"$8\pi$ cm",r"$2\pi$ cm"],
   [r"$l = \frac{\pi R n}{180} = \frac{\pi \cdot 9 \cdot 80}{180} = 4\pi$ (cm)."],v="pi*9*80/180")
 q(D,5,"M9-ARC","Tính diện tích hình quạt tròn",3,90,r"Một chiếc quạt giấy khi xòe hết cỡ có dạng hình quạt tròn bán kính 24 cm, góc ở tâm $150^\circ$. Diện tích hình quạt tròn đó là",r"$240\pi$ cm²",[r"$20\pi$ cm²",r"$480\pi$ cm²",r"$576\pi$ cm²"],
   [r"$S = \frac{\pi R^2 n}{360} = \frac{\pi \cdot 24^2 \cdot 150}{360} = 240\pi$ (cm²)."],v="pi*576*150/360")
-q(D,5,"M9-ARC","Tính diện tích hình vành khuyên",2,75,r"Hình vành khuyên giới hạn bởi hai đường tròn cùng tâm có bán kính 7 cm và 4 cm có diện tích là",r"$33\pi$ cm²",[r"$9\pi$ cm²",r"$65\pi$ cm²",r"$6\pi$ cm²"],
-  [r"$S = \pi(R^2 - r^2) = \pi(7^2 - 4^2) = 33\pi$ (cm²)."],v="pi*(49-16)")
+q(D,5,"M9-ARC","Tính diện tích hình vành khuyên",2,75,r"Hình vành khuyên giới hạn bởi hai đường tròn cùng tâm có đường kính 20 cm và 12 cm có diện tích là",r"$64\pi$ cm²",[r"$256\pi$ cm²",r"$16\pi$ cm²",r"$136\pi$ cm²"],
+  [r"Hai bán kính là 10 cm và 6 cm.",r"$S = \pi(R^2 - r^2) = \pi(10^2 - 6^2) = 64\pi$ (cm²)."],v="pi*(100-36)")
 q(D,5,"M9-TANG","Tính độ dài đoạn tiếp tuyến",3,90,r"Từ điểm $M$ nằm ngoài đường tròn $(O; 5\text{ cm})$ kẻ tiếp tuyến $MA$ với đường tròn ($A$ là tiếp điểm). Biết $OM = 13$ cm. Độ dài $MA$ là",r"$12$ cm",[r"$8$ cm",r"$18$ cm",r"$\sqrt{194}$ cm"],
   [r"$MA$ là tiếp tuyến nên $OA \perp MA$, tam giác $OAM$ vuông tại $A$.",r"$MA = \sqrt{OM^2 - OA^2} = \sqrt{169 - 25} = 12$ (cm)."],v="sqrt(169-25)")
 q(D,5,"M9-TANG","Hai tiếp tuyến cắt nhau",3,90,r"Hai tiếp tuyến của đường tròn $(O)$ tại $A$ và $B$ cắt nhau tại $M$. Biết $\widehat{AMB} = 70^\circ$. Số đo góc $AOM$ là",r"$55^\circ$",[r"$35^\circ$",r"$110^\circ$",r"$70^\circ$"],
