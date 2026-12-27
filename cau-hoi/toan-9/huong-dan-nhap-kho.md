@@ -25,7 +25,7 @@ Mã khối môn là `MATH-9`. Mọi câu có bốn phương án và đúng một
 | 913 | 1 | `bo-hk1b/nhap-1-…xlsx`: 71 câu | `bo-hk1b/nhap-2-…docx`: 29 câu | `bo-hk1b/nhap-3-…xlsx`: 29 dòng | 100 |
 | 914 | 2 | `bo-hk2b/nhap-1-…xlsx`: 62 câu | `bo-hk2b/nhap-2-…docx`: 38 câu | `bo-hk2b/nhap-3-…xlsx`: 38 dòng | 100 |
 
-Tên đầy đủ: `nhap-1-cau-khong-hinh.xlsx`, `nhap-2-cau-co-hinh.docx`, `nhap-3-bo-sung-cho-cau-co-hinh.xlsx`.
+Tên đầy đủ: `nhap-1-cau-khong-hinh.xlsx`, `nhap-2-cau-co-hinh.docx`, `nhap-3-bo-sung-cho-cau-co-hinh.xlsx`. Mỗi bộ có hình còn một tệp `hinh-ve-lai.json`, là hình vẽ lại của đúng các câu trong `nhap-2`, dùng ở bước B2.
 
 Vì sao có ba tệp: tệp Excel không đưa được hình lên web, nên câu có hình phải đi bằng Word. Tệp Word lại không chở được độ khó, thời gian, chương, nên cần tệp Excel thứ ba để bổ sung.
 
@@ -35,13 +35,13 @@ Vì sao có ba tệp: tệp Excel không đưa được hình lên web, nên câ
 | --- | --- | --- |
 | A | Nhập năm tệp Excel câu không hình | Người nhập |
 | B | Tải bốn tệp Word, kiểm nội dung, phân loại | Người nhập |
-| B2 | Nhờ máy vẽ lại hình của câu có hình, so với đề | Người nhập; người dùng cho dùng máy và duyệt lời giải kèm hình |
+| B2 | Gắn hình vẽ lại vào câu có hình, so với đề | Người nhập; người dùng chọn cách gắn và duyệt lời giải kèm hình |
 | C | Duyệt câu của bước A và B | Người dùng |
 | D | Nhập bốn tệp `nhap-3`, chọn ghi đè | Người nhập |
 | E | Duyệt lần nữa các câu vừa bổ sung, xem hình vẽ lại còn không | Người dùng |
 | F | Đếm lại theo bộ đề | Người nhập |
 
-Nếu có bản tệp tải về từ trước 27/12/2026 thì bỏ, lấy bản mới nhất trong repo.
+**Chỉ dùng bản tệp mới nhất trong repo.** Bản tải về trước đó thì bỏ, kể cả bản sáng 27/12/2026: các tệp Excel đã được xuất lại với 41 họ câu mới, mà họ câu thì không đổi được sau khi duyệt. Trước khi nhập, chạy `git pull` rồi thử `ls bo-*/hinh-ve-lai.json`, phải thấy đủ bốn tệp.
 
 ## 3. Bước A: nhập câu không hình
 
@@ -130,26 +130,34 @@ Mở **Kiểm nội dung** (`/staff/check`). So từng câu với tệp gốc ho
 Sau khi xác nhận, máy tự phân loại từng câu. Mở **Câu hỏi đã nhập** (`/staff/questions`) và lọc `MATH-9`.
 
 - Thẻ **Chưa phân loại**: câu nào máy giữ lại thì bấm **Phân loại**, chọn theo bảng [phan-loai-cau-co-hinh.md](phan-loai-cau-co-hinh.md) (kỹ năng chính, kỹ năng phụ, độ khó, thời gian, họ câu), rồi bấm **Lưu phân loại**.
-- Tìm họ câu bằng đúng tên trong bảng. Chỉ có hai họ phải chọn **Tạo họ mới**, đã đánh dấu trong bảng. Chép đúng từng chữ, vì tên họ tạo xong thì chưa sửa được.
+- Tìm họ câu bằng đúng tên trong bảng. Có **8 họ** phải chọn **Tạo họ mới**, đã đánh dấu **(tạo mới)** trong bảng ở câu đầu tiên dùng họ đó; các câu sau chọn lại đúng họ vừa tạo. Chép đúng từng chữ, vì tên họ tạo xong thì chưa sửa được.
 - Bỏ đánh dấu ô "Dùng họ này cho cả các câu cùng dạng", trừ khi mọi câu cùng dạng đều có họ đó trong bảng.
 - Thẻ **Đã phân loại**: so họ câu do máy chọn với bảng. **Họ câu không đổi được sau khi duyệt.** Câu nào sai họ thì ghi lại cho người dùng để chưa duyệt câu đó. Kỹ năng chính, độ khó và thời gian sai thì không sao, bước D sẽ sửa.
 
 ### Bước B2: vẽ lại hình, làm trước khi duyệt câu
 
-Video và bài tương tác không dùng được ảnh trong tệp Word. Chúng cần **hình vẽ lại**, do máy của Staff dựng từ ảnh và lời đề, rồi có người duyệt. Câu có ảnh mà vào kho khi chưa có hình vẽ lại thì không tạo được video hay bài tương tác, và trong kho không có nút nhờ vẽ lại cho loại câu này. Vì vậy phải làm xong bước này rồi mới sang bước C.
+Video và bài tương tác không dùng được ảnh trong tệp Word. Chúng cần **hình vẽ lại** đã được duyệt cùng lời giải. Câu có ảnh mà vào kho khi chưa có hình vẽ lại thì không tạo được video hay bài tương tác, và trong kho không gắn thêm được cho loại câu này. Vì vậy phải làm xong bước này rồi mới sang bước C.
 
-Cần một máy đã nối ở trang **Video lời giải** (`/staff/videos`), đang mở công cụ và đã đăng nhập Claude hoặc Codex. Người dùng nối máy. Mỗi câu tốn một lượt dùng Claude hoặc Codex của người dùng, nên hỏi trước khi gửi cả loạt.
+Hình vẽ lại của cả 172 câu **đã có sẵn** trong `hinh-ve-lai.json` của từng bộ, kể cả câu thống kê và câu chọn "Hình 1" đến "Hình 4". Trang quản trị chưa có nút nạp tệp này, và hai cách dưới đây đều chưa thử trên web thật. Hỏi người dùng muốn dùng cách nào.
+
+**Cách 1: gắn hình có sẵn qua API.** Nên dùng, vì hình đã được kiểm và không tốn lượt Claude hay Codex.
+
+1. Cần phiên đăng nhập Staff của người dùng. Người dùng tự đăng nhập. Không xin, chép hay lưu mật khẩu và mã phiên.
+2. Với từng câu, gọi `GET /v1/imports/{id}/questions/{sourceItemId}/solution`, so đề trả về với câu có cùng mã trong `toan9-….json` (`Mã` ở tệp này là `ma` ở `hinh-ve-lai.json`) để chắc là đúng câu, và lấy `version`.
+3. Gọi `PUT` cùng đường dẫn, gửi `version` vừa lấy, `lines` và `drawing` của câu trong `hinh-ve-lai.json`, và `steps` là `loiGiai` của câu trong `toan9-….json`. Phải gửi kèm `steps`, nếu không lời giải đang có sẽ mất. Không gửi `approve`, việc duyệt để người dùng làm.
+4. Làm một câu trước, mở câu đó trên web xem hình hiện đúng rồi mới làm tiếp.
+
+**Cách 2: nhờ máy của Staff vẽ lại từ ảnh.** Dùng khi cách 1 không chạy được. Cần một máy đã nối ở trang **Video lời giải** (`/staff/videos`), đang mở công cụ và đã đăng nhập Claude hoặc Codex. Mỗi câu tốn một lượt dùng của người dùng, nên hỏi trước khi gửi cả loạt.
 
 1. Mở **Câu hỏi đã nhập** (`/staff/questions`), lọc `MATH-9`, xem câu của tệp vừa phân loại.
 2. Bấm **Nhờ máy soạn nháp cả trang**, chọn máy, bấm **Soạn nháp N câu**. Muốn thử một câu thì mở **Mô tả hình và lời giải** ở câu đó rồi bấm **Nhờ máy đọc đề, soạn nháp**.
-3. Khi máy xong, mở **Mô tả hình và lời giải** ở từng câu, xem mục **Hình vẽ lại, dùng trong video và bài tương tác**. So với hình của đề: tên điểm, số đo, chỗ vuông góc, song song, nét khuất.
-4. Hình đúng thì người dùng bấm **Duyệt lời giải**. Nút này duyệt luôn hình vẽ lại, và **không** đưa câu tới học sinh. Lời giải máy soạn chỉ cần đúng, vì bước D sẽ thay bằng lời giải trong `nhap-3`.
-5. Hình sai thì bấm **Nhờ máy soạn lại** một lần. Vẫn sai thì ghi số câu và để câu đó lại, chưa duyệt ở bước C. Bấm **Bỏ hình vẽ lại** rồi duyệt thì câu vẫn cho học sinh làm được nhưng sẽ không có video, nên hỏi người dùng trước.
+3. Hình sai thì bấm **Nhờ máy soạn lại** một lần. Cách này không vẽ được 19 câu có hình là bảng hoặc biểu đồ thống kê, các câu đó chỉ gắn được bằng cách 1.
 
-Hai nhóm câu cần biết trước:
+**Xem và duyệt hình, cả hai cách**
 
-- **19 câu thống kê** có hình là bảng hoặc biểu đồ. Công cụ hiện không vẽ lại loại hình này, nên phần "Hình vẽ lại" sẽ trống. Cứ duyệt câu bình thường, chấp nhận chưa có video.
-- **7 câu chọn "Hình 1" đến "Hình 4"** có bốn hình nhỏ trong một ảnh. Thử một câu trước, máy vẽ không đủ bốn hình thì xử lý như nhóm trên.
+1. Mở **Mô tả hình và lời giải** ở từng câu, xem mục **Hình vẽ lại, dùng trong video và bài tương tác**. So với hình của đề: tên điểm, số đo, chỗ vuông góc, song song, nét khuất.
+2. Hình đúng thì người dùng bấm **Duyệt lời giải**. Nút này duyệt luôn hình vẽ lại, và **không** đưa câu tới học sinh.
+3. Hình sai hoặc trống thì ghi số câu và để câu đó lại, chưa duyệt ở bước C. Duyệt câu khi không có hình vẽ lại thì học sinh vẫn làm được nhưng câu sẽ không có video, nên hỏi người dùng trước.
 
 **Thử trước với bộ 913.** Làm trọn 29 câu của bộ này đến hết bước E, rồi tạo thử một video và một bài tương tác từ một câu có hình. Được cả hai thì mới làm ba bộ còn lại.
 
@@ -200,6 +208,7 @@ Mở **Kho câu hỏi → Lớp 9, Toán → Bộ đề**:
 | Máy soạn nháp báo lỗi hoặc đứng lâu | Xem máy còn mở công cụ và còn lượt dùng Claude hoặc Codex không, rồi nhờ lại. Bấm **Thôi nhờ máy** nếu muốn hủy. |
 | Câu đã duyệt mà chưa có hình vẽ lại | Trong kho không thêm được. Ghi số câu và báo lại, đừng xoá hay nhập lại câu. |
 | Thấy câu sai | Không duyệt câu đó. Ghi bộ, số câu, chỗ sai. Sửa ở `cong-cu/` theo README rồi xuất tệp mới. |
+| Gửi hình vẽ lại bị báo `DRAWING_INVALID` | Đừng sửa tay `hinh-ve-lai.json`. Ghi số câu và lý do web trả về rồi báo lại. |
 
 Lệnh kết thúc với mã 0 khi mọi dòng xong, mã 1 khi còn dòng cần xem.
 

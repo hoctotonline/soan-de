@@ -8,6 +8,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from khung import CAU
 import hk1, hk2, hk1b, hk2b
 from thuoc_tinh import HO, CHUONG, DM, tt
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from ho_moi import ho_cua
 x, y, m = symbols("x y m")
 def rad(d): return d*pi/180
 ENV = {**{k: v for k, v in globals().items() if not k.startswith("_")}, "rad": rad}
@@ -60,7 +62,7 @@ def nap():
     ra.sort(key=lambda k: (list(SO_DE).index(k["bo"]), thu.index(k["h"]["chuong"]), k["h"]["bai"], "BHV".index(k["muc"]), k["kho"]))
     n = {}
     for k in ra:
-        n[k["bo"]] = n.get(k["bo"], 0)+1; k["so"] = n[k["bo"]]; k["ma"] = f"T9-{k['bo']}-{k['so']:03d}"; k["pa"] = _xep(k, r); k["chu"] = "ABCD"[[d for d, _ in k["pa"]].index(k["dung"])]; _DUNG.setdefault(k["bo"], dict.fromkeys("ABCD", 0))[k["chu"]] += 1
+        n[k["bo"]] = n.get(k["bo"], 0)+1; k["so"] = n[k["bo"]]; k["ma"] = f"T9-{k['bo']}-{k['so']:03d}"; k["h"]["ho"] = ho_cua(k["ma"][3:], k["h"]["kn"], k["h"]["ho"]); k["pa"] = _xep(k, r); k["chu"] = "ABCD"[[d for d, _ in k["pa"]].index(k["dung"])]; _DUNG.setdefault(k["bo"], dict.fromkeys("ABCD", 0))[k["chu"]] += 1
     return ra, loi, dem
 if __name__ == "__main__":
     ra, loi, dem = nap(); print(len(ra), "câu", dem, *loi, sep="\n")

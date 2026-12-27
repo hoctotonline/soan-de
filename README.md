@@ -13,7 +13,7 @@ Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư
 | `cau-hoi/toan-9/dang-bai.md` | Danh sách dạng bài theo từng bài học: dạng nào đã có câu, dạng nào còn soạn thêm được |
 | `cau-hoi/toan-9/toan9-100-cau.*` | Bộ 100 câu đầu tiên, không có hình |
 | `cong-cu/hk/` | Câu hỏi và công cụ của bốn bộ học kì |
-| `cong-cu/*.py` | Câu hỏi và công cụ của bộ đầu tiên |
+| `cong-cu/*.py` | Câu hỏi và công cụ của bộ đầu tiên; `ho_moi.py` là bảng xếp câu vào các họ tách thêm |
 
 ## Đề nằm ở đâu
 
@@ -34,6 +34,7 @@ Muốn đọc đề thì mở hai tệp PDF. Muốn đưa lên web thì dùng ba
 | `nhap-2-cau-co-hinh.docx` | Nhập lên web: các câu có hình |
 | `nhap-3-bo-sung-cho-cau-co-hinh.xlsx` | Nhập sau cùng: bổ sung thuộc tính và lời giải cho các câu có hình |
 | `thuoc-tinh-*.xlsx` | Bài học, yêu cầu cần đạt, mức độ, độ khó, năng lực, lỗi sai ứng với từng phương án; sheet "Ma trận" đếm câu theo chương |
+| `hinh-ve-lai.json` | Hình vẽ lại của các câu có hình, để web vẽ được trong bài tương tác và video |
 | `toan9-*.json` | Cùng nội dung, để chương trình khác đọc |
 
 Bộ 100 câu đầu tiên (mã 901 đến 904, không có hình) là một tệp riêng: `cau-hoi/toan-9/toan9-100-cau.xlsx`. Thư mục `hinh/` chứa hình rời, đã có sẵn trong PDF và `.docx`.
@@ -115,6 +116,28 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 - Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có. Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
 - Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py` và `cong-cu/bang_phan_loai.py` (khai bộ mới trong `BO`). `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
 
+## Hình vẽ lại của 172 câu có hình
+
+Ảnh trong tệp Word chỉ để học sinh xem. Web muốn làm bài tương tác hoặc video thì cần hình ở dạng dữ liệu, gọi là "hình vẽ lại". Câu chưa có thì web báo "Chưa làm được: hình của câu chưa vẽ lại".
+
+Mỗi bộ có một tệp `hinh-ve-lai.json`. Mỗi câu gồm:
+
+- `cau`, `ma`: số câu và mã câu, khớp với PDF và `toan9-*.json`. Đề, đáp án và lời giải lấy ở tệp đó, không chép lại ở đây.
+- `lines`: các dữ kiện của đề, mỗi dòng một ý. Danh sách rỗng nghĩa là đề không có dữ kiện hình học để ghi.
+- `drawing`: hình theo khuôn `StillFigure` trong `contracts/openapi.yaml` của gst-core, có sẵn lời tả hình cho người khiếm thị.
+
+Cách dùng: gắn vào câu **trước khi duyệt**, vì duyệt rồi web không cho đổi. Trang quản trị chưa có nút nạp tệp này. Hai đường hiện có trong mã nguồn là gọi API lưu lời giải của câu nháp (`PUT /v1/imports/{id}/questions/{sourceItemId}/solution`, trường `lines` và `drawing`) hoặc để máy soạn nháp gửi kèm. Chưa thử đường nào trên web thật.
+
+Cả 172 hình đã qua bộ kiểm hình của gst-core và được xem lại bằng khung hiển thị của gst-client. Sửa hình thì sửa `cong-cu/hk/`, rồi chạy `python3 xuat_hinh.py` (cần `numpy`, `shapely`). Lời tả, dữ kiện và chỗ đặt nhãn sửa ở `mo_ta_hinh.py`.
+
+## Họ câu
+
+Lộ trình học lấy cho mỗi kỹ năng 4 câu luyện và 1 câu kiểm chứng, thuộc 5 họ khác nhau. Danh mục của web chỉ có 3 đến 5 họ mỗi kỹ năng, 25 kỹ năng có 85 họ. `cong-cu/ho_moi.py` tách thêm 41 họ từ các câu đã có, nên cả 25 kỹ năng đều có từ 5 họ trở lên, tổng 126 họ. Đề, đáp án, số câu không đổi.
+
+- Phần lớn họ mới được tạo tự động khi nhập tệp Excel. Tám họ chỉ có câu có hình nên phải tạo bằng tay lúc phân loại, đã đánh dấu **(tạo mới)** trong `phan-loai-cau-co-hinh.md`.
+- Họ câu không đổi được sau khi duyệt, nên phải nhập bằng bản tệp có họ mới.
+- Hai họ mới chỉ có một câu: "Tìm x từ đẳng thức có căn bậc ba" và "Chỉ ra tiếp tuyến khi biết độ dài các cạnh". Soạn bộ sau nên thêm câu cho hai họ này trước.
+
 ## Bốn bộ học kì
 
 | Bộ | Mã trên web | Phạm vi | Câu có hình | Biết / Hiểu / Vận dụng |
@@ -138,7 +161,7 @@ python3 kiem.py                       # kiểm đáp án, phương án, phân b�
 python3 xuat.py ../../../gst-learning  # vẽ hình, xuất tệp, đọc thử bằng bộ đọc của gst-learning
 ```
 
-Cần thêm `openpyxl`, Playwright và `pandoc`.
+Cần thêm `openpyxl`, Playwright và `pandoc`. Đổi câu có hình thì chạy thêm `python3 xuat_hinh.py`.
 
 Chỉ sửa lời giải thì chạy một lệnh, làm trọn cả năm nhóm tệp và giữ nguyên hình: `python3 cong-cu/xuat_lai.py ../gst-learning`.
 
