@@ -117,7 +117,7 @@ q(D,3,"M9-CBRT","Tính biểu thức có căn bậc ba",2,60,r"Giá trị của 
 q(D,3,"M9-CBRT","Tìm cạnh hình lập phương khi biết thể tích",2,60,r"Một khối gỗ hình lập phương có thể tích 3 375 cm³. Độ dài cạnh của khối gỗ là",r"$15$ cm",[r"$25$ cm",r"$35$ cm",r"$225$ cm"],
   [r"Gọi cạnh khối gỗ là $a$ (cm): $a^3 = 3\,375$.",r"Suy ra $a = \sqrt[3]{3\,375} = 15$ (cm)."],v="Integer(round(3375**(1/3)))")
 q(D,4,"M9-TRIG","Giá trị lượng giác của góc đặc biệt",1,45,r"Giá trị của $\sin 60^\circ$ bằng",r"$\frac{\sqrt{3}}{2}$",[r"$\frac{1}{2}$",r"$\frac{\sqrt{2}}{2}$",r"$\sqrt{3}$"],
-  [r"Theo bảng giá trị lượng giác của góc đặc biệt, $\sin 60^\circ = \frac{\sqrt{3}}{2}$."],v="sin(pi/3)")
+  [r"Đường cao chia tam giác đều cạnh $2$ thành hai tam giác vuông có góc nhọn $60^\circ$, cạnh huyền $2$, cạnh kề góc $60^\circ$ là $1$.",r"Theo định lí Pythagore, cạnh đối của góc $60^\circ$ là $\sqrt{2^2 - 1^2} = \sqrt{3}$.",r"$\sin 60^\circ$ bằng cạnh đối chia cạnh huyền, vậy $\sin 60^\circ = \frac{\sqrt{3}}{2}$."],v="sin(pi/3)")
 q(D,4,"M9-RTRI","Đo chiều cao và khoảng cách",3,100,r"Từ đỉnh một ngọn hải đăng cao 40 m so với mặt biển, người gác đèn nhìn thấy một con thuyền dưới góc hạ $25^\circ$. Thuyền cách chân hải đăng khoảng bao nhiêu mét (làm tròn đến hàng đơn vị)?",r"$86$ m",[r"$19$ m",r"$95$ m",r"$44$ m"],
   [r"Góc hạ $25^\circ$ bằng góc nhìn từ thuyền lên đỉnh hải đăng (hai góc so le trong).",r"Khoảng cách $d$ thỏa mãn $\tan 25^\circ = \frac{40}{d}$.",r"$d = \frac{40}{\tan 25^\circ} \approx 86$ (m)."],v="Integer(round(40/tan(rad(25))))")
 q(D,5,"M9-CIRC","Vị trí của đường thẳng và đường tròn",1,45,r"Đường tròn $(O; 6\text{ cm})$ và đường thẳng $a$ có khoảng cách từ $O$ đến $a$ bằng 6 cm. Số điểm chung của $a$ và $(O)$ là",r"$1$",[r"$0$",r"$2$",r"$3$"],
@@ -129,9 +129,9 @@ q(D,5,"M9-CIRC","Tính độ dài dây hoặc khoảng cách từ tâm đến d�
 q(D,5,"M9-ANGLE","Tính số đo cung",1,45,r"Trên đường tròn $(O)$ lấy hai điểm $A$, $B$ sao cho $\widehat{AOB} = 110^\circ$. Số đo cung lớn $AB$ là",r"$250^\circ$",[r"$110^\circ$",r"$70^\circ$",r"$55^\circ$"],
   [r"Cung nhỏ $AB$ có số đo bằng góc ở tâm: $110^\circ$.",r"Cung lớn $AB$ có số đo $360^\circ - 110^\circ = 250^\circ$."],v="360-110")
 q(D,5,"M9-ARC","Tính độ dài cung tròn",2,75,r"Độ dài cung $80^\circ$ của đường tròn bán kính 9 cm là",r"$4\pi$ cm",[r"$18\pi$ cm",r"$8\pi$ cm",r"$2\pi$ cm"],
-  [r"$l = \frac{\pi R n}{180} = \frac{\pi \cdot 9 \cdot 80}{180} = 4\pi$ (cm)."],v="pi*9*80/180")
+  [r"Công thức độ dài cung $n^\circ$ của đường tròn bán kính $R$: $l = \frac{n}{180} \pi R$.",r"Thay $n = 80$, $R = 9$: $l = \frac{80}{180} \cdot \pi \cdot 9$.",r"Rút gọn: $l = \frac{720\pi}{180} = 4\pi$ (cm)."],v="pi*9*80/180")
 q(D,5,"M9-ARC","Tính diện tích hình quạt tròn",3,90,r"Một chiếc quạt giấy khi xòe hết cỡ có dạng hình quạt tròn bán kính 24 cm, góc ở tâm $150^\circ$. Diện tích hình quạt tròn đó là",r"$240\pi$ cm²",[r"$20\pi$ cm²",r"$480\pi$ cm²",r"$576\pi$ cm²"],
-  [r"$S = \frac{\pi R^2 n}{360} = \frac{\pi \cdot 24^2 \cdot 150}{360} = 240\pi$ (cm²)."],v="pi*576*150/360")
+  [r"Công thức diện tích hình quạt tròn bán kính $R$, cung $n^\circ$: $S = \frac{n}{360} \pi R^2$.",r"Thay $n = 150$, $R = 24$: $S = \frac{150}{360} \cdot \pi \cdot 24^2$.",r"Rút gọn: $S = \frac{5}{12} \cdot 576\pi = 240\pi$ (cm²)."],v="pi*576*150/360")
 q(D,5,"M9-ARC","Tính diện tích hình vành khuyên",2,75,r"Hình vành khuyên giới hạn bởi hai đường tròn cùng tâm có đường kính 20 cm và 12 cm có diện tích là",r"$64\pi$ cm²",[r"$256\pi$ cm²",r"$16\pi$ cm²",r"$136\pi$ cm²"],
   [r"Hai bán kính là 10 cm và 6 cm.",r"$S = \pi(R^2 - r^2) = \pi(10^2 - 6^2) = 64\pi$ (cm²)."],v="pi*(100-36)")
 q(D,5,"M9-TANG","Tính độ dài đoạn tiếp tuyến",3,90,r"Từ điểm $M$ nằm ngoài đường tròn $(O; 5\text{ cm})$ kẻ tiếp tuyến $MA$ với đường tròn ($A$ là tiếp điểm). Biết $OM = 13$ cm. Độ dài $MA$ là",r"$12$ cm",[r"$8$ cm",r"$18$ cm",r"$\sqrt{194}$ cm"],

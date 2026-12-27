@@ -33,7 +33,9 @@
    "$-8$"
   ],
   "loiGiai": [
-   "Thay $x = -4$: $y = -\\frac{1}{2} \\cdot (-4)^2 = -\\frac{1}{2} \\cdot 16 = -8$."
+   "Thay $x = -4$ vào hàm số: $y = -\\frac{1}{2} \\cdot (-4)^2$.",
+   "Tính bình phương trước: $(-4)^2 = 16$.",
+   "Vậy $y = -\\frac{1}{2} \\cdot 16 = -8$."
   ]
  },
  {
@@ -451,7 +453,9 @@
    "$1$"
   ],
   "loiGiai": [
-   "$\\Delta = b^2 - 4ac = (-5)^2 - 4 \\cdot 3 \\cdot (-2) = 25 + 24 = 49$."
+   "Xác định các hệ số: $a = 3$, $b = -5$, $c = -2$.",
+   "Thay vào $\\Delta = b^2 - 4ac$: $\\Delta = (-5)^2 - 4 \\cdot 3 \\cdot (-2)$.",
+   "Tính: $\\Delta = 25 + 24 = 49$."
   ]
  },
  {
@@ -604,7 +608,9 @@
    "$x_1 + x_2 = \\frac{7}{2}$; $x_1x_2 = \\frac{3}{2}$"
   ],
   "loiGiai": [
-   "Định lí Viète: $x_1 + x_2 = -\\frac{b}{a} = \\frac{7}{2}$, $x_1x_2 = \\frac{c}{a} = \\frac{3}{2}$."
+   "Xác định các hệ số: $a = 2$, $b = -7$, $c = 3$.",
+   "Định lí Viète: $x_1 + x_2 = -\\frac{b}{a}$ và $x_1x_2 = \\frac{c}{a}$.",
+   "Thay số: $x_1 + x_2 = -\\frac{-7}{2} = \\frac{7}{2}$; $x_1x_2 = \\frac{3}{2}$."
   ]
  },
  {
@@ -1026,7 +1032,9 @@
    "Khoa học"
   ],
   "loiGiai": [
-   "Phần lớn nhất của hình quạt là $40\\%$, ứng với sách truyện."
+   "Trong biểu đồ hình quạt tròn, loại sách có tỉ lệ cao nhất ứng với phần quạt lớn nhất.",
+   "Đọc các tỉ lệ trên hình: $40\\%$, $30\\%$, $20\\%$, $10\\%$; phần lớn nhất là $40\\%$.",
+   "Phần $40\\%$ ứng với sách truyện, vậy Truyện chiếm tỉ lệ cao nhất."
   ]
  },
  {
@@ -1101,7 +1109,9 @@
    "$25$"
   ],
   "loiGiai": [
-   "Đếm số lần xuất hiện của $5$: có $5$ lần."
+   "Tần số của một giá trị là số lần giá trị đó xuất hiện trong dãy số liệu.",
+   "Đọc dãy từ đầu, đánh dấu mỗi lần gặp số $5$: lần lượt ở vị trí thứ $2$, $4$, $7$, $9$, $12$.",
+   "Số $5$ xuất hiện $5$ lần nên tần số của giá trị $5$ là $5$."
   ]
  },
  {
@@ -1138,7 +1148,9 @@
    "$30$"
   ],
   "loiGiai": [
-   "Gia đình có $2$, $3$, $4$ con: $14 + 4 + 1 = 19$."
+   "Gia đình có từ $2$ con trở lên là gia đình có $2$, $3$ hoặc $4$ con.",
+   "Đọc bảng: số gia đình tương ứng là $14$, $4$ và $1$.",
+   "Cộng lại: $14 + 4 + 1 = 19$ (gia đình)."
   ]
  },
  {
@@ -1252,7 +1264,9 @@
    "Biểu đồ cột kép"
   ],
   "loiGiai": [
-   "Biểu đồ hình quạt tròn thể hiện rõ tỉ lệ của từng phần so với toàn thể."
+   "Số liệu là tỉ lệ phần trăm của từng phần so với cả lớp, cả lớp là $100\\%$.",
+   "Biểu đồ đoạn thẳng cho thấy sự thay đổi theo thời gian, biểu đồ cột kép so sánh hai đối tượng, biểu đồ tần số ghép nhóm dùng cho số liệu chia khoảng.",
+   "Tỉ lệ của từng phần so với toàn thể thể hiện rõ nhất bằng biểu đồ hình quạt tròn."
   ]
  },
  {
@@ -1441,7 +1455,9 @@
    "$[45; 50)$"
   ],
   "loiGiai": [
-   "Cột cao nhất nằm giữa hai mốc $45$ và $50$, tần số $13$."
+   "Chiều cao mỗi cột cho biết số học sinh của nhóm, nên nhóm đông nhất ứng với cột cao nhất.",
+   "Đọc các cột từ trái sang phải: $7$, $13$, $9$, $5$; cột cao nhất là cột $13$.",
+   "Cột đó nằm giữa hai mốc $45$ và $50$, vậy nhóm cần tìm là $[45; 50)$."
   ]
  },
  {
@@ -2091,7 +2107,9 @@
    "$\\widehat{BDC}$"
   ],
   "loiGiai": [
-   "$\\widehat{BAC}$ và $\\widehat{BDC}$ là hai góc nội tiếp cùng chắn cung $BC$ nên bằng nhau."
+   "$\\widehat{BAC}$ là góc nội tiếp chắn cung $BC$.",
+   "Các góc nội tiếp cùng chắn một cung thì bằng nhau, nên cần tìm góc nội tiếp khác cũng chắn cung $BC$.",
+   "Góc có đỉnh $D$, hai cạnh đi qua $B$ và $C$ cũng chắn cung $BC$, vậy $\\widehat{BAC} = \\widehat{BDC}$."
   ]
  },
  {
@@ -2435,7 +2453,9 @@
    "Ba đường phân giác"
   ],
   "loiGiai": [
-   "Tâm đường tròn ngoại tiếp cách đều ba đỉnh nên nằm trên cả ba đường trung trực của các cạnh."
+   "Đường tròn ngoại tiếp tam giác $ABC$ đi qua ba đỉnh nên tâm $O$ cách đều ba đỉnh: $OA = OB = OC$.",
+   "Vì $OA = OB$ nên $O$ cách đều hai đầu mút của cạnh $AB$; tương tự với cạnh $BC$ và cạnh $CA$.",
+   "Điểm cách đều hai đầu mút của một đoạn thẳng thì nằm trên đường trung trực của đoạn đó, vậy $O$ là giao điểm của ba đường trung trực."
   ]
  },
  {
@@ -3465,7 +3485,9 @@
    "$\\frac{176\\pi}{3}$ cm³"
   ],
   "loiGiai": [
-   "$V = \\pi r^2h = \\pi \\cdot 16 \\cdot 11 = 176\\pi$ (cm³)."
+   "Công thức thể tích hình trụ: $V = \\pi r^2 h$.",
+   "Thay $r = 4$, $h = 11$: $V = \\pi \\cdot 4^2 \\cdot 11$.",
+   "Tính: $V = \\pi \\cdot 16 \\cdot 11 = 176\\pi$ (cm³)."
   ]
  },
  {
@@ -3616,7 +3638,9 @@
    "$20\\pi$ cm²"
   ],
   "loiGiai": [
-   "$S = 4\\pi R^2 = 4\\pi \\cdot 25 = 100\\pi$ (cm²)."
+   "Công thức diện tích mặt cầu: $S = 4\\pi R^2$.",
+   "Thay $R = 5$: $S = 4\\pi \\cdot 5^2$.",
+   "Tính: $S = 4\\pi \\cdot 25 = 100\\pi$ (cm²)."
   ]
  },
  {

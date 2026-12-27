@@ -48,6 +48,7 @@ for i, k in enumerate(CAU, 1):
     thay.add(k["de_bai"])
     for t in [k["de_bai"], *ds, *k["loi_giai"]]:
         if t.count("$") % 2: loi.append(ma+" lẻ dấu $")
+    if len(k["loi_giai"]) < 2: loi.append(ma+" lời giải một dòng, học sinh sẽ không có gợi ý")
     if k["v"]:
         dem["v"] += 1; gt = float(N(eval(k["v"], dict(ENV)))); d = so(k["dung"])
         if d is None or abs(d-gt) > 1e-6: loi.append(f"{ma} đáp án {k['dung']} đọc {d}, tính {gt}")

@@ -3135,7 +3135,9 @@
    "$20\\pi$ cm"
   ],
   "loiGiai": [
-   "$l = \\frac{n}{180} \\pi R = \\frac{72}{180} \\cdot \\pi \\cdot 10 = 4\\pi$ (cm)."
+   "Công thức độ dài cung $n^\\circ$ của đường tròn bán kính $R$: $l = \\frac{n}{180} \\pi R$.",
+   "Thay $n = 72$, $R = 10$: $l = \\frac{72}{180} \\cdot \\pi \\cdot 10$.",
+   "Rút gọn: $l = \\frac{720\\pi}{180} = 4\\pi$ (cm)."
   ]
  },
  {
@@ -3172,7 +3174,9 @@
    "$81\\pi$ cm²"
   ],
   "loiGiai": [
-   "$S = \\frac{n}{360} \\pi R^2 = \\frac{40}{360} \\cdot \\pi \\cdot 81 = 9\\pi$ (cm²)."
+   "Công thức diện tích hình quạt tròn bán kính $R$, cung $n^\\circ$: $S = \\frac{n}{360} \\pi R^2$.",
+   "Thay $n = 40$, $R = 9$: $S = \\frac{40}{360} \\cdot \\pi \\cdot 9^2$.",
+   "Rút gọn: $S = \\frac{1}{9} \\cdot 81\\pi = 9\\pi$ (cm²)."
   ]
  },
  {
@@ -3209,7 +3213,9 @@
    "$65\\pi$ cm²"
   ],
   "loiGiai": [
-   "$S = \\pi(R^2 - r^2) = \\pi(49 - 16) = 33\\pi$ (cm²)."
+   "Diện tích hình vành khuyên bằng diện tích hình tròn lớn trừ diện tích hình tròn nhỏ: $S = \\pi R^2 - \\pi r^2$.",
+   "Thay $R = 7$, $r = 4$: $S = \\pi \\cdot 7^2 - \\pi \\cdot 4^2$.",
+   "Tính: $S = 49\\pi - 16\\pi = 33\\pi$ (cm²)."
   ]
  },
  {

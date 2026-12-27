@@ -796,7 +796,7 @@
   "Bộ đề": 902,
   "Độ khó": 1,
   "Thời gian (giây)": 45,
-  "Lời giải": "Theo bảng giá trị lượng giác của góc đặc biệt, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$.",
+  "Lời giải": "Đường cao chia tam giác đều cạnh $2$ thành hai tam giác vuông có góc nhọn $60^\\circ$, cạnh huyền $2$, cạnh kề góc $60^\\circ$ là $1$.\n\nTheo định lí Pythagore, cạnh đối của góc $60^\\circ$ là $\\sqrt{2^2 - 1^2} = \\sqrt{3}$.\n\n$\\sin 60^\\circ$ bằng cạnh đối chia cạnh huyền, vậy $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$.",
   "Mẹo tính": ""
  },
  {
@@ -916,7 +916,7 @@
   "Bộ đề": 902,
   "Độ khó": 2,
   "Thời gian (giây)": 75,
-  "Lời giải": "$l = \\frac{\\pi R n}{180} = \\frac{\\pi \\cdot 9 \\cdot 80}{180} = 4\\pi$ (cm).",
+  "Lời giải": "Công thức độ dài cung $n^\\circ$ của đường tròn bán kính $R$: $l = \\frac{n}{180} \\pi R$.\n\nThay $n = 80$, $R = 9$: $l = \\frac{80}{180} \\cdot \\pi \\cdot 9$.\n\nRút gọn: $l = \\frac{720\\pi}{180} = 4\\pi$ (cm).",
   "Mẹo tính": ""
  },
  {
@@ -936,7 +936,7 @@
   "Bộ đề": 902,
   "Độ khó": 3,
   "Thời gian (giây)": 90,
-  "Lời giải": "$S = \\frac{\\pi R^2 n}{360} = \\frac{\\pi \\cdot 24^2 \\cdot 150}{360} = 240\\pi$ (cm²).",
+  "Lời giải": "Công thức diện tích hình quạt tròn bán kính $R$, cung $n^\\circ$: $S = \\frac{n}{360} \\pi R^2$.\n\nThay $n = 150$, $R = 24$: $S = \\frac{150}{360} \\cdot \\pi \\cdot 24^2$.\n\nRút gọn: $S = \\frac{5}{12} \\cdot 576\\pi = 240\\pi$ (cm²).",
   "Mẹo tính": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "Bộ đề": 903,
   "Độ khó": 1,
   "Thời gian (giây)": 45,
-  "Lời giải": "Thay $x = -3$: $y = \\frac{2}{3} \\cdot (-3)^2 = \\frac{2}{3} \\cdot 9 = 6$.",
+  "Lời giải": "Thay $x = -3$ vào hàm số: $y = \\frac{2}{3} \\cdot (-3)^2$.\n\nTính bình phương trước: $(-3)^2 = 9$.\n\nVậy $y = \\frac{2}{3} \\cdot 9 = 6$.",
   "Mẹo tính": ""
  },
  {
@@ -1176,7 +1176,7 @@
   "Bộ đề": 903,
   "Độ khó": 1,
   "Thời gian (giây)": 45,
-  "Lời giải": "$\\Delta = b^2 - 4ac = (-4)^2 - 4 \\cdot 3 \\cdot (-1) = 16 + 12 = 28$.",
+  "Lời giải": "Xác định các hệ số: $a = 3$, $b = -4$, $c = -1$.\n\nThay vào $\\Delta = b^2 - 4ac$: $\\Delta = (-4)^2 - 4 \\cdot 3 \\cdot (-1)$.\n\nTính: $\\Delta = 16 + 12 = 28$.",
   "Mẹo tính": ""
  },
  {
@@ -1616,7 +1616,7 @@
   "Bộ đề": 904,
   "Độ khó": 2,
   "Thời gian (giây)": 60,
-  "Lời giải": "Tần số tương đối: $\\frac{18}{50} \\cdot 100\\% = 36\\%$.",
+  "Lời giải": "Tần số tương đối bằng số học sinh thích môn bơi chia cho tổng số học sinh, viết dưới dạng phần trăm.\n\nThay số: $\\frac{18}{50} \\cdot 100\\%$.\n\nTính: $\\frac{1\\,800}{50}\\% = 36\\%$.",
   "Mẹo tính": ""
  },
  {
@@ -1696,7 +1696,7 @@
   "Bộ đề": 904,
   "Độ khó": 1,
   "Thời gian (giây)": 45,
-  "Lời giải": "Biểu đồ đoạn thẳng cho thấy rõ sự tăng, giảm của một đại lượng theo thời gian.",
+  "Lời giải": "Số liệu là nhiệt độ ghi theo từng giờ, cần thấy lúc nào tăng, lúc nào giảm.\n\nBiểu đồ hình quạt tròn thể hiện tỉ lệ các phần; biểu đồ tranh và biểu đồ cột kép dùng để so sánh số lượng.\n\nNối các điểm theo thứ tự thời gian thì thấy rõ sự tăng, giảm, vậy chọn biểu đồ đoạn thẳng.",
   "Mẹo tính": ""
  },
  {
@@ -1916,7 +1916,7 @@
   "Bộ đề": 904,
   "Độ khó": 2,
   "Thời gian (giây)": 75,
-  "Lời giải": "$S_{xq} = 2\\pi rh = 2\\pi \\cdot 4 \\cdot 9 = 72\\pi$ (cm²).",
+  "Lời giải": "Công thức diện tích xung quanh hình trụ: $S_{xq} = 2\\pi rh$.\n\nThay $r = 4$, $h = 9$: $S_{xq} = 2\\pi \\cdot 4 \\cdot 9$.\n\nTính: $S_{xq} = 8\\pi \\cdot 9 = 72\\pi$ (cm²).",
   "Mẹo tính": ""
  },
  {

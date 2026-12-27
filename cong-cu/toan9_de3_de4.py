@@ -4,7 +4,7 @@ from khung import q
 # ---------- ĐỀ 3 · GIỮA HỌC KÌ II ----------
 D = 3
 q(D,6,"M9-PARAB","Tính giá trị của hàm số y = ax²",1,45,r"Cho hàm số $y = \frac{2}{3}x^2$. Giá trị của $y$ khi $x = -3$ là",r"$6$",[r"$-6$",r"$4$",r"$-2$"],
-  [r"Thay $x = -3$: $y = \frac{2}{3} \cdot (-3)^2 = \frac{2}{3} \cdot 9 = 6$."],v="Rational(2,3)*(-3)**2")
+  [r"Thay $x = -3$ vào hàm số: $y = \frac{2}{3} \cdot (-3)^2$.",r"Tính bình phương trước: $(-3)^2 = 9$.",r"Vậy $y = \frac{2}{3} \cdot 9 = 6$."],v="Rational(2,3)*(-3)**2")
 q(D,6,"M9-PARAB","Tìm a khi biết điểm thuộc đồ thị",2,60,r"Đồ thị hàm số $y = ax^2$ ($a \ne 0$) đi qua điểm $M(-3; 18)$. Giá trị của $a$ là",r"$2$",[r"$-2$",r"$-6$",r"$6$"],
   [r"Thay tọa độ điểm $M$ vào hàm số: $18 = a \cdot (-3)^2 = 9a$.",r"Suy ra $a = 2$."],v="Rational(18,9)")
 q(D,6,"M9-PARAB","Nhận ra hàm số từ đồ thị",2,60,r"Một parabol có đỉnh là gốc tọa độ $O$, nằm phía trên trục hoành và đi qua điểm $(2; 1)$. Đó là đồ thị của hàm số nào?",r"$y = \frac{1}{4}x^2$",[r"$y = -\frac{1}{4}x^2$",r"$y = 4x^2$",r"$y = \frac{1}{2}x^2$"],
@@ -20,7 +20,7 @@ q(D,6,"M9-QUAD","Giải phương trình bậc hai đủ hệ số",2,75,r"Tập 
 q(D,6,"M9-QUAD","Giải phương trình bậc hai khuyết",2,60,r"Phương trình $5x^2 - 20x = 0$ có các nghiệm là",r"$x = 0$ và $x = 4$",[r"$x = 4$",r"$x = 0$ và $x = -4$",r"$x = 2$ và $x = -2$"],
   [r"Đặt nhân tử chung: $5x(x - 4) = 0$.",r"Suy ra $x = 0$ hoặc $x = 4$."],c="set(solve(5*x**2-20*x,x))=={0,4}")
 q(D,6,"M9-QUAD","Giải phương trình bậc hai đủ hệ số",1,45,r"Biệt thức $\Delta$ của phương trình $3x^2 - 4x - 1 = 0$ bằng",r"$28$",[r"$4$",r"$16$",r"$-28$"],
-  [r"$\Delta = b^2 - 4ac = (-4)^2 - 4 \cdot 3 \cdot (-1) = 16 + 12 = 28$."],v="discriminant(3*x**2-4*x-1,x)")
+  [r"Xác định các hệ số: $a = 3$, $b = -4$, $c = -1$.",r"Thay vào $\Delta = b^2 - 4ac$: $\Delta = (-4)^2 - 4 \cdot 3 \cdot (-1)$.",r"Tính: $\Delta = 16 + 12 = 28$."],v="discriminant(3*x**2-4*x-1,x)")
 q(D,6,"M9-QUAD","Tìm tham số theo số nghiệm",3,90,r"Tìm $m$ để phương trình $x^2 - 4x + m - 1 = 0$ có nghiệm kép.",r"$m = 5$",[r"$m = 4$",r"$m = 3$",r"$m = -5$"],
   [r"$\Delta' = (-2)^2 - (m - 1) = 5 - m$.",r"Phương trình có nghiệm kép khi $\Delta' = 0$, tức là $m = 5$."],c="solve(discriminant(x**2-4*x+m-1,x),m)==[5]")
 q(D,6,"M9-VIET","Tính tổng và tích hai nghiệm",2,60,r"Phương trình $3x^2 - 12x + 5 = 0$ có hai nghiệm $x_1$, $x_2$. Tổng $x_1 + x_2$ bằng",r"$4$",[r"$-4$",r"$\frac{5}{3}$",r"$12$"],
@@ -67,7 +67,7 @@ q(D,6,"M9-QUAD-WORD","Bài toán tăng trưởng hai kì liên tiếp",3,120,r"M
 q(D,7,"M9-FREQ","Tìm tần số của một giá trị",1,50,r"Số anh chị em ruột của 12 học sinh là: 1; 0; 2; 1; 1; 3; 0; 1; 2; 1; 0; 2. Tần số của giá trị 1 là",r"$5$",[r"$3$",r"$4$",r"$12$"],
   [r"Tần số của một giá trị là số lần giá trị đó xuất hiện.",r"Giá trị 1 xuất hiện 5 lần nên tần số là 5."],v="[1,0,2,1,1,3,0,1,2,1,0,2].count(1)")
 q(D,7,"M9-FREQ","Tính tần số tương đối",2,60,r"Khảo sát 50 học sinh, có 18 em thích môn bơi. Tần số tương đối của số học sinh thích môn bơi là",r"$36\%$",[r"$18\%$",r"$32\%$",r"$9\%$"],
-  [r"Tần số tương đối: $\frac{18}{50} \cdot 100\% = 36\%$."],v="Rational(18,50)")
+  [r"Tần số tương đối bằng số học sinh thích môn bơi chia cho tổng số học sinh, viết dưới dạng phần trăm.",r"Thay số: $\frac{18}{50} \cdot 100\%$.",r"Tính: $\frac{1\,800}{50}\% = 36\%$."],v="Rational(18,50)")
 q(D,7,"M9-FREQ","Đọc bảng hoặc biểu đồ tần số",2,75,r"Bảng tần số về số sách đọc trong tháng của một nhóm học sinh: 1 cuốn có 6 bạn, 2 cuốn có 9 bạn, 3 cuốn có 4 bạn, 4 cuốn có 1 bạn. Trung bình mỗi bạn đọc bao nhiêu cuốn?",r"$2$ cuốn",[r"$2{,}5$ cuốn",r"$1{,}8$ cuốn",r"$5$ cuốn"],
   [r"Số bạn: $6 + 9 + 4 + 1 = 20$.",r"Tổng số sách: $1 \cdot 6 + 2 \cdot 9 + 3 \cdot 4 + 4 \cdot 1 = 40$ (cuốn).",r"Trung bình: $40 : 20 = 2$ (cuốn)."],v="Rational(6+18+12+4,20)")
 q(D,7,"M9-GROUP","Đếm tần số của một nhóm",2,60,r"Thời gian (phút) đi từ nhà đến trường của 10 học sinh là: 8; 12; 15; 20; 10; 14; 5; 17; 11; 9. Tần số của nhóm $[10; 15)$ là",r"$4$",[r"$5$",r"$3$",r"$6$"],
@@ -75,7 +75,7 @@ q(D,7,"M9-GROUP","Đếm tần số của một nhóm",2,60,r"Thời gian (phút
 q(D,7,"M9-GROUP","Tính tần số tương đối của một nhóm",3,75,r"Chiều cao của 40 học sinh được chia thành bốn nhóm $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$ với tần số lần lượt là 6; 14; 12; 8. Tần số tương đối của nhóm $[160; 165)$ là",r"$30\%$",[r"$12\%$",r"$35\%$",r"$20\%$"],
   [r"Tần số của nhóm $[160; 165)$ là 12, tổng số học sinh là 40.",r"Tần số tương đối: $\frac{12}{40} \cdot 100\% = 30\%$."],v="Rational(12,6+14+12+8)")
 q(D,7,"M9-DATA","Chọn biểu đồ phù hợp",1,45,r"Muốn thể hiện sự thay đổi nhiệt độ của một thành phố theo từng giờ trong ngày, loại biểu đồ nào phù hợp nhất?",r"Biểu đồ đoạn thẳng",[r"Biểu đồ hình quạt tròn",r"Biểu đồ tranh",r"Biểu đồ cột kép"],
-  [r"Biểu đồ đoạn thẳng cho thấy rõ sự tăng, giảm của một đại lượng theo thời gian."])
+  [r"Số liệu là nhiệt độ ghi theo từng giờ, cần thấy lúc nào tăng, lúc nào giảm.",r"Biểu đồ hình quạt tròn thể hiện tỉ lệ các phần; biểu đồ tranh và biểu đồ cột kép dùng để so sánh số lượng.",r"Nối các điểm theo thứ tự thời gian thì thấy rõ sự tăng, giảm, vậy chọn biểu đồ đoạn thẳng."])
 q(D,7,"M9-DATA","Phát hiện số liệu không hợp lí",2,60,r"Một bảng tần số tương đối ghi bốn giá trị lần lượt là $25\%$; $40\%$; $20\%$; $25\%$. Nhận xét nào đúng?",r"Bảng sai vì tổng các tần số tương đối bằng $110\%$",[r"Bảng đúng vì mỗi giá trị đều nhỏ hơn $100\%$",r"Bảng sai vì có hai giá trị bằng nhau",r"Bảng đúng vì có đủ bốn giá trị"],
   [r"Tổng các tần số tương đối phải bằng $100\%$.",r"Ở đây $25\% + 40\% + 20\% + 25\% = 110\%$ nên bảng có số liệu không hợp lí."],c="25+40+20+25==110")
 q(D,8,"M9-PROB","Đếm số phần tử của không gian mẫu",2,60,r"Một hộp có 4 thẻ ghi các số 1; 2; 3; 4. Rút lần lượt hai thẻ, không trả lại thẻ đầu, và ghi lại hai số theo thứ tự rút. Không gian mẫu có bao nhiêu phần tử?",r"$12$",[r"$16$",r"$6$",r"$8$"],
@@ -97,7 +97,7 @@ q(D,9,"M9-POLY","Phép quay giữ nguyên hình",3,75,r"Phép quay thuận chi�
 q(D,9,"M9-POLY","Đa giác đều nội tiếp đường tròn",2,75,r"Tam giác đều $ABC$ nội tiếp đường tròn tâm $O$. Số đo góc $AOB$ là",r"$120^\circ$",[r"$60^\circ$",r"$90^\circ$",r"$150^\circ$"],
   [r"Ba đỉnh chia đường tròn thành ba cung bằng nhau.",r"Mỗi cung có số đo $360^\circ : 3 = 120^\circ$ nên $\widehat{AOB} = 120^\circ$."],v="360/3")
 q(D,10,"M9-SOLID","Diện tích và thể tích hình trụ",2,75,r"Một hộp sữa hình trụ có bán kính đáy 4 cm và chiều cao 9 cm. Diện tích xung quanh của hộp là",r"$72\pi$ cm²",[r"$144\pi$ cm²",r"$36\pi$ cm²",r"$104\pi$ cm²"],
-  [r"$S_{xq} = 2\pi rh = 2\pi \cdot 4 \cdot 9 = 72\pi$ (cm²)."],v="2*pi*4*9")
+  [r"Công thức diện tích xung quanh hình trụ: $S_{xq} = 2\pi rh$.",r"Thay $r = 4$, $h = 9$: $S_{xq} = 2\pi \cdot 4 \cdot 9$.",r"Tính: $S_{xq} = 8\pi \cdot 9 = 72\pi$ (cm²)."],v="2*pi*4*9")
 q(D,10,"M9-SOLID","Diện tích và thể tích hình nón",3,90,r"Hình nón có bán kính đáy 6 cm và đường sinh 10 cm. Thể tích hình nón là",r"$96\pi$ cm³",[r"$120\pi$ cm³",r"$288\pi$ cm³",r"$60\pi$ cm³"],
   [r"Chiều cao: $h = \sqrt{10^2 - 6^2} = 8$ (cm).",r"$V = \frac{1}{3}\pi r^2h = \frac{1}{3}\pi \cdot 36 \cdot 8 = 96\pi$ (cm³)."],v="pi*36*sqrt(100-36)/3")
 q(D,10,"M9-SOLID","Diện tích mặt cầu và thể tích hình cầu",2,75,r"Một quả bóng hình cầu có đường kính 18 cm. Diện tích bề mặt quả bóng là",r"$324\pi$ cm²",[r"$1\,296\pi$ cm²",r"$81\pi$ cm²",r"$972\pi$ cm²"],

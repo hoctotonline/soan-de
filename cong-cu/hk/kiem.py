@@ -48,6 +48,7 @@ def nap():
         for s in [k["de"], *t, *k["giai"]]:
             if s.count("$") % 2 or "\\\\cdot" in s: loi.append(ma+" | công thức hỏng: "+s[:40])
         if not 1 <= k["kho"] <= 5 or k["ho"] not in HO or any(p not in DM for p in k["phu"]): loi.append(ma+" | thuộc tính sai")
+        if len(k["giai"]) < 2: loi.append(ma+" | lời giải một dòng, học sinh sẽ không có gợi ý")
         gs = [so(d) for d in t]
         if gs[0] is not None and any(g is not None and abs(g-gs[0]) < 1e-9 for g in gs[1:]): loi.append(ma+" | phương án sai bằng đáp án")
         if k["v"]:
