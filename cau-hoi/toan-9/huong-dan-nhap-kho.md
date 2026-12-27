@@ -87,6 +87,14 @@ node gst-nhap.mjs nhap bo-hk2b/nhap-1-cau-khong-hinh.xlsx --mon MATH-9
 
 Bộ đề số, học kì, chương, kỹ năng, họ câu đã có trong tệp, không cần thêm lựa chọn nào.
 
+### Các cột "Lỗi khi chọn A" đến "Lỗi khi chọn D"
+
+Tám tệp `nhap-1` và `nhap-3` của bốn bộ học kì có thêm bốn cột ở cuối, ghi vì sao học sinh chọn nhầm từng đáp án sai. Ô của đáp án đúng để trống. Tệp 100 câu đầu tiên chưa có các cột này.
+
+- Web chưa cập nhật thì lệnh báo "Không đọc cột: Lỗi khi chọn A, …" rồi vẫn nhập đủ phần còn lại. Không phải lỗi, cứ nhập tiếp.
+- Web cập nhật rồi thì tải lại `gst-nhap.mjs` (từ bản 1.2.0). Câu đã nhập từ trước, muốn thêm lí do sai thì chạy lại `nhap` với đúng tệp đó và `--trung ghi-de`. Xem trước bằng `xem`: các dòng phải là "trùng". Câu không đổi bản nên không phải duyệt lại.
+- Chưa có giáo viên đọc các lí do này. Sửa từng câu ở trang câu, mục "Lí do sai của từng đáp án".
+
 ### Gặp dòng "trùng"
 
 Mặc định lệnh bỏ qua dòng trùng. Tìm câu đó trong **Kho câu hỏi** và xem mã bộ đề:
