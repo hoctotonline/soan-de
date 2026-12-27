@@ -9,8 +9,8 @@ from kiem import nap, SO_DE
 from thuoc_tinh import HO, DM, MUC, NL, DANG, CHUONG, BAI
 from xem import ve
 DAY = Path(__file__).parent; RA = DAY.parent.parent/"cau-hoi"/"toan-9"
-TEN = {"HK1": "Bộ đề 100 câu Toán 9, học kì I", "HK2": "Bộ đề 100 câu Toán 9, học kì II"}
-PHAM_VI = {"HK1": "Chương I đến V, sách Kết nối tri thức", "HK2": "Chương VI đến X, sách Kết nối tri thức"}
+TEN = {"HK1": "Bộ đề 100 câu Toán 9, học kì I", "HK2": "Bộ đề 100 câu Toán 9, học kì II", "HK1B": "Bộ đề 100 câu Toán 9, học kì I, bộ thứ hai", "HK2B": "Bộ đề 100 câu Toán 9, học kì II, bộ thứ hai"}
+PHAM_VI = {b: "Chương I đến V, sách Kết nối tri thức" if b[2] == "1" else "Chương VI đến X, sách Kết nối tri thức" for b in SO_DE}
 CSS = """@page{size:A4;margin:15mm 14mm 16mm}body{font:12pt/1.45 'Liberation Serif',serif;margin:0;color:#111}h1{font-size:17pt;text-align:center;margin:0}
 .p{text-align:center;margin:2pt 0 12pt;color:#333}h2{font-size:12.5pt;margin:14pt 0 4pt;border-bottom:1px solid #555;padding-bottom:2pt;break-after:avoid}
 .c{break-inside:avoid;margin:0 0 9pt}.c>img{display:block;margin:5pt auto}.a{display:grid;gap:2pt 10pt;margin:2pt 0 0 14pt}

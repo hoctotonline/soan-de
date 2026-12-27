@@ -1,17 +1,17 @@
 """Kiểm lại đáp án, công thức, thuộc tính; xếp thứ tự câu và trộn phương án. Chạy: python3 kiem.py"""
-import random, sys
+import json, random, sys
 from pathlib import Path
 from sympy import *
 import re, math
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication
 sys.path.insert(0, str(Path(__file__).parent))
 from khung import CAU
-import hk1, hk2
+import hk1, hk2, hk1b, hk2b
 from thuoc_tinh import HO, CHUONG, DM, tt
 x, y, m = symbols("x y m")
 def rad(d): return d*pi/180
 ENV = {**{k: v for k, v in globals().items() if not k.startswith("_")}, "rad": rad}
-SO_DE = {"HK1": 911, "HK2": 912}
+SO_DE = {"HK1": 911, "HK2": 912, "HK1B": 913, "HK2B": 914}  # chữ số thứ ba là học kì; thêm bộ mới vào cuối để thứ tự phương án của bộ cũ không đổi
 def so(t):
     """Giá trị số của một phương án; None nếu không phải một số."""
     g = re.match(r"^\$([^$]+)\$( [^$]*)?$", t)
@@ -33,13 +33,16 @@ def _xep(k, r):
         r.shuffle(ds); q = sorted(ds, key=lambda d: d[0].startswith(("Không", "Vô số"))); lan.append((dem["ABCD"[[d for d, _ in q].index(k["dung"])]], len(lan), q))
     return min(lan)[2]
 def nap():
-    loi, dem, thay, r = [], dict(tinh=0, dieu_kien=0, doc=0), set(), random.Random(911912); thu = [c for c, _ in CHUONG]
+    loi, dem, r = [], dict(tinh=0, dieu_kien=0, doc=0), random.Random(911912)
+    # web nhận câu theo đề bài, nên đề bài không được trùng cả với bộ đầu tiên (901 đến 904)
+    chuan = lambda s: re.sub(r"\s+", " ", s).strip().lower()
+    thay = {chuan(k["Đề bài"]) for k in json.loads((Path(__file__).resolve().parents[2]/"cau-hoi/toan-9/toan9-100-cau.json").read_text())}; thu = [c for c, _ in CHUONG]
     ra = []
     for k in CAU:
         ma = f"{k['bo']} {k['ho']}: {k['de'][:55]}"; t = [k["dung"], *(d for d, _ in k["sai"])]
         if len(set(t)) != 4: loi.append(ma+" | phương án trùng")
-        if k["de"] in thay: loi.append(ma+" | trùng đề")
-        thay.add(k["de"])
+        if chuan(k["de"]) in thay: loi.append(ma+" | trùng đề")
+        thay.add(chuan(k["de"]))
         for s in [k["de"], *t, *k["giai"]]:
             if s.count("$") % 2 or "\\\\cdot" in s: loi.append(ma+" | công thức hỏng: "+s[:40])
         if not 1 <= k["kho"] <= 5 or k["ho"] not in HO or any(p not in DM for p in k["phu"]): loi.append(ma+" | thuộc tính sai")
@@ -53,7 +56,7 @@ def nap():
             if not eval(k["c"], dict(ENV)): loi.append(ma+" | điều kiện kiểm không đúng")
         else: dem["doc"] += 1
         k["h"] = tt(k); ra.append(k)
-    ra.sort(key=lambda k: (k["bo"], thu.index(k["h"]["chuong"]), k["h"]["bai"], "BHV".index(k["muc"]), k["kho"]))
+    ra.sort(key=lambda k: (list(SO_DE).index(k["bo"]), thu.index(k["h"]["chuong"]), k["h"]["bai"], "BHV".index(k["muc"]), k["kho"]))
     n = {}
     for k in ra:
         n[k["bo"]] = n.get(k["bo"], 0)+1; k["so"] = n[k["bo"]]; k["ma"] = f"T9-{k['bo']}-{k['so']:03d}"; k["pa"] = _xep(k, r); k["chu"] = "ABCD"[[d for d, _ in k["pa"]].index(k["dung"])]; _DUNG.setdefault(k["bo"], dict.fromkeys("ABCD", 0))[k["chu"]] += 1

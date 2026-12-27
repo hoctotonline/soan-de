@@ -947,15 +947,15 @@
   "Lỗi khi chọn B": "Đổi chiều khi trừ hai vế",
   "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Nhân số âm mà không đổi chiều",
-  "Đề bài": "Cho $a < b$. Khẳng định nào sau đây đúng?",
+  "Đề bài": "Cho $m < n$. Khẳng định nào sau đây đúng?",
   "phuongAn": [
-   "$2a + 1 > 2b + 1$",
-   "$a - 5 > b - 5$",
-   "$-3a > -3b$",
-   "$-3a < -3b$"
+   "$2m + 1 > 2n + 1$",
+   "$m - 5 > n - 5$",
+   "$-3m > -3n$",
+   "$-3m < -3n$"
   ],
   "loiGiai": [
-   "Nhân hai vế với số âm thì bất đẳng thức đổi chiều: từ $a < b$ được $-3a > -3b$.",
+   "Nhân hai vế với số âm thì bất đẳng thức đổi chiều: từ $m < n$ được $-3m > -3n$.",
    "Cộng, trừ cùng một số hoặc nhân với số dương thì giữ nguyên chiều."
   ]
  },
