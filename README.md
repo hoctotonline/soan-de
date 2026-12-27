@@ -110,6 +110,8 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 - Không sửa trực tiếp tệp `.xlsx`, `.docx`, `.pdf`. Sửa câu trong `cong-cu/`, chạy lại chương trình xuất rồi nhập tệp mới.
 - Web nhận ra câu đã có theo nội dung đề bài. Sửa đề bài của câu đã nhập rồi nhập lại thì thành câu mới, phải ngừng dùng câu cũ.
 - Bài học của từng câu ghi trong `thuoc-tinh-*.xlsx`.
+- Lời giải có ít nhất hai dòng, mỗi dòng suy ra từ dòng trước, kết quả chỉ nằm ở dòng cuối. Nút Gợi ý của web mở mọi dòng trừ dòng cuối, nên lời giải một dòng thì học sinh không có gợi ý.
+- Câu có hình phải có hình vẽ lại được duyệt **trước** khi duyệt câu, nếu không sẽ không tạo được video và bài tương tác. Xem bước B2 của [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).
 - Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có. Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
 - Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py` và `cong-cu/bang_phan_loai.py` (khai bộ mới trong `BO`). `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
 
@@ -137,6 +139,8 @@ python3 xuat.py ../../../gst-learning  # vẽ hình, xuất tệp, đọc thử 
 ```
 
 Cần thêm `openpyxl`, Playwright và `pandoc`.
+
+Chỉ sửa lời giải thì chạy một lệnh, làm trọn cả năm nhóm tệp và giữ nguyên hình: `python3 cong-cu/xuat_lai.py ../gst-learning`.
 
 ## Bộ đầu tiên: bốn đề, 100 câu
 
