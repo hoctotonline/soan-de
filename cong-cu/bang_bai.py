@@ -5,8 +5,9 @@ from pathlib import Path
 GOC = Path(__file__).parent.parent; RA = GOC/"cau-hoi"/"toan-9"
 sys.path.insert(0, str(GOC/"cong-cu"/"hk"))
 from thuoc_tinh import HO, BAI, CHUONG, chuong
+from ho_moi import HO_MOI
 def main():
-    ho = {(h["kn"], h["ho"]): h["bai"] for h in HO.values()}
+    ho = {(h["kn"], h["ho"]): h["bai"] for h in [*HO.values(), *HO_MOI]}
     bo = {"901 đến 904": Counter(ho[k["Kỹ năng"], k["Họ câu"]] for k in json.loads((RA/"toan9-100-cau.json").read_text()))}
     for f in sorted(RA.glob("bo-hk*/toan9-hk*.json")):
         ks = json.loads(f.read_text()); bo[str(ks[0]["Bộ đề"])] = Counter(k["Bài"] for k in ks)
