@@ -293,17 +293,17 @@
   "Lỗi khi chọn B": "Sai dấu của y",
   "Lỗi khi chọn C": "Đổi chỗ x và y",
   "Lỗi khi chọn D": "Thay y = 5 vào phương trình đầu",
-  "Đề bài": "Giải hệ $\\begin{cases} x - 3y = 2 \\\\ -2x + 5y = 1 \\end{cases}$ được nghiệm",
+  "Đề bài": "Giải hệ $\\begin{cases} x - 4y = 3 \\\\ -3x + 10y = 1 \\end{cases}$ được nghiệm",
   "phuongAn": [
-   "$(-13; -5)$",
-   "$(-13; 5)$",
-   "$(-5; -13)$",
-   "$(17; 5)$"
+   "$(-17; -5)$",
+   "$(-17; 5)$",
+   "$(-5; -17)$",
+   "$(23; 5)$"
   ],
   "loiGiai": [
-   "Từ phương trình đầu: $x = 3y + 2$.",
-   "Thay vào phương trình sau: $-2(3y + 2) + 5y = 1$, tức $-y = 5$, $y = -5$.",
-   "Suy ra $x = 3 \\cdot (-5) + 2 = -13$."
+   "Từ phương trình đầu: $x = 4y + 3$.",
+   "Thay vào phương trình sau: $-3(4y + 3) + 10y = 1$, tức $-2y = 10$, $y = -5$.",
+   "Suy ra $x = 4 \\cdot (-5) + 3 = -17$."
   ]
  },
  {
@@ -637,20 +637,20 @@
   "Mã hình": "",
   "Đáp án đúng": "A",
   "Lỗi khi chọn A": "",
-  "Lỗi khi chọn B": "Trả lời số sản phẩm của tổ II",
-  "Lỗi khi chọn C": "Trả lời số sản phẩm tháng này của tổ I",
-  "Lỗi khi chọn D": "Chia đều cho hai tổ",
-  "Đề bài": "Tháng trước, hai tổ sản xuất làm được $500$ sản phẩm. Tháng này tổ I vượt $10\\%$, tổ II vượt $15\\%$ so với tháng trước nên cả hai tổ làm được $565$ sản phẩm. Tháng trước tổ I làm được",
+  "Lỗi khi chọn B": "Trả lời số sách của lớp 9B",
+  "Lỗi khi chọn C": "Trả lời số sách năm nay của lớp 9A",
+  "Lỗi khi chọn D": "Chia đều cho hai lớp",
+  "Đề bài": "Năm ngoái, hai lớp 9A và 9B quyên góp được $400$ quyển sách. Năm nay lớp 9A tăng $15\\%$, lớp 9B tăng $20\\%$ so với năm ngoái nên cả hai lớp quyên góp được $472$ quyển. Năm ngoái lớp 9A quyên góp được",
   "phuongAn": [
-   "$200$ sản phẩm",
-   "$300$ sản phẩm",
-   "$220$ sản phẩm",
-   "$250$ sản phẩm"
+   "$160$ quyển",
+   "$240$ quyển",
+   "$184$ quyển",
+   "$200$ quyển"
   ],
   "loiGiai": [
-   "Gọi số sản phẩm tháng trước của tổ I, tổ II là $x$, $y$: $x + y = 500$.",
-   "Phần vượt: $0{,}1x + 0{,}15y = 65$.",
-   "Nhân phương trình đầu với $0{,}1$ rồi trừ: $0{,}05y = 15$, nên $y = 300$, $x = 200$."
+   "Gọi số sách năm ngoái của lớp 9A, lớp 9B là $x$, $y$: $x + y = 400$.",
+   "Phần tăng: $0{,}15x + 0{,}2y = 72$.",
+   "Nhân phương trình đầu với $0{,}15$ rồi trừ: $0{,}05y = 12$, nên $y = 240$, $x = 160$."
   ]
  },
  {
@@ -3520,12 +3520,12 @@
   "phuongAn": [
    "Đường tròn cắt cả hai trục",
    "Đường tròn tiếp xúc với cả hai trục",
-   "Đường tròn tiếp xúc với $Oy$ và không giao với $Ox$",
-   "Đường tròn tiếp xúc với $Ox$ và không giao với $Oy$"
+   "Đường tròn tiếp xúc với $Oy$; đường tròn và $Ox$ không giao nhau",
+   "Đường tròn tiếp xúc với $Ox$; đường tròn và $Oy$ không giao nhau"
   ],
   "loiGiai": [
    "Khoảng cách từ $A$ đến $Oy$ bằng $|3| = 3 = R$ nên $Oy$ tiếp xúc với đường tròn.",
-   "Khoảng cách từ $A$ đến $Ox$ bằng $|4| = 4 > R$ nên $Ox$ không giao với đường tròn."
+   "Khoảng cách từ $A$ đến $Ox$ bằng $|4| = 4 > R$ nên $Ox$ và đường tròn không giao nhau."
   ]
  },
  {
@@ -3709,7 +3709,7 @@
   "Lỗi khi chọn D": "Chỉ so sánh với tổng hai bán kính",
   "Đề bài": "Hai đường tròn $(O; 7$ cm$)$ và $(O'; 2$ cm$)$ có $OO' = 3$ cm. Khẳng định nào đúng?",
   "phuongAn": [
-   "$(O)$ và $(O')$ ở ngoài nhau",
+   "$(O)$ và $(O')$ ngoài nhau",
    "$(O)$ đựng $(O')$",
    "$(O)$ và $(O')$ tiếp xúc trong",
    "$(O)$ và $(O')$ cắt nhau"

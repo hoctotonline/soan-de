@@ -749,7 +749,7 @@
   "Có hình": "Không",
   "Mã hình": "",
   "Đáp án đúng": "D",
-  "Lỗi khi chọn A": "Nhân chéo mà quên nhân 2 với số 2",
+  "Lỗi khi chọn A": "Khử mẫu mà quên nhân 2 với số 2",
   "Lỗi khi chọn B": "Sai dấu khi chuyển vế",
   "Lỗi khi chọn C": "Chia ngược ở bước cuối",
   "Lỗi khi chọn D": "",
@@ -762,7 +762,8 @@
   ],
   "loiGiai": [
    "Điều kiện: $x \\ne 1$.",
-   "Nhân chéo: $2(x + 2) = 5(x - 1)$, tức $2x + 4 = 5x - 5$.",
+   "Quy đồng hai vế: $\\frac{2(x + 2)}{2(x - 1)} = \\frac{5(x - 1)}{2(x - 1)}$.",
+   "Khử mẫu: $2(x + 2) = 5(x - 1)$, tức $2x + 4 = 5x - 5$.",
    "Suy ra $3x = 9$, $x = 3$ (thoả mãn điều kiện)."
   ]
  },
@@ -1215,7 +1216,7 @@
   "Lỗi khi chọn B": "Coi mỗi phút chênh nhau 1 nghìn đồng",
   "Lỗi khi chọn C": "",
   "Lỗi khi chọn D": "Chia 60 cho 1,5",
-  "Đề bài": "Gói cước A: trả $60$ nghìn đồng mỗi tháng, mỗi phút gọi thêm $1$ nghìn đồng. Gói cước B: không phí tháng, mỗi phút gọi $1{,}5$ nghìn đồng. Gọi từ bao nhiêu phút mỗi tháng thì gói A rẻ hơn gói B?",
+  "Đề bài": "Gói cước A: trả $60$ nghìn đồng mỗi tháng, mỗi phút gọi thêm $1$ nghìn đồng. Gói cước B: không phí tháng, mỗi phút gọi $1{,}5$ nghìn đồng. Gọi bao nhiêu phút mỗi tháng thì gói A rẻ hơn gói B?",
   "phuongAn": [
    "Ít hơn $120$ phút",
    "Nhiều hơn $60$ phút",
@@ -3737,7 +3738,7 @@
   "Có hình": "Có",
   "Mã hình": "fd3db46d4d15",
   "Đáp án đúng": "B",
-  "Lỗi khi chọn A": "Nhầm ở ngoài nhau với tiếp xúc ngoài",
+  "Lỗi khi chọn A": "Nhầm ngoài nhau với tiếp xúc ngoài",
   "Lỗi khi chọn B": "",
   "Lỗi khi chọn C": "Nhầm cắt nhau với tiếp xúc",
   "Lỗi khi chọn D": "Nhầm đựng nhau với tiếp xúc",
@@ -3781,7 +3782,7 @@
   "Lỗi khi chọn D": "",
   "Đề bài": "Hai đường tròn $(O; 6$ cm$)$ và $(O'; 4$ cm$)$ có $OO' = 8$ cm. Vị trí tương đối của hai đường tròn là",
   "phuongAn": [
-   "Ở ngoài nhau",
+   "Ngoài nhau",
    "Đựng nhau",
    "Tiếp xúc ngoài",
    "Cắt nhau"

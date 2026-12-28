@@ -1856,7 +1856,7 @@
   "Bộ đề": 904,
   "Độ khó": 2,
   "Thời gian (giây)": 60,
-  "Lời giải": "Tứ giác nội tiếp có tổng hai góc đối bằng $180^\\circ$.\n\nHình thang cân có hai góc kề một đáy bằng nhau, hai góc kề một cạnh bên bù nhau, nên hai góc đối bù nhau.\n\nHình bình hành, hình thoi, hình thang vuông nói chung không có tính chất này.",
+  "Lời giải": "Hình thang cân: đường trung trực chung của hai đáy cắt đường trung trực của một cạnh bên tại một điểm.\n\nĐiểm đó cách đều bốn đỉnh nên hình thang cân luôn nội tiếp được một đường tròn.\n\nNếu tứ giác nội tiếp thì tổng hai góc đối bằng $180^\\circ$. Hình bình hành, hình thoi, hình thang vuông nói chung không có tính chất này nên không phải lúc nào cũng nội tiếp được.",
   "Mẹo tính": ""
  },
  {
