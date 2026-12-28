@@ -163,7 +163,7 @@ python3 xuat.py ../../../gst-learning  # vẽ hình, xuất tệp, đọc thử 
 
 Cần thêm `openpyxl`, Playwright và `pandoc`. Đổi câu có hình thì chạy thêm `python3 xuat_hinh.py`.
 
-Chỉ sửa lời giải thì chạy một lệnh, làm trọn cả năm nhóm tệp và giữ nguyên hình: `python3 cong-cu/xuat_lai.py ../gst-learning`. Máy không có Chromium thì thêm `--khong-pdf` (bỏ qua các tệp PDF); máy không có `pandoc` thì thêm `--khong-word` (chỉ xuất PDF lời giải).
+Chỉ sửa lời giải thì chạy một lệnh, làm trọn cả năm nhóm tệp và giữ nguyên hình: `python3 cong-cu/xuat_lai.py ../gst-learning`. Máy không có Chromium thì thêm `--khong-pdf` (bỏ qua các tệp PDF); máy không có `pandoc` thì thêm `--khong-word` (chỉ xuất PDF lời giải). Có sửa đề, phương án hoặc lí do sai mà giữ nguyên bài, mức và độ khó thì thêm `--doi=` và mã các câu đó, ví dụ `--doi=T9-HK1-032,DAU-093` (`DAU-093` là câu 93 của bộ 100 câu đầu).
 
 ## Bộ đầu tiên: bốn đề, 100 câu
 
