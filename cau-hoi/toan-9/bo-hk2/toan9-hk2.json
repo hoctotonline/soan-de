@@ -2987,8 +2987,9 @@
    "$5$"
   ],
   "loiGiai": [
-   "Tứ giác nội tiếp có tổng hai góc đối bằng $180^\\circ$.",
-   "Hình thang cân, hình chữ nhật, hình vuông thoả mãn. Hình bình hành góc $70^\\circ$ và hình thoi góc $80^\\circ$ có hai góc đối bằng nhau nhưng không vuông nên không nội tiếp.",
+   "Hình chữ nhật và hình vuông nội tiếp đường tròn có tâm là giao điểm hai đường chéo.",
+   "Hình thang cân: đường trung trực chung của hai đáy cắt đường trung trực của một cạnh bên tại điểm cách đều bốn đỉnh, nên hình thang cân nội tiếp được.",
+   "Nếu tứ giác nội tiếp thì tổng hai góc đối bằng $180^\\circ$. Hình bình hành có $70^\\circ + 70^\\circ = 140^\\circ$, hình thoi có $80^\\circ + 80^\\circ = 160^\\circ$ nên không nội tiếp được.",
    "Có $3$ hình."
   ]
  },
@@ -3026,8 +3027,8 @@
    "$116^\\circ$"
   ],
   "loiGiai": [
-   "Tứ giác $AEHF$ có $\\widehat{AEH} = \\widehat{AFH} = 90^\\circ$, tổng hai góc đối bằng $180^\\circ$ nên nội tiếp đường tròn đường kính $AH$.",
-   "$\\widehat{EHF} = 180^\\circ - 64^\\circ = 116^\\circ$.",
+   "Hai tam giác $AEH$ và $AFH$ vuông tại $E$ và $F$, có chung cạnh huyền $AH$ nên $A$, $E$, $H$, $F$ cùng thuộc đường tròn đường kính $AH$.",
+   "Tứ giác $AEHF$ nội tiếp nên $\\widehat{EHF} = 180^\\circ - 64^\\circ = 116^\\circ$.",
    "$\\widehat{BHC} = \\widehat{EHF} = 116^\\circ$ (đối đỉnh)."
   ]
  },
