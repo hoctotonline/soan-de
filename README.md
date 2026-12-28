@@ -30,7 +30,7 @@ Muốn đọc đề thì mở hai tệp PDF. Muốn đưa lên web thì dùng ba
 | --- | --- |
 | `toan9-*-de.pdf` | Đề 100 câu, có hình, để đọc hoặc in cho học sinh |
 | `toan9-*-loi-giai.pdf` | Bảng đáp án và lời giải từng câu |
-| `nhap-1-cau-khong-hinh.xlsx` | Nhập lên web: các câu không có hình |
+| `nhap-1-cau-khong-hinh.xlsx` | Nhập lên web: các câu không có hình, kèm lí do sai của từng đáp án |
 | `nhap-2-cau-co-hinh.docx` | Nhập lên web: các câu có hình |
 | `nhap-3-bo-sung-cho-cau-co-hinh.xlsx` | Nhập sau cùng: bổ sung thuộc tính và lời giải cho các câu có hình |
 | `thuoc-tinh-*.xlsx` | Bài học, yêu cầu cần đạt, mức độ, độ khó, năng lực, lỗi sai ứng với từng phương án; sheet "Ma trận" đếm câu theo chương |
