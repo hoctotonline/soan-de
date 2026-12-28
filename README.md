@@ -9,7 +9,7 @@ Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư
 | `tai-lieu/toan-9-kntt/` | Tài liệu gốc Toán 9 Kết nối tri thức: sách bài tập, phụ lục, giáo án, đề theo công văn 7991 |
 | `cau-hoi/toan-9/bo-hk1/`, `bo-hk2/`, `bo-hk1b/`, `bo-hk2b/` | Bốn bộ 100 câu theo học kì, có hình: PDF đề, PDF lời giải, ba tệp nhập web, bảng thuộc tính |
 | `cau-hoi/toan-9/huong-dan-nhap-kho.md` | Hướng dẫn nhập từng bộ vào kho câu hỏi trên web |
-| `cau-hoi/toan-9/phan-loai-cau-co-hinh.md` | Kỹ năng, họ câu, độ khó của 172 câu có hình, để chọn khi phân loại trên web |
+| `cau-hoi/toan-9/phan-loai-cau-co-hinh.md` | Kỹ năng, họ câu, độ khó của 172 câu có hình, để tra cứu |
 | `cau-hoi/toan-9/dang-bai.md` | Danh sách dạng bài theo từng bài học: dạng nào đã có câu, dạng nào còn soạn thêm được |
 | `cau-hoi/toan-9/toan9-100-cau.*` | Bộ 100 câu đầu tiên, không có hình |
 | `cong-cu/hk/` | Câu hỏi và công cụ của bốn bộ học kì |
@@ -24,15 +24,15 @@ Vào thư mục `cau-hoi/toan-9/`. Có hai cặp bộ đề, mỗi cặp phủ �
 | Thứ nhất | `bo-hk1/`, mã 911 | `bo-hk2/`, mã 912 |
 | Thứ hai, dạng bài khác cặp thứ nhất | `bo-hk1b/`, mã 913 | `bo-hk2b/`, mã 914 |
 
-Muốn đọc đề thì mở hai tệp PDF. Muốn đưa lên web thì dùng ba tệp `nhap-1`, `nhap-2`, `nhap-3`.
+Muốn đọc đề thì mở hai tệp PDF. Muốn đưa lên web thì dùng `nhap-1` và tệp .zip do `cong-cu/goi_cau_co_hinh.py` đóng gói từ `nhap-3`, ảnh và hình vẽ lại.
 
 | Tệp trong mỗi thư mục bộ | Dùng để làm gì |
 | --- | --- |
 | `toan9-*-de.pdf` | Đề 100 câu, có hình, để đọc hoặc in cho học sinh |
 | `toan9-*-loi-giai.pdf` | Bảng đáp án và lời giải từng câu |
 | `nhap-1-cau-khong-hinh.xlsx` | Nhập lên web: các câu không có hình, kèm lí do sai của từng đáp án |
-| `nhap-2-cau-co-hinh.docx` | Nhập lên web: các câu có hình |
-| `nhap-3-bo-sung-cho-cau-co-hinh.xlsx` | Nhập sau cùng: bổ sung thuộc tính và lời giải cho các câu có hình |
+| `nhap-2-cau-co-hinh.docx` | Bản Word của các câu có hình, để in hoặc sửa. Không cần đưa lên web |
+| `nhap-3-bo-sung-cho-cau-co-hinh.xlsx` | Thuộc tính và lời giải của các câu có hình, nguồn để đóng gói tệp .zip |
 | `thuoc-tinh-*.xlsx` | Bài học, yêu cầu cần đạt, mức độ, độ khó, năng lực, lỗi sai ứng với từng phương án; sheet "Ma trận" đếm câu theo chương |
 | `hinh-ve-lai.json` | Hình vẽ lại của các câu có hình, để web vẽ được trong bài tương tác và video |
 | `toan9-*.json` | Cùng nội dung, để chương trình khác đọc |
@@ -97,13 +97,13 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 
 | Bộ | Mã trên web | Số câu | Tệp nhập | Tình trạng |
 | --- | --- | --- | --- | --- |
-| Bốn đề giữa kì, cuối kì | 901 đến 904 | 4 × 25 | `cau-hoi/toan-9/toan9-100-cau.xlsx` | Sẵn sàng, không có hình |
-| Học kì I | 911 | 100 | `cau-hoi/toan-9/bo-hk1/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 46 câu có hình |
-| Học kì II | 912 | 100 | `cau-hoi/toan-9/bo-hk2/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 59 câu có hình |
-| Học kì I, bộ thứ hai | 913 | 100 | `cau-hoi/toan-9/bo-hk1b/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 29 câu có hình |
-| Học kì II, bộ thứ hai | 914 | 100 | `cau-hoi/toan-9/bo-hk2b/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 38 câu có hình |
+| Bốn đề giữa kì, cuối kì | 901 đến 904 | 4 × 25 | `cau-hoi/toan-9/toan9-100-cau.xlsx` | Đã nhập, không có hình |
+| Học kì I | 911 | 100 | `cau-hoi/toan-9/bo-hk1/nhap-1` và tệp .zip câu có hình | Đã nhập, 46 câu có hình chờ duyệt |
+| Học kì II | 912 | 100 | `cau-hoi/toan-9/bo-hk2/nhap-1` và tệp .zip câu có hình | Đã nhập, 59 câu có hình chờ duyệt |
+| Học kì I, bộ thứ hai | 913 | 100 | `cau-hoi/toan-9/bo-hk1b/nhap-1` và tệp .zip câu có hình | Đã nhập, 29 câu có hình chờ duyệt |
+| Học kì II, bộ thứ hai | 914 | 100 | `cau-hoi/toan-9/bo-hk2b/nhap-1` và tệp .zip câu có hình | Đã nhập, 38 câu có hình chờ duyệt |
 
-"Sẵn sàng" nghĩa là tệp đã qua bộ đọc tệp trong mã nguồn của web. Chưa có bộ nào được nhập lên web thật.
+Cả 500 câu đã nhập lên web thật, xong ngày 28/12/2026. 172 câu có hình còn chờ duyệt.
 
 ### Người làm tiếp cần biết
 
@@ -112,7 +112,7 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 - Web nhận ra câu đã có theo nội dung đề bài. Sửa đề bài của câu đã nhập rồi nhập lại thì thành câu mới, phải ngừng dùng câu cũ.
 - Bài học của từng câu ghi trong `thuoc-tinh-*.xlsx`.
 - Lời giải có ít nhất hai dòng, mỗi dòng suy ra từ dòng trước, kết quả chỉ nằm ở dòng cuối. Nút Gợi ý của web mở mọi dòng trừ dòng cuối, nên lời giải một dòng thì học sinh không có gợi ý.
-- Câu có hình phải có hình vẽ lại được duyệt **trước** khi duyệt câu, nếu không sẽ không tạo được video và bài tương tác. Xem bước B2 của [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).
+- Câu có hình cần có hình vẽ lại thì mới tạo được video và bài tương tác. Nhập bằng tệp .zip thì hình vẽ lại đi kèm luôn. Xem bước B của [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).
 - Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có. Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
 - Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py` và `cong-cu/bang_phan_loai.py` (khai bộ mới trong `BO`). `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
 
@@ -134,7 +134,7 @@ Cả 172 hình đã qua bộ kiểm hình của gst-core và được xem lại 
 
 Lộ trình học lấy cho mỗi kỹ năng 4 câu luyện và 1 câu kiểm chứng, thuộc 5 họ khác nhau. Danh mục của web chỉ có 3 đến 5 họ mỗi kỹ năng, 25 kỹ năng có 85 họ. `cong-cu/ho_moi.py` tách thêm 41 họ từ các câu đã có, nên cả 25 kỹ năng đều có từ 5 họ trở lên, tổng 126 họ. Đề, đáp án, số câu không đổi.
 
-- Phần lớn họ mới được tạo tự động khi nhập tệp Excel. Tám họ chỉ có câu có hình nên phải tạo bằng tay lúc phân loại, đã đánh dấu **(tạo mới)** trong `phan-loai-cau-co-hinh.md`.
+- Phần lớn họ mới được tạo tự động khi nhập tệp Excel hoặc .zip. Tám họ chỉ có ở câu có hình, đã đánh dấu **(tạo mới)** trong `phan-loai-cau-co-hinh.md`.
 - Họ câu không đổi được sau khi duyệt, nên phải nhập bằng bản tệp có họ mới.
 - Hai họ mới chỉ có một câu: "Tìm x từ đẳng thức có căn bậc ba" và "Chỉ ra tiếp tuyến khi biết độ dài các cạnh". Soạn bộ sau nên thêm câu cho hai họ này trước.
 

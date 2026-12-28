@@ -19,7 +19,7 @@ for bo, _ in BO:
 
 ra = [
     "# Phân loại các câu có hình", "",
-    "Dùng ở bước phân loại của [huong-dan-nhap-kho.md](huong-dan-nhap-kho.md). Số câu là số in trong `.docx` và trong PDF của bộ.",
+    "Bảng tra cứu. Nhập bằng tệp .zip theo [huong-dan-nhap-kho.md](huong-dan-nhap-kho.md) thì không phải phân loại bằng tay. Số câu là số in trong `.docx` và trong PDF của bộ.",
     "Cột Họ câu ghi **(tạo mới)** ở câu đầu tiên dùng một họ mà các tệp Excel chưa tạo; các câu sau chọn lại đúng họ đó.",
     "Tệp này do `cong-cu/bang_phan_loai.py` ghi ra, đừng sửa tay.",
 ]
