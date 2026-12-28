@@ -98,12 +98,12 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 | Bộ | Mã trên web | Số câu | Tệp nhập | Tình trạng |
 | --- | --- | --- | --- | --- |
 | Bốn đề giữa kì, cuối kì | 901 đến 904 | 4 × 25 | `cau-hoi/toan-9/toan9-100-cau.xlsx` | Đã nhập, không có hình |
-| Học kì I | 911 | 100 | `cau-hoi/toan-9/bo-hk1/nhap-1` và tệp .zip câu có hình | Đã nhập, 46 câu có hình chờ duyệt |
-| Học kì II | 912 | 100 | `cau-hoi/toan-9/bo-hk2/nhap-1` và tệp .zip câu có hình | Đã nhập, 59 câu có hình chờ duyệt |
-| Học kì I, bộ thứ hai | 913 | 100 | `cau-hoi/toan-9/bo-hk1b/nhap-1` và tệp .zip câu có hình | Đã nhập, 29 câu có hình chờ duyệt |
-| Học kì II, bộ thứ hai | 914 | 100 | `cau-hoi/toan-9/bo-hk2b/nhap-1` và tệp .zip câu có hình | Đã nhập, 38 câu có hình chờ duyệt |
+| Học kì I | 911 | 100 | `cau-hoi/toan-9/bo-hk1/nhap-1` và tệp .zip câu có hình | Đã nhập, đã duyệt |
+| Học kì II | 912 | 100 | `cau-hoi/toan-9/bo-hk2/nhap-1` và tệp .zip câu có hình | Đã nhập, đã duyệt |
+| Học kì I, bộ thứ hai | 913 | 100 | `cau-hoi/toan-9/bo-hk1b/nhap-1` và tệp .zip câu có hình | Đã nhập, đã duyệt |
+| Học kì II, bộ thứ hai | 914 | 100 | `cau-hoi/toan-9/bo-hk2b/nhap-1` và tệp .zip câu có hình | Đã nhập, đã duyệt |
 
-Cả 500 câu đã nhập lên web thật, xong ngày 28/12/2026. 172 câu có hình còn chờ duyệt.
+Cả 500 câu đã nhập lên web thật, xong ngày 28/12/2026. Cả 500 câu đã được duyệt, 172 câu có hình duyệt cùng ngày.
 
 ### Người làm tiếp cần biết
 

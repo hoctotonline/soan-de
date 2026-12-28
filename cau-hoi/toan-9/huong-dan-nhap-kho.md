@@ -4,7 +4,7 @@ Tệp này dành cho người nhận việc nhập đề, kể cả khi chưa bi
 
 **Việc cần làm:** đưa 500 câu trắc nghiệm Toán 9 trong thư mục này vào "Kho câu hỏi" của trang quản trị <https://admin.hoctot.online/staff>, đủ kỹ năng, họ câu, độ khó, lời giải, hình và mã bộ đề.
 
-**Tình trạng ngày 28/12/2026:** cả 500 câu đã ở trong kho. 328 câu không hình đã được duyệt. 172 câu có hình nhập chiều 28/12, đang **Chờ duyệt**. Kho Toán 9 có 1.290 câu, gồm 500 câu này và 790 câu biến thể. Chỉ làm theo các bước dưới đây khi phải nhập lại, hoặc khi nhập bộ mới soạn theo cùng cách.
+**Tình trạng ngày 28/12/2026:** cả 500 câu đã ở trong kho. 328 câu không hình đã được duyệt. 172 câu có hình nhập chiều 28/12, được duyệt tối cùng ngày. Kho Toán 9 có 1.290 câu, gồm 500 câu này và 790 câu biến thể đang chờ duyệt. Chỉ làm theo các bước dưới đây khi phải nhập lại, hoặc khi nhập bộ mới soạn theo cùng cách.
 
 ## 1. Những điều không được làm
 
