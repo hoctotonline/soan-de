@@ -51,10 +51,10 @@ def bang(ws, cot, hang, rong):
         for c in r: c.alignment = Alignment(wrap_text=True, vertical="top"); c.font = Font(bold=c.row == 1)
     for c in ws[1]: c.fill = PatternFill("solid", fgColor="DDE8F4")
     ws.freeze_panes = "A2"
-COT = ["Mã câu","Đề bài",*["Đáp án "+c for c in "ABCDEF"],"Đáp án đúng","Kỹ năng","Họ câu","Chương","Học kì","Bộ đề","Độ khó","Thời gian (giây)","Lời giải","Mẹo tính"]
-RONG = [10,60,22,22,22,22,8,8,10,16,34,40,8,8,8,12,70,12]
+COT = ["Mã câu","Đề bài",*["Đáp án "+c for c in "ABCDEF"],"Đáp án đúng","Kỹ năng","Họ câu","Chương","Học kì","Bộ đề","Độ khó","Thời gian (giây)","Lời giải","Mẹo tính",*["Lỗi khi chọn "+c for c in "ABCD"]]
+RONG = [10,60,22,22,22,22,8,8,10,16,34,40,8,8,8,12,70,12,30,30,30,30]
 def dong_web(k, de=None, pa=None):
-    h = k["h"]; return ["", de or k["de"].replace("<br>", "\n"), *(pa or [d for d, _ in k["pa"]]), "", "", k["chu"], h["kn"], h["ho"], h["chuong"], k["bo"][2], str(SO_DE[k["bo"]]), str(k["kho"]), str(k["giay"]), "\n\n".join(k["giai"]), ""]
+    h = k["h"]; return ["", de or k["de"].replace("<br>", "\n"), *(pa or [d for d, _ in k["pa"]]), "", "", k["chu"], h["kn"], h["ho"], h["chuong"], k["bo"][2], str(SO_DE[k["bo"]]), str(k["kho"]), str(k["giay"]), "\n\n".join(k["giai"]), "", *(loi for _, loi in k["pa"])]
 def web(tep, hang):
     wb = Workbook(); wb.active.title = "Câu hỏi"; bang(wb.active, COT, hang, RONG); wb.save(tep)
 def doc_lai(tep, repo):
