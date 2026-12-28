@@ -47,7 +47,7 @@ def main(learning, *bo):
     chay("bảng bài học", [py, "cong-cu/bang_bai.py"], GOC); chay("bảng phân loại", [py, "cong-cu/bang_phan_loai.py"], GOC)
     for t in [f"{TOAN}/toan9-100-cau.json", *(f"{TOAN}/{d.name}/toan9-{d.name[3:]}.json" for d in sorted((GOC/TOAN).glob("bo-hk*")))]:
         n, giai, noi_dung = so_sanh(t, doi); print(f"ĐẠT {t}: {n} câu, đổi {giai} lời giải, {noi_dung} câu đổi nội dung, phần khác y nguyên")
-        if not giai and not noi_dung and t.count("/") == 3: git("checkout", "--", t.rsplit("/", 1)[0])
+        if "--khong-word" not in bo and not giai and not noi_dung and t.count("/") == 3: git("checkout", "--", t.rsplit("/", 1)[0])
     # các tệp không chứa lời giải: nội dung như cũ, trả về bản đã commit để lần sửa chỉ còn tệp thật sự đổi
     git("checkout", "--", *(t for t in git("ls-files", TOAN).splitlines() if (not doi and (t.endswith("-de.pdf") or "/thuoc-tinh-" in t)) or ("--khong-word" in bo and not t.endswith("-loi-giai.pdf") and not (doi and t.endswith("-de.pdf")))))
     print("Tệp đã đổi:", *git("status", "--short").splitlines(), sep="\n")
