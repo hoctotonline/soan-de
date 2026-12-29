@@ -1,4 +1,4 @@
-"""Kiểm lại đáp án, công thức, thuộc tính; xếp thứ tự câu và trộn phương án. Chạy: python3 kiem.py"""
+"""Kiểm lại đáp án, công thức, thuộc tính, số kiểu đề của mỗi dạng; xếp thứ tự câu và trộn phương án. Chạy: python3 kiem.py"""
 import json, random, sys
 from pathlib import Path
 from sympy import *
@@ -10,6 +10,7 @@ import hk1, hk2, hk1b, hk2b
 from thuoc_tinh import HO, CHUONG, DM, tt
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 from ho_moi import ho_cua
+from kieu_de import thieu_kieu
 x, y, m = symbols("x y m")
 def rad(d): return d*pi/180
 ENV = {**{k: v for k, v in globals().items() if not k.startswith("_")}, "rad": rad}
@@ -63,6 +64,7 @@ def nap():
     n = {}
     for k in ra:
         n[k["bo"]] = n.get(k["bo"], 0)+1; k["so"] = n[k["bo"]]; k["ma"] = f"T9-{k['bo']}-{k['so']:03d}"; k["h"]["ho"] = ho_cua(k["ma"][3:], k["h"]["kn"], k["h"]["ho"]); k["pa"] = _xep(k, r); k["chu"] = "ABCD"[[d for d, _ in k["pa"]].index(k["dung"])]; _DUNG.setdefault(k["bo"], dict.fromkeys("ABCD", 0))[k["chu"]] += 1
+    loi += thieu_kieu((k["h"]["kn"], k["h"]["ho"], k["de"]) for k in ra)
     return ra, loi, dem
 if __name__ == "__main__":
     ra, loi, dem = nap(); print(len(ra), "câu", dem, *loi, sep="\n")
