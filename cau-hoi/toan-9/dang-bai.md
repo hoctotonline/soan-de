@@ -4,6 +4,8 @@ Danh sách này đọc từ sách bài tập Cơ bản Toán 9, giáo án, đề
 
 Cột "Bộ 911, 912" và "Bộ 913, 914" ghi dạng đã có câu. Cột cuối là dạng còn có thể soạn thêm, vẫn nằm trong nội dung lớp 9.
 
+Có tên trong bảng chưa có nghĩa là dạng đó đủ câu. Mỗi dạng cần nhiều cách hỏi: tính thẳng, hỏi ngược, bài thực tế, so sánh, tìm lỗi sai, nhiều bước. Các câu chỉ khác con số tính là một kiểu. Quy tắc và lệnh đếm ở [README](../../README.md#mỗi-dạng-phải-có-nhiều-kiểu-đề).
+
 | Bài | Bộ 911, 912 | Bộ 913, 914 | Còn có thể soạn thêm |
 | --- | --- | --- | --- |
 | 1 | Nhận biết phương trình; thử nghiệm | Nhận biết hệ; tất cả các nghiệm; đọc nghiệm từ đường thẳng; nghiệm nguyên dương; đúng, sai | Lập phương trình bậc nhất hai ẩn từ tình huống |

@@ -1,6 +1,6 @@
 # soan-de
 
-Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư vì `tai-lieu/` có sách, giáo án và đề của người khác.
+Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. `tai-lieu/` là sách, giáo án và đề của người khác, chỉ dùng để biết dạng bài, không chép câu. Repo đang để công khai, nên ai cũng đọc được đề và đáp án ở đây.
 
 **Cần nhập đề vào kho Gia sư tốt?** Làm theo [cau-hoi/toan-9/huong-dan-nhap-kho.md](cau-hoi/toan-9/huong-dan-nhap-kho.md), từng bước từ đầu đến khi kiểm đủ 500 câu.
 
@@ -13,7 +13,7 @@ Tài liệu và câu hỏi soạn đề Toán cho Gia sư tốt. Repo riêng tư
 | `cau-hoi/toan-9/dang-bai.md` | Danh sách dạng bài theo từng bài học: dạng nào đã có câu, dạng nào còn soạn thêm được |
 | `cau-hoi/toan-9/toan9-100-cau.*` | Bộ 100 câu đầu tiên, không có hình |
 | `cong-cu/hk/` | Câu hỏi và công cụ của bốn bộ học kì |
-| `cong-cu/*.py` | Câu hỏi và công cụ của bộ đầu tiên; `ho_moi.py` là bảng xếp câu vào các họ tách thêm |
+| `cong-cu/*.py` | Câu hỏi và công cụ của bộ đầu tiên; `ho_moi.py` là bảng xếp câu vào các họ tách thêm; `kieu_de.py` đếm kiểu đề của từng dạng |
 
 ## Đề nằm ở đâu
 
@@ -103,7 +103,29 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 | Học kì I, bộ thứ hai | 913 | 100 | `cau-hoi/toan-9/bo-hk1b/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 29 câu có hình |
 | Học kì II, bộ thứ hai | 914 | 100 | `cau-hoi/toan-9/bo-hk2b/nhap-1`, `nhap-2`, `nhap-3` | Sẵn sàng, 38 câu có hình |
 
-"Sẵn sàng" nghĩa là tệp đã qua bộ đọc tệp trong mã nguồn của web. Chưa có bộ nào được nhập lên web thật.
+"Sẵn sàng" nghĩa là tệp đã qua bộ đọc tệp trong mã nguồn của web. Cả 500 câu đã vào kho thật và được duyệt ngày 28/12/2026.
+
+### Mỗi dạng phải có nhiều kiểu đề
+
+Áp dụng cho mọi câu soạn thêm, người soạn hay AI soạn. Chủ dự án yêu cầu ngày 29/12/2026, sau khi thấy 34 dạng trong kho có nhiều câu nhưng câu nào cũng chỉ đổi con số.
+
+**Kiểu đề** là đề bài sau khi bỏ mọi con số. "Tính √49" và "Tính √169" là một kiểu. "Số nào có căn bậc hai số học bằng 7?" là kiểu khác. Đếm một dạng đã đủ chưa thì đếm kiểu đề, không đếm câu.
+
+1. Trước khi soạn, xem dạng đó đang có kiểu nào: `python3 cong-cu/kieu_de.py "tên dạng"`. Không ghi tên thì in mọi dạng, dạng ít kiểu nằm trên. Kho trên web có thể có thêm câu mà repo này không có.
+2. Trong khoảng 10 câu của một dạng, dùng ít nhất 3 cách hỏi, trong đó có ít nhất một câu hỏi ngược và một bài thực tế.
+3. Dạng không có bài thực tế tự nhiên thì ghi lí do ở lời chú trên câu, rồi dùng cách hỏi khác. Đừng gắn bối cảnh gượng ép, ví dụ "bạn An có √50 cái kẹo".
+4. Câu cần thêm số thì để nút "Tạo biến thể" trên web làm. Người soạn viết kiểu mới.
+
+| Cách hỏi | Ví dụ với dạng "Tính căn bậc hai của một số" |
+| --- | --- |
+| Tính thẳng | Tính √49 |
+| Hỏi ngược: cho kết quả, tìm dữ kiện | Số nào có căn bậc hai số học bằng 7? |
+| Bài thực tế | Sân hình vuông rộng 49 m². Cạnh sân dài bao nhiêu? |
+| So sánh, đúng sai | Khẳng định nào sau đây đúng? |
+| Tìm lỗi sai | Bạn Lan viết √49 = ±7. Bạn sai ở đâu? |
+| Nhiều bước, có tham số | Tìm m để √(m + 1) = 7 |
+
+`kiem.py` và `xuat.py` báo lỗi và không xuất tệp khi một dạng có quá ít kiểu: 4 đến 5 câu cần 2 kiểu, từ 6 câu cần 3 kiểu. Máy chỉ đếm được kiểu đề. Có đủ câu hỏi ngược, bài thực tế hay chưa thì người soạn phải tự đọc lại.
 
 ### Người làm tiếp cần biết
 
@@ -113,7 +135,7 @@ Ngày 27/12/2026: đọc và giải lại cả 500 câu, đối chiếu đáp á
 - Bài học của từng câu ghi trong `thuoc-tinh-*.xlsx`.
 - Lời giải có ít nhất hai dòng, mỗi dòng suy ra từ dòng trước, kết quả chỉ nằm ở dòng cuối. Nút Gợi ý của web mở mọi dòng trừ dòng cuối, nên lời giải một dòng thì học sinh không có gợi ý.
 - Câu có hình phải có hình vẽ lại được duyệt **trước** khi duyệt câu, nếu không sẽ không tạo được video và bài tương tác. Xem bước B2 của [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).
-- Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có. Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
+- Soạn bộ mới: xem cột cuối của `cau-hoi/toan-9/dang-bai.md` để biết dạng chưa có, và làm theo mục [Mỗi dạng phải có nhiều kiểu đề](#mỗi-dạng-phải-có-nhiều-kiểu-đề). Viết câu trong một tệp như `cong-cu/hk/hk1b.py`, khai mã bộ ở cuối `SO_DE` trong `kiem.py` và tên bộ trong `xuat.py`. Tên bộ có dạng `HK1…` hoặc `HK2…` vì chữ số thứ ba là học kì.
 - Chạy `kiem.py`, `xuat.py` rồi `cong-cu/bang_bai.py` và `cong-cu/bang_phan_loai.py` (khai bộ mới trong `BO`). `xuat.py` xuất lại mọi bộ; nếu bộ cũ không đổi câu thì chỉ commit tệp của bộ mới.
 
 ## Hình vẽ lại của 172 câu có hình
@@ -157,7 +179,7 @@ Web chưa có chỗ lưu: mức Biết/Hiểu/Vận dụng, bài học, yêu c�
 ```sh
 cd cong-cu/hk
 npm ci
-python3 kiem.py                       # kiểm đáp án, phương án, phân bố
+python3 kiem.py                       # kiểm đáp án, phương án, phân bố, số kiểu đề của mỗi dạng
 python3 xuat.py ../../../gst-learning  # vẽ hình, xuất tệp, đọc thử bằng bộ đọc của gst-learning
 ```
 
@@ -183,6 +205,6 @@ pip install sympy openpyxl
 python3 cong-cu/xuat.py
 ```
 
-Chương trình tính lại đáp số và dừng nếu đáp án sai, phương án trùng hoặc phương án nhiễu cũng đúng. Câu lí thuyết không tính được thì in ra để người đọc lại.
+Chương trình tính lại đáp số và dừng nếu đáp án sai, phương án trùng, phương án nhiễu cũng đúng, hoặc một dạng có quá ít kiểu đề. Câu lí thuyết không tính được thì in ra để người đọc lại.
 
 Cách nhập lên web: xem [hướng dẫn nhập kho](cau-hoi/toan-9/huong-dan-nhap-kho.md).
